@@ -323,3 +323,51 @@
     }
 
 }
+
+/* LOGO YENİ TASARIM */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-mark {
+    width: 76px;
+    height: 76px;
+    flex-shrink: 0;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #482746;
+    letter-spacing: -.5px;
+}
+
+.brand-caption {
+    display: block;
+    margin-top: 7px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    color: #927A91;
+}
+
+@media (max-width: 576px) {
+    .brand-mark {
+        width: 58px;
+        height: 58px;
+    }
+
+    .brand-name {
+        font-size: 21px;
+    }
+
+    .brand-caption {
+        font-size: 8px;
+        letter-spacing: .7px;
+    }
+}

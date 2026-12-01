@@ -68,3 +68,7 @@ menuLinks.forEach(function (link) {
 
 document.querySelector("#currentYear").textContent =
     new Date().getFullYear();
+
+
+
+    
