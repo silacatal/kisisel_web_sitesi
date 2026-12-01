@@ -1,0 +1,603 @@
+
+/* =========================================
+   CAREERMAP TESTLERİ
+   ========================================= */
+
+:root {
+    --test-cream: #FBF7F1;
+    --test-lavender: #E9DFF0;
+    --test-plum: #482746;
+    --test-sage: #B9C9B1;
+    --test-champagne: #C9A77B;
+    --test-text: #514650;
+    --test-muted: #827783;
+    --test-white: #FFFFFF;
+}
+
+
+/* GENEL AYARLAR */
+
+body {
+    background-color: var(--test-cream);
+    color: var(--test-text);
+    font-family: 'DM Sans', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+.test-navbar {
+    background-color: rgba(251, 247, 241, 0.96);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(72, 39, 70, 0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.test-navbar .nav-link {
+    color: var(--test-plum);
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 12px;
+    transition: color 0.3s ease;
+}
+
+.test-navbar .nav-link:hover {
+    color: var(--test-champagne);
+}
+
+.test-navbar .navbar-toggler {
+    border-color: var(--test-lavender);
+}
+
+.test-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(72, 39, 70, 0.12);
+}
+
+
+/* HERO ALANI */
+
+.tests-hero {
+    min-height: 470px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  background: transparent;
+    padding: 85px 0;
+}
+
+.tests-hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #987A9A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.tests-hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--test-plum);
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.tests-hero h1 span {
+    color: #9A789E;
+}
+
+.tests-hero p {
+    max-width: 570px;
+    color: var(--test-muted);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.test-hero-btn {
+    background-color: var(--test-plum);
+    color: white;
+    border-radius: 50px;
+    padding: 14px 27px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.test-hero-btn i {
+    margin-left: 8px;
+}
+
+.test-hero-btn:hover {
+    background-color: #674766;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.hero-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero-decoration-one {
+    width: 260px;
+    height: 260px;
+    right: 10%;
+    bottom: -130px;
+    background: rgba(185, 201, 177, 0.25);
+}
+
+.hero-decoration-two {
+    width: 130px;
+    height: 130px;
+    right: 23%;
+    top: 50px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+
+/* TEST KARTLARI */
+
+.tests-section {
+   .tests-section {
+    padding: 100px 0;
+    background: transparent;
+}
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--test-plum);
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 17px;
+}
+
+.section-heading p {
+    color: var(--test-muted);
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.test-card {
+    height: 100%;
+    min-height: 340px;
+    padding: 35px 30px 28px;
+    border-radius: 22px;
+    background-color: var(--test-white);
+    border: 1px solid rgba(72, 39, 70, 0.07);
+    box-shadow: 0 10px 35px rgba(72, 39, 70, 0.045);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.test-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 40px rgba(72, 39, 70, 0.11);
+}
+
+.test-card-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 19px;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.personality-card .test-card-icon {
+    background-color: #F1E8F4;
+    color: #8C6993;
+}
+
+.stress-card .test-card-icon {
+    background-color: #EEF2E9;
+    color: #748C70;
+}
+
+.career-card .test-card-icon {
+    background-color: #F5EEE5;
+    color: #A8845C;
+}
+
+.test-number {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    color: #A18BA2;
+    margin-bottom: 12px;
+}
+
+.test-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--test-plum);
+    margin-bottom: 15px;
+}
+
+.test-card p {
+    color: var(--test-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.test-card-footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #F0EAF0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.test-card-footer span {
+    color: #948895;
+    font-size: 12px;
+}
+
+.test-card-footer span i {
+    margin-right: 5px;
+}
+
+.test-link {
+    color: var(--test-plum);
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.test-link i {
+    margin-left: 5px;
+}
+
+.test-link:hover {
+    color: var(--test-champagne);
+}
+
+
+/* TEST DETAY ALANLARI */
+
+  .test-details-section {
+    padding: 70px 0;
+    background: transparent;
+}
+
+
+.test-detail-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 42px;
+    margin-bottom: 25px;
+    border-radius: 22px;
+    background-color: var(--test-white);
+    border: 1px solid rgba(72, 39, 70, 0.06);
+    box-shadow: 0 8px 30px rgba(72, 39, 70, 0.04);
+    scroll-margin-top: 110px;
+}
+
+.detail-icon {
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background-color: var(--test-lavender);
+    color: var(--test-plum);
+    font-size: 27px;
+}
+
+.detail-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--test-plum);
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.detail-content p {
+    color: var(--test-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.coming-soon {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 16px;
+    margin-top: 8px;
+    border-radius: 10px;
+    background-color: #F7F3F7;
+    color: #907D91;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* BİLGİLENDİRME ALANI */
+
+
+    .tests-info-section {
+    padding: 70px 0;
+    background: transparent;
+
+}
+
+.tests-info-box {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px 40px;
+    border-radius: 20px;
+    background: linear-gradient(
+        110deg,
+        #E9DFF0,
+        #F3EDF3
+    );
+}
+
+.info-icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: var(--test-plum);
+    font-size: 25px;
+}
+
+.tests-info-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--test-plum);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.tests-info-box p {
+    color: var(--test-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* FOOTER */
+
+.tests-footer {
+    background-color: var(--test-plum);
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer-content h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13px;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--test-sage);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* ERİŞİLEBİLİRLİK */
+
+.test-navbar a:focus-visible,
+.test-hero-btn:focus-visible,
+.test-link:focus-visible,
+.footer-links a:focus-visible {
+    outline: 3px solid var(--test-champagne);
+    outline-offset: 4px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .test-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .tests-hero {
+        min-height: 420px;
+    }
+
+    .tests-section {
+        padding: 75px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .tests-hero {
+        padding: 75px 0;
+        min-height: auto;
+    }
+
+    .tests-hero h1 {
+        font-size: 43px;
+    }
+
+    .tests-hero p {
+        font-size: 14px;
+    }
+
+    .tests-section {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .test-card {
+        min-height: 310px;
+    }
+
+    .test-detail-card {
+        flex-direction: column;
+        padding: 28px 23px;
+        gap: 20px;
+    }
+
+    .detail-content h2 {
+        font-size: 25px;
+    }
+
+    .tests-info-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .tests-hero h1 {
+        font-size: 36px;
+    }
+
+    .test-card {
+        padding: 28px 22px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
+
+
+/* BOTANİK ARKA PLAN */
+.tests-page {
+    background-image:
+        linear-gradient(
+            rgba(251, 247, 241, 0.45),
+            rgba(251, 247, 241, 0.65)
+        ),
+        url("images/yaprak1.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Bölümlerin arka planını şeffaf yap */
+
+.tests-page .tests-hero,
+.tests-page .tests-section,
+.tests-page .test-details-section,
+.tests-page .tests-info-section {
+    background: transparent !important;
+}
+
+/* Navbar kendi rengini korusun */
+
+.tests-page .test-navbar {
+    background: rgba(251, 247, 241, 0.97);
+}
+
+/* Kartlar okunaklı kalsın */
+
+.tests-page .test-card,
+.tests-page .test-detail-card {
+    background: rgba(255, 255, 255, 0.90);
+    backdrop-filter: blur(8px);
+}
+
+/* Mobil */
+
+@media (max-width: 768px) {
+    .tests-page {
+        background-size: auto 750px;
+        background-position: center top;
+    }
+}

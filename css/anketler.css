@@ -1,0 +1,469 @@
+
+/* ======================================
+   ANKETLER SAYFASI
+====================================== */
+
+.survey-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 0 100px;
+    background:
+        radial-gradient(circle at 85% 30%, rgba(225, 207, 231, .65), transparent 35%),
+        linear-gradient(120deg, #FBF7F1, #F5EFF5);
+}
+
+.survey-hero .container {
+    display: flex;
+    align-items: center;
+    min-height: 330px;
+}
+
+.survey-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+}
+
+.survey-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #86658A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.survey-label i {
+    font-size: 18px;
+    color: #91A982;
+}
+
+.survey-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.15;
+    font-weight: 600;
+    color: #482746;
+    margin-bottom: 25px;
+}
+
+.survey-hero h1 span {
+    color: #94749A;
+    font-style: italic;
+}
+
+.survey-hero-content > p {
+    max-width: 570px;
+    color: #77717B;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* HERO GÖRSELİ */
+
+.survey-hero-decoration {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 380px;
+    height: 380px;
+}
+
+.survey-decoration-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(148, 116, 154, .3);
+}
+
+.circle-one {
+    width: 330px;
+    height: 330px;
+    top: 25px;
+    left: 25px;
+}
+
+.circle-two {
+    width: 260px;
+    height: 260px;
+    top: 60px;
+    left: 60px;
+    background: rgba(185, 201, 177, .22);
+    border: none;
+}
+
+.survey-hero-icon {
+    position: absolute;
+    top: 115px;
+    left: 115px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #694B68, #482746);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    box-shadow: 0 20px 45px rgba(72, 39, 70, .2);
+}
+
+.survey-floating {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    color: #6D5870;
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(72, 39, 70, .09);
+}
+
+.survey-floating i {
+    color: #91A982;
+    font-size: 19px;
+}
+
+.floating-one {
+    top: 45px;
+    left: -20px;
+}
+
+.floating-two {
+    right: -30px;
+    top: 160px;
+}
+
+.floating-three {
+    bottom: 35px;
+    left: 0;
+}
+
+
+/* BİLGİ ALANI */
+
+.survey-intro {
+    padding: 55px 0 20px;
+    background: #FBF7F1;
+}
+
+.survey-intro-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px 32px;
+    background: #F0EAF2;
+    border-radius: 18px;
+    border-left: 4px solid #A8BC9A;
+}
+
+.survey-intro-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: #fff;
+    color: #94749A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.survey-intro-box h2 {
+    font-family: 'Playfair Display', serif;
+    color: #482746;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.survey-intro-box p {
+    color: #77717B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ANKET LİSTESİ */
+
+.survey-list-section {
+    padding: 100px 0;
+    background: #FBF7F1;
+}
+
+.survey-section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.survey-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    color: #482746;
+    margin: 15px 0;
+}
+
+.survey-section-heading p {
+    color: #817782;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+
+/* ANKET KARTLARI */
+
+.survey-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 310px;
+    padding: 32px;
+    border-radius: 22px;
+    background: #fff;
+    border: 1px solid rgba(148, 116, 154, .13);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.survey-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(72, 39, 70, .09);
+}
+
+.survey-card-one {
+    background: linear-gradient(135deg, #fff, #F0EAF2);
+}
+
+.survey-card-two {
+    background: linear-gradient(135deg, #fff, #EDF2E9);
+}
+
+.survey-card-three {
+    background: linear-gradient(135deg, #fff, #F6EFE6);
+}
+
+.survey-card-four {
+    background: linear-gradient(135deg, #fff, #F2EBF0);
+}
+
+.survey-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.survey-card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    background: #fff;
+    color: #94749A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: 0 5px 15px rgba(72, 39, 70, .06);
+}
+
+.survey-card-two .survey-card-icon {
+    color: #78916D;
+}
+
+.survey-card-three .survey-card-icon {
+    color: #B28B61;
+}
+
+.survey-card-four .survey-card-icon {
+    color: #94749A;
+}
+
+.survey-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .8);
+    color: #718567;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #A4BB92;
+}
+
+.survey-number {
+    display: block;
+    color: #987F98;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.survey-card h3 {
+    position: relative;
+    z-index: 1;
+    font-family: 'Playfair Display', serif;
+    color: #482746;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.survey-card > p {
+    position: relative;
+    z-index: 1;
+    max-width: 420px;
+    color: #817782;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.survey-card-footer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(148, 116, 154, .15);
+}
+
+.survey-card-footer span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #8A7C8B;
+    font-size: 12px;
+}
+
+.survey-card-footer i {
+    color: #91A982;
+}
+
+.survey-card-decoration {
+    position: absolute;
+    right: 25px;
+    bottom: 35px;
+    font-size: 95px;
+    color: rgba(148, 116, 154, .08);
+    transform: rotate(-12deg);
+}
+
+
+/* ALT KATILIM ALANI */
+
+.survey-bottom-section {
+    padding: 35px 0 100px;
+    background: #FBF7F1;
+}
+
+.survey-bottom-box {
+    text-align: center;
+    padding: 65px 30px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #EEE5F0, #E7EDE2);
+}
+
+.survey-bottom-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 22px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .8);
+    color: #94749A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+
+.survey-bottom-box h2 {
+    max-width: 650px;
+    margin: 0 auto 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 4vw, 38px);
+    color: #482746;
+}
+
+.survey-bottom-box p {
+    max-width: 570px;
+    margin: 0 auto 25px;
+    color: #7F7380;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 991px) {
+
+    .survey-hero-decoration {
+        right: -100px;
+        opacity: .35;
+    }
+
+    .survey-hero-content {
+        max-width: 600px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .survey-hero {
+        padding: 75px 0;
+    }
+
+    .survey-hero-decoration {
+        display: none;
+    }
+
+    .survey-hero h1 {
+        font-size: 42px;
+    }
+
+    .survey-list-section {
+        padding: 70px 0;
+    }
+
+    .survey-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .survey-intro-box {
+        padding: 22px;
+    }
+
+    .survey-bottom-box {
+        padding: 45px 22px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .survey-card {
+        transition: none;
+    }
+
+    .survey-card:hover {
+        transform: none;
+    }
+
+}
