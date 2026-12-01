@@ -1,0 +1,495 @@
+
+/* =====================================
+   HAKKIMDA SAYFASI
+===================================== */
+
+.about-hero {
+    padding: 95px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #F9F5F2, #F0E7F0);
+}
+
+.about-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.25;
+    color: #50394D;
+}
+
+.about-hero h1 span {
+    color: #A987A4;
+    font-style: italic;
+}
+
+.about-hero p {
+    max-width: 650px;
+    margin: 20px auto 0;
+    color: #81727F;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   PROFİL
+===================================== */
+
+.about-profile {
+    padding: 100px 0;
+    background: #FCFAF8;
+}
+
+.profile-visual {
+    height: 440px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #E9DCEB, #D6C1D8);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.profile-decoration {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 50%;
+}
+
+.profile-placeholder {
+    width: 210px;
+    height: 260px;
+    border-radius: 110px 110px 25px 25px;
+    background: rgba(255,255,255,.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-placeholder span {
+    font-family: Georgia, serif;
+    font-size: 75px;
+    color: #71566E;
+}
+
+.profile-placeholder small {
+    color: #90778D;
+    letter-spacing: 3px;
+    font-size: 9px;
+}
+
+.profile-caption {
+    position: absolute;
+    bottom: 22px;
+    right: 25px;
+    color: #71566E;
+    font-size: 12px;
+}
+
+.about-profile h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #50394D;
+}
+
+.about-profile h2 span {
+    color: #A987A4;
+    font-style: italic;
+}
+
+.about-profile p {
+    color: #817680;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.profile-description {
+    font-size: 16px !important;
+}
+
+.profile-details {
+    border-top: 1px solid #E9DFE7;
+    border-bottom: 1px solid #E9DFE7;
+    padding: 18px 0;
+    margin: 25px 0;
+}
+
+.profile-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 8px 0;
+}
+
+.profile-details span {
+    color: #9A8797;
+    font-size: 13px;
+}
+
+.profile-details strong {
+    color: #604A5D;
+    font-size: 13px;
+    text-align: right;
+}
+
+.about-button {
+    display: inline-block;
+    background: #654B63;
+    color: white;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.about-button:hover {
+    background: #94718F;
+    color: white;
+}
+
+
+/* =====================================
+   BÖLÜM BAŞLIKLARI
+===================================== */
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    color: #50394D;
+    font-size: 38px;
+}
+
+.section-heading p {
+    color: #897D87;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   EĞİTİM ZAMAN ÇİZELGESİ
+===================================== */
+
+.education-section {
+    padding: 95px 0;
+    background: #F4EDF3;
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 130px;
+    top: 15px;
+    bottom: 15px;
+    width: 1px;
+    background: #CBB5C9;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 45px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: 125px;
+    top: 24px;
+    width: 11px;
+    height: 11px;
+    background: #A987A4;
+    border-radius: 50%;
+    border: 2px solid #F4EDF3;
+}
+
+.timeline-year {
+    color: #795D77;
+    font-size: 13px;
+    font-weight: 700;
+    padding-top: 20px;
+}
+
+.timeline-card {
+    background: #FFFFFF;
+    border: 1px solid #EDE4EC;
+    padding: 23px 28px;
+    border-radius: 15px;
+}
+
+.timeline-card h3 {
+    color: #A17D9A;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.timeline-card p {
+    font-family: Georgia, serif;
+    color: #50394D;
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+.timeline-card small {
+    color: #897D87;
+}
+
+
+/* =====================================
+   AKADEMİK GÖREV
+===================================== */
+
+.academic-section {
+    padding: 85px 0;
+    background: #FCFAF8;
+}
+
+.academic-box {
+    background: #F0E7F0;
+    border-radius: 25px;
+    padding: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.academic-box h2 {
+    font-family: Georgia, serif;
+    color: #50394D;
+    font-size: 37px;
+}
+
+.academic-box h2 span {
+    color: #A987A4;
+    font-style: italic;
+}
+
+.academic-box p {
+    color: #817680;
+    max-width: 570px;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.academic-year {
+    min-width: 190px;
+    text-align: center;
+    border-left: 1px solid #CBB5C9;
+    padding-left: 30px;
+}
+
+.academic-year strong {
+    display: block;
+    color: #71566E;
+    font-family: Georgia, serif;
+    font-size: 55px;
+}
+
+.academic-year span {
+    color: #90778D;
+}
+
+.academic-year small {
+    display: block;
+    margin-top: 15px;
+    color: #795D77;
+}
+
+
+/* =====================================
+   ARAŞTIRMA ALANLARI
+===================================== */
+
+.research-section {
+    padding: 95px 0;
+    background: #F9F5F2;
+}
+
+.research-box {
+    height: 100%;
+    min-height: 210px;
+    background: white;
+    border: 1px solid #EEE5EC;
+    border-radius: 18px;
+    padding: 28px;
+    transition: .3s;
+}
+
+.research-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(87,58,82,.08);
+}
+
+.research-box span {
+    color: #B99A75;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.research-box h3 {
+    color: #50394D;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 18px 0 12px;
+}
+
+.research-box p {
+    color: #897D87;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   AKADEMİK ÇIKTILAR
+===================================== */
+
+.academic-stats {
+    padding: 90px 0;
+    background: #F0E7F0;
+}
+
+.stat-box {
+    background: rgba(255,255,255,.75);
+    border: 1px solid #E8DDE8;
+    border-radius: 18px;
+    text-align: center;
+    padding: 30px 10px;
+    height: 100%;
+}
+
+.stat-box strong {
+    display: block;
+    font-family: Georgia, serif;
+    color: #765A73;
+    font-size: 42px;
+}
+
+.stat-box span {
+    display: block;
+    color: #8E7A8B;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.stats-note {
+    text-align: center;
+    color: #958594;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   SAYFA KAPANIŞI
+===================================== */
+
+.about-ending {
+    padding: 75px 0;
+    background: #FCFAF8;
+    text-align: center;
+}
+
+.about-ending span {
+    color: #B99A75;
+    font-size: 28px;
+}
+
+.about-ending h2 {
+    font-family: Georgia, serif;
+    color: #50394D;
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.about-ending a {
+    display: inline-block;
+    color: #795D77;
+    text-decoration: none;
+    border-bottom: 1px solid #B99CB5;
+    padding-bottom: 6px;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   MOBİL UYUMLULUK
+===================================== */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 70px 0;
+    }
+
+    .about-profile,
+    .education-section,
+    .research-section,
+    .academic-stats {
+        padding: 65px 0;
+    }
+
+    .profile-visual {
+        height: 330px;
+    }
+
+    .about-profile h2 {
+        font-size: 34px;
+    }
+
+    .timeline::before {
+        left: 5px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: 0;
+    }
+
+    .timeline-year {
+        padding-top: 0;
+    }
+
+    .academic-box {
+        display: block;
+        padding: 30px;
+    }
+
+    .academic-box h2 {
+        font-size: 30px;
+    }
+
+    .academic-year {
+        border-left: none;
+        border-top: 1px solid #CBB5C9;
+        padding: 25px 0 0;
+        margin-top: 25px;
+    }
+
+    .about-ending h2 {
+        font-size: 25px;
+    }
+}

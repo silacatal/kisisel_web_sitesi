@@ -1,0 +1,399 @@
+
+/* ORTAK STİLLER: değişkenler, genel ayarlar, navbar, footer ve animasyon */
+
+
+/* RENK DEĞİŞKENLERİ */
+
+:root {
+    --primary: #59445F;
+    --secondary: #DCE9D5;
+    --accent: #EFC9BD;
+    --lavender: #E9D9EA;
+    --cream: #F8F3E9;
+    --gold: #D9B96E;
+    --text: #514B52;
+    --white: #FFFFFF;
+
+    --plum: #59445F;
+    --plum-dark: #45334D;
+    --lavender-dark: #CBB5C9;
+    --muted: #81727F;
+    --champagne: #D9B96E;
+    --shadow: 0 15px 35px rgba(72, 39, 70, .10);
+}
+
+
+/* GENEL AYARLAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Playfair Display", serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #9871A1;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 2000;
+    padding: 12px 20px;
+    color: var(--white);
+    background: var(--plum);
+    border-radius: 8px;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+section {
+    position: relative;
+}
+
+
+/* ORTAK BÖLÜM BAŞLIKLARI */
+
+.section-label {
+    display: inline-block;
+    color: #795A7B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+}
+
+.section-heading h2 {
+    margin: 17px 0 14px;
+    color: var(--plum-dark);
+    font-size: clamp(2.1rem, 4vw, 3.35rem);
+    line-height: 1.15;
+}
+
+.section-heading p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* NAVBAR */
+
+.custom-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 16px 0;
+    background: rgba(251, 247, 241, .94);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(72, 39, 70, .08);
+    transition: padding .3s, box-shadow .3s;
+}
+
+.custom-navbar .container {
+    max-width: 1500px;
+    width: 97%;
+    margin: auto;
+}
+
+.custom-navbar.scrolled {
+    padding: 9px 0;
+    box-shadow: 0 7px 25px rgba(48, 26, 49, .08);
+}
+
+
+/* LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-decoration: none;
+    padding: 0;
+}
+
+.brand-mark {
+    width: 105px;
+    height: 82px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.brand-initials {
+    font-family: Georgia, serif;
+    font-size: 49px;
+    font-weight: bold;
+    color: #593D55;
+    letter-spacing: -7px;
+    position: relative;
+    z-index: 2;
+    padding-right: 7px;
+}
+
+.brand-orbit {
+    position: absolute;
+    width: 110px;
+    height: 43px;
+    border: 2px solid #C5A77D;
+    border-radius: 50%;
+    transform: rotate(-28deg);
+}
+
+.brand-star {
+    position: absolute;
+    font-size: 21px;
+    color: #C5A77D;
+    z-index: 3;
+}
+
+.star-one {
+    top: 0;
+    left: 5px;
+}
+
+.star-two {
+    bottom: 1px;
+    right: 3px;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid #BDA8B8;
+    padding-left: 20px;
+    gap: 5px;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    color: #50394D;
+    white-space: nowrap;
+}
+
+.brand-caption {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #92758D;
+    font-weight: 600;
+}
+
+.brand-text small {
+    color: var(--muted);
+    font-size: 8px;
+    letter-spacing: 1.4px;
+    margin-top: 4px;
+}
+
+
+/* MENÜ */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px;
+    border: 1px solid rgba(72, 39, 70, .08);
+    border-radius: 50px;
+    background: #F1E9F1;
+}
+
+.nav-menu .nav-link {
+    color: var(--plum);
+    font-size: 12px;
+    white-space: nowrap;
+    padding: 12px 19px !important;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.nav-menu .nav-link:hover,
+.nav-menu .nav-link.active {
+    background: white;
+    box-shadow: 0 3px 12px rgba(72, 39, 70, .09);
+}
+
+.navbar-toggler {
+    border: 1px solid var(--lavender-dark);
+    color: var(--plum);
+    font-size: 26px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(137, 103, 140, .2);
+}
+
+
+/* FOOTER */
+
+.footer-section {
+    padding: 65px 0 25px;
+    color: var(--white);
+    background: var(--plum-dark);
+    border-radius: 38px 38px 0 0;
+}
+
+.footer-logo {
+    color: #E6D7E9;
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+}
+
+.footer-section p {
+    margin-top: 10px;
+    color: #D1C4D1;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 18px;
+}
+
+.footer-links a {
+    color: #E5DAE5;
+    font-size: 11px;
+    transition: color .2s;
+}
+
+.footer-links a:hover {
+    color: var(--champagne);
+}
+
+.footer-social {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.footer-social a {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    color: var(--white);
+    border: 1px solid #947D93;
+    border-radius: 50%;
+    transition: .25s;
+}
+
+.footer-social a:hover {
+    color: var(--plum);
+    background: var(--lavender);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #C9B9C8;
+    border-top: 1px solid #60475F;
+    font-size: 10px;
+}
+
+
+/* ANİMASYON */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* MOBİL LOGO */
+
+@media (max-width: 768px) {
+
+    .brand-mark {
+        width: 75px;
+        height: 65px;
+    }
+
+    .brand-initials {
+        font-size: 38px;
+    }
+
+    .brand-orbit {
+        width: 80px;
+        height: 34px;
+    }
+
+    .brand-name {
+        font-size: 21px;
+    }
+
+    .brand-caption {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .brand-logo {
+        gap: 10px;
+    }
+
+    .brand-copy {
+        padding-left: 12px;
+    }
+}
+
+
+/* HAREKET AZALTMA */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}

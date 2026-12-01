@@ -1,0 +1,266 @@
+
+/* =====================================
+   BAHAR TEMASI - ORTAK TASARIM
+===================================== */
+
+/* Sayfa başlıklarının navbar altında kalmasını önle */
+.projects-hero,
+.about-hero,
+.contact-hero,
+.career-hero {
+    padding-top: 150px;
+}
+
+/* Ortak bölüm etiketleri */
+.section-label {
+    color: #795A7B;
+    letter-spacing: 2.5px;
+}
+
+/* Başlıklara daha zarif görünüm */
+.projects-hero h1,
+.about-hero h1,
+.contact-hero h1,
+.career-hero h1 {
+    letter-spacing: -1px;
+}
+
+/* BOTANİK KÖŞE SÜSLEMELERİ */
+.projects-hero::before,
+.about-hero::before,
+.contact-hero::before,
+.career-hero::before {
+    content: "✿";
+    position: absolute;
+    top: 105px;
+    left: 5%;
+    color: rgba(169, 135, 164, .25);
+    font-size: 90px;
+    transform: rotate(-20deg);
+    pointer-events: none;
+}
+
+.projects-hero::after,
+.about-hero::after,
+.contact-hero::after,
+.career-hero::after {
+    content: "✿";
+    position: absolute;
+    right: 7%;
+    bottom: 20px;
+    color: rgba(217, 185, 110, .35);
+    font-size: 65px;
+    transform: rotate(18deg);
+    pointer-events: none;
+}
+
+/* SAYFA ARKA PLANLARI */
+.projects-hero {
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(233, 217, 234, .8),
+            transparent 28%
+        ),
+        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+}
+
+.about-hero {
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(220, 233, 213, .7),
+            transparent 30%
+        ),
+        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+}
+
+.contact-hero {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(239, 201, 189, .55),
+            transparent 30%
+        ),
+        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+}
+
+.career-hero {
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(220, 233, 213, .7),
+            transparent 30%
+        ),
+        linear-gradient(120deg, #F8F3E9, #F0E7F0);
+}
+
+/* KARTLAR */
+.discovery-card,
+.project-card,
+.research-card,
+.research-box,
+.career-test-card,
+.timeline-card,
+.stat-box {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.discovery-card:hover,
+.project-card:hover,
+.research-card:hover,
+.research-box:hover,
+.career-test-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(72, 39, 70, .10);
+}
+
+/* Kartlara hafif yuvarlak görünüm */
+.discovery-card,
+.project-card,
+.research-card,
+.research-box,
+.career-test-card,
+.timeline-card,
+.stat-box {
+    border-radius: 22px;
+}
+
+/* HAKKIMDA SAYFASI */
+.profile-visual {
+    background:
+        radial-gradient(
+            circle at 20% 15%,
+            rgba(255,255,255,.7),
+            transparent 30%
+        ),
+        linear-gradient(145deg, #E9D9EA, #DCE9D5);
+}
+
+.profile-decoration {
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(255,255,255,.8);
+}
+
+.profile-placeholder {
+    border: 1px solid rgba(255,255,255,.8);
+    box-shadow: 0 15px 35px rgba(72,39,70,.10);
+}
+
+.timeline-card {
+    box-shadow: 0 8px 25px rgba(72,39,70,.04);
+}
+
+.timeline-item::before {
+    box-shadow: 0 0 0 5px rgba(169,135,164,.13);
+}
+
+.academic-box {
+    background:
+        radial-gradient(
+            circle at 95% 10%,
+            rgba(255,255,255,.55),
+            transparent 30%
+        ),
+        linear-gradient(120deg, #E9D9EA, #DCE9D5);
+}
+
+.stat-box {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(72,39,70,.10);
+}
+
+/* İLETİŞİM SAYFASI */
+.contact-info {
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(255,255,255,.7),
+            transparent 30%
+        ),
+        #DCE9D5;
+}
+
+.contact-form {
+    background: #FFFFFF;
+    box-shadow: 0 12px 35px rgba(72,39,70,.06);
+    border: 1px solid rgba(89,68,95,.08);
+}
+
+.contact-item {
+    padding: 12px 0;
+}
+
+.contact-icon {
+    background: #E9D9EA;
+    border-radius: 50%;
+    transition: transform .3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.contact-form .form-control {
+    min-height: 48px;
+    border-radius: 12px;
+}
+
+.contact-form textarea.form-control {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-button {
+    border-radius: 30px;
+    padding: 14px 25px;
+    background: var(--primary);
+}
+
+.contact-button:hover {
+    background: #765477;
+    transform: translateY(-2px);
+}
+
+/* PROJELER SAYFASI */
+.careermap-visual {
+    background: linear-gradient(135deg, #E9D9EA, #EFC9BD);
+}
+
+.tubitak-visual {
+    background: linear-gradient(135deg, #DCE9D5, #F0E5CE);
+}
+
+.project-content {
+    padding: 32px;
+}
+
+.project-tags span {
+    background: #F2EBF2;
+    border: 1px solid rgba(89,68,95,.05);
+}
+
+/* CAREERMAP SAYFASI */
+.career-highlight {
+    background: linear-gradient(120deg, #E9D9EA, #F8F3E9);
+}
+
+.ai-report-box {
+    background: linear-gradient(120deg, #E9D9EA, #DCE9D5);
+}
+
+.career-test-card {
+    box-shadow: 0 8px 25px rgba(72,39,70,.04);
+}
+
+/* NAVBAR */
+.custom-navbar {
+    box-shadow: 0 4px 20px rgba(72,39,70,.04);
+}
