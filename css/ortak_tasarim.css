@@ -264,3 +264,62 @@
 .custom-navbar {
     box-shadow: 0 4px 20px rgba(72,39,70,.04);
 }
+
+/* YENİ LOGO TASARIMI */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 5px 0;
+}
+
+.brand-emblem {
+    width: 76px;
+    height: 64px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #482746;
+    line-height: 1.3;
+}
+
+.brand-caption {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #8c718a;
+    margin-top: 4px;
+}
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 576px) {
+
+    .brand-emblem {
+        width: 58px;
+        height: 52px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-caption {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+}
