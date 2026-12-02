@@ -1,0 +1,847 @@
+.tubitak-stats {
+    padding: 100px 8%;
+    background: var(--cream, #FBF7F1);
+    text-align: center;
+}
+
+.stats-heading {
+    margin-bottom: 55px;
+}
+
+.stats-label {
+    color: var(--plum, #482746);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.stats-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    color: var(--plum, #482746);
+    margin: 15px 0;
+}
+
+.stats-heading p {
+    color: #777;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.stat-card {
+    padding: 40px 20px;
+    border-radius: 25px;
+    background: white;
+    box-shadow: 0 10px 35px rgba(72, 39, 70, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:nth-child(2) {
+    background: var(--lavender, #E9DFF0);
+}
+
+.stat-card:nth-child(3) {
+    background: var(--sage, #B9C9B1);
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    font-weight: 700;
+    color: var(--plum, #482746);
+}
+
+.stat-title {
+    display: block;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #482746;
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tubitak-stats {
+        padding: 70px 6%;
+    }
+}
+
+
+/* =========================================
+   AKADEMİK ÇALIŞMALAR - YENİ TASARIM
+========================================= */
+
+.tubitak-projects {
+    position: relative;
+    padding: 120px 0 130px;
+    background: #F7F2EC;
+    overflow: hidden;
+}
+
+/* Arka plan dekorasyonları */
+.tubitak-projects::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #E9DFF0;
+    border-radius: 50%;
+    top: 100px;
+    right: -180px;
+    opacity: 0.55;
+    filter: blur(2px);
+    pointer-events: none;
+}
+
+.tubitak-projects::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    background: #B9C9B1;
+    border-radius: 50%;
+    bottom: 80px;
+    left: -150px;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.tubitak-projects .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* BAŞLIK ALANI */
+
+.projects-heading {
+    max-width: 760px;
+    margin: 0 auto 75px;
+    text-align: center;
+}
+
+.projects-heading .section-label {
+    display: inline-block;
+    padding: 9px 18px;
+    background: #E9DFF0;
+    color: #482746;
+    border-radius: 30px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.projects-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    font-weight: 600;
+    color: #482746;
+    margin-bottom: 22px;
+    letter-spacing: -1.5px;
+}
+
+.projects-heading p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: #777078;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    font-weight: 400;
+}
+
+
+/* PROJE KARTLARI */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.project-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 310px;
+    padding: 32px;
+    border: 1px solid rgba(72, 39, 70, 0.10);
+    border-radius: 24px;
+    background: #FFFCF8;
+    box-shadow: 0 8px 30px rgba(72, 39, 70, 0.045);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+    overflow: hidden;
+}
+
+/* Kartın üst renk çizgisi */
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #B9C9B1;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.project-card:nth-child(4n + 2)::before {
+    background: #397BFF;
+}
+
+.project-card:nth-child(4n + 3)::before {
+    background: #FF873D;
+}
+
+.project-card:nth-child(4n + 4)::before {
+    background: #9163E8;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 45px rgba(72, 39, 70, 0.12);
+    border-color: rgba(72, 39, 70, 0.18);
+}
+
+.project-card:hover::before {
+    transform: scaleX(1);
+}
+
+
+/* KART ÜST BİLGİLERİ */
+
+.project-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.project-program {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #E9DFF0;
+    color: #482746;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.project-period {
+    display: block;
+    color: #A08D9C;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+
+/* DURUM ETİKETLERİ */
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.project-status.completed {
+    background: #E7F1E5;
+    color: #477345;
+}
+
+.project-status.ongoing {
+    background: #FFF0D9;
+    color: #A56820;
+}
+
+
+/* PROJE BAŞLIĞI */
+
+.project-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(21px, 2vw, 25px);
+    line-height: 1.5;
+    font-weight: 600;
+    color: #482746;
+    letter-spacing: -0.3px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+
+/* PROJE NUMARASI */
+
+.project-number {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 10px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    background: #F1EBF2;
+    color: #796477;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+
+/* ÖĞRENCİ BİLGİLERİ */
+
+.project-student {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding-top: 17px;
+    border-top: 1px solid #EEE7E9;
+    color: #777078;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.project-student i {
+    flex-shrink: 0;
+    color: #9163E8;
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+
+/* DEVAM EDEN PROJELER */
+
+.ongoing-card {
+    background: #FFFCF7;
+}
+
+.ongoing-card .project-program {
+    background: #FCE8D8;
+    color: #A45A2C;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .tubitak-projects {
+        padding: 90px 0;
+    }
+
+    .project-grid {
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 26px;
+    }
+}
+
+@media (max-width: 767px) {
+    .tubitak-projects {
+        padding: 75px 0;
+    }
+
+    .projects-heading {
+        margin-bottom: 45px;
+    }
+
+    .projects-heading h2 {
+        font-size: 36px;
+    }
+
+    .projects-heading p {
+        font-size: 14px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .project-card h3 {
+        font-size: 23px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-card::before {
+        transition: none;
+    }
+}
+
+
+
+/* =====================================
+   YILLARA GÖRE PROJE YOLCULUĞU
+===================================== */
+
+.tubitak-timeline {
+    position: relative;
+    padding: 120px 0;
+    background: #FBF7F1;
+    overflow: hidden;
+}
+
+.timeline-heading {
+    max-width: 750px;
+    margin: 0 auto 85px;
+    text-align: center;
+}
+
+.timeline-label {
+    display: inline-block;
+    padding: 9px 18px;
+    background: #E9DFF0;
+    color: #482746;
+    border-radius: 30px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.timeline-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 55px);
+    color: #482746;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.timeline-heading h2 span {
+    color: #9163E8;
+    font-style: italic;
+}
+
+.timeline-heading p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #777078;
+}
+
+
+/* ANA ZAMAN ÇİZELGESİ */
+
+.timeline {
+    position: relative;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 105px;
+    top: 20px;
+    bottom: 40px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        #B9C9B1,
+        #9163E8,
+        #397BFF,
+        #FF873D
+    );
+}
+
+
+/* YILLAR */
+
+.timeline-year {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 35px;
+    position: relative;
+    margin-bottom: 75px;
+}
+
+.timeline-year:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-year-marker {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 2;
+}
+
+.timeline-year-marker span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #E9DFF0;
+    color: #482746;
+    border: 7px solid #FBF7F1;
+    outline: 2px solid #B9C9B1;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.timeline-year:hover .timeline-year-marker span {
+    transform: scale(1.08) rotate(-5deg);
+    background: #482746;
+    color: white;
+    outline-color: #9163E8;
+}
+
+.timeline-year-marker.current-year span {
+    background: #482746;
+    color: white;
+    outline-color: #9163E8;
+}
+
+
+/* YIL BAŞLIKLARI */
+
+.timeline-year-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.timeline-year-heading h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #482746;
+    margin: 0;
+}
+
+.timeline-year-heading > span {
+    padding: 8px 15px;
+    background: #E9DFF0;
+    color: #482746;
+    border-radius: 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* PROJE KARTLARI */
+
+.timeline-projects {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+}
+
+.timeline-card {
+    width: 100%;
+}
+
+.timeline-card {
+    padding: 25px;
+    border-radius: 20px;
+    background: #FFFFFF;
+    border: 1px solid #EEE7E9;
+    box-shadow: 0 8px 25px rgba(72, 39, 70, 0.05);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+
+/* Kartın üstünden geçen renkli çizgi */
+
+/* Kart üstü renkli çizgi */
+
+.timeline-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s ease;
+}
+
+.timeline-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* 2022 - Adaçayı yeşili */
+.timeline-year:nth-child(1) .timeline-card::before {
+    background: #72A887;
+}
+
+/* 2023 - Lavanta */
+.timeline-year:nth-child(2) .timeline-card::before {
+    background: #9163E8;
+}
+
+/* 2024 - Mavi */
+.timeline-year:nth-child(3) .timeline-card::before {
+    background: #9cbcfb;
+}
+
+/* 2025 - Sıcak turuncu */
+.timeline-year:nth-child(4) .timeline-card::before {
+    background: #f3a677;
+}
+
+.timeline-card:hover::before {
+    transform: scaleX(1);
+}
+
+
+.timeline-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 16px 35px rgba(72, 39, 70, 0.12);
+}
+
+.timeline-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.timeline-program {
+    background: #E9DFF0;
+    color: #482746;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.timeline-program.program-b {
+    background: #FCE8D8;
+    color: #A45A2C;
+}
+
+.timeline-status {
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.timeline-status.completed {
+    background: #E7F1E5;
+    color: #477345;
+}
+
+.timeline-status.ongoing {
+    background: #FFF0D9;
+    color: #A56820;
+}
+
+.timeline-period {
+    display: block;
+    color: #9163E8;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.timeline-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #482746;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.timeline-project-number {
+    display: inline-block;
+    padding: 6px 9px;
+    background: #F3EDF4;
+    border-radius: 6px;
+    color: #796477;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    margin-bottom: 15px;
+}
+
+.timeline-student {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding-top: 14px;
+    margin: 0;
+    border-top: 1px solid #EEE7E9;
+    color: #777078;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.timeline-student i {
+    color: #9163E8;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+
+/* DEVAM EDEN PROJELER */
+
+.current-project {
+    border-color: rgba(145, 99, 232, 0.3);
+    background: #FFFDFA;
+}
+
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    .timeline-year {
+        grid-template-columns: 110px 1fr;
+        gap: 20px;
+    }
+
+    .timeline::before {
+        left: 90px;
+    }
+
+    .timeline-year-marker span {
+        width: 78px;
+        height: 78px;
+        font-size: 20px;
+    }
+
+   
+}
+
+
+/* TELEFON */
+
+@media (max-width: 576px) {
+    .tubitak-timeline {
+        padding: 75px 0;
+    }
+
+    .timeline-heading {
+        margin-bottom: 55px;
+    }
+
+    .timeline-heading h2 {
+        font-size: 34px;
+    }
+
+    .timeline-heading p {
+        font-size: 14px;
+    }
+
+    .timeline {
+        padding-left: 0;
+    }
+
+    .timeline::before {
+        left: 34px;
+    }
+
+    .timeline-year {
+        display: block;
+        padding-left: 0;
+        margin-bottom: 55px;
+    }
+
+    .timeline-year-marker {
+        justify-content: flex-start;
+        margin-bottom: 22px;
+    }
+
+    .timeline-year-marker span {
+        width: 70px;
+        height: 70px;
+        font-size: 18px;
+    }
+
+    .timeline-year-content {
+        padding-left: 0;
+    }
+
+    .timeline-year-heading h3 {
+        font-size: 24px;
+    }
+
+    .timeline-card {
+        padding: 21px;
+    }
+
+    .timeline-card h4 {
+        font-size: 19px;
+    }
+}
+
+
+/* HAREKET AZALTMA TERCİHİ */
+
+@media (prefers-reduced-motion: reduce) {
+    .timeline-card,
+    .timeline-year-marker span {
+        transition: none;
+    }
+}
+
+/* TÜBİTAK sayfasında navbar ve hero çakışmasını önle */
+.tubitak-hero {
+    position: relative;
+    z-index: 1;
+}
+
+.custom-navbar {
+    position: relative;
+    z-index: 1000;
+}

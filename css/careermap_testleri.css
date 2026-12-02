@@ -601,3 +601,354 @@ a {
         background-position: center top;
     }
 }
+
+
+/* =========================================
+   CAREERMAP TESTLERİ - ÖZEL ANİMASYONLAR
+   Mor / Lila / Krem
+========================================= */
+
+:root {
+    --cm-purple: #75558F;
+    --cm-dark-purple: #482746;
+    --cm-lilac: #E9DFF0;
+    --cm-light-lilac: #F5EFF8;
+    --cm-cream: #FBF7F1;
+    --cm-champagne: #C9A77B;
+}
+
+/* GENEL SAYFA GEÇİŞİ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.tests-page {
+    overflow-x: hidden;
+    animation: cmPageOpen 0.8s ease both;
+}
+
+@keyframes cmPageOpen {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   HERO - HAREKETLİ IŞIK KÜRELERİ
+========================================= */
+
+.tests-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.hero-decoration {
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(2px);
+}
+
+.hero-decoration-one {
+    width: 280px;
+    height: 280px;
+    top: 5%;
+    right: 5%;
+    background: radial-gradient(
+        circle,
+        rgba(173, 139, 197, 0.30),
+        rgba(173, 139, 197, 0)
+    );
+    animation: cmFloatOne 9s ease-in-out infinite;
+}
+
+.hero-decoration-two {
+    width: 220px;
+    height: 220px;
+    bottom: 0;
+    left: 4%;
+    background: radial-gradient(
+        circle,
+        rgba(201, 167, 122, 0.22),
+        rgba(201, 167, 122, 0)
+    );
+    animation: cmFloatTwo 11s ease-in-out infinite;
+}
+
+@keyframes cmFloatOne {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(-25px, 30px) scale(1.12);
+    }
+}
+
+@keyframes cmFloatTwo {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(30px, -20px);
+    }
+}
+
+/* HERO YAZILARI */
+
+.tests-hero-content {
+    animation: cmHeroText 1s ease both;
+}
+
+@keyframes cmHeroText {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HERO BUTONU */
+
+.test-hero-btn {
+    transition: all 0.35s ease;
+}
+
+.test-hero-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(72, 39, 70, 0.18);
+}
+
+/* =========================================
+   TEST KARTLARI
+========================================= */
+
+.test-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* Kartların renkli üst vurgusu */
+
+.test-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    transition: height 0.35s ease;
+    z-index: -1;
+}
+
+.personality-card::before {
+    background: linear-gradient(90deg, #9C78B5, #D9BDE8);
+}
+
+.stress-card::before {
+    background: linear-gradient(90deg, #8D9FBB, #C5D5E9);
+}
+
+.career-card::before {
+    background: linear-gradient(90deg, #B99A75, #E9D6B9);
+}
+
+.test-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(72, 39, 70, 0.13);
+}
+
+.test-card:hover::before {
+    height: 7px;
+}
+
+/* KART İKONLARI */
+
+.test-card-icon {
+    transition:
+        transform 0.45s ease,
+        background-color 0.4s ease;
+}
+
+.personality-card .test-card-icon {
+    background: #F0E4F6;
+    color: #805A9B;
+}
+
+.stress-card .test-card-icon {
+    background: #E7EDF5;
+    color: #637F9F;
+}
+
+.career-card .test-card-icon {
+    background: #F3EADB;
+    color: #A17E51;
+}
+
+.test-card:hover .test-card-icon {
+    transform: rotate(-8deg) scale(1.12);
+}
+
+/* Kart bağlantısı */
+
+.test-link {
+    transition: color 0.3s ease;
+}
+
+.test-link i {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.test-link:hover i {
+    transform: translate(4px, -4px);
+}
+
+/* Kartların sırayla gelmesi */
+
+.tests-section .col-lg-4:nth-child(1) .test-card {
+    animation: cmCardEnter 0.7s 0.15s both;
+}
+
+.tests-section .col-lg-4:nth-child(2) .test-card {
+    animation: cmCardEnter 0.7s 0.3s both;
+}
+
+.tests-section .col-lg-4:nth-child(3) .test-card {
+    animation: cmCardEnter 0.7s 0.45s both;
+}
+
+@keyframes cmCardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   TEST DETAY KARTLARI
+========================================= */
+
+.test-detail-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.test-detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(72, 39, 70, 0.10);
+}
+
+.detail-icon {
+    transition: transform 0.4s ease;
+}
+
+.test-detail-card:hover .detail-icon {
+    transform: scale(1.08) rotate(5deg);
+}
+
+/* Hazırlanıyor etiketi */
+
+.coming-soon {
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.coming-soon:hover {
+    transform: translateX(5px);
+    background-color: var(--cm-lilac);
+}
+
+/* =========================================
+   BİLGİLENDİRME ALANI
+========================================= */
+
+.tests-info-box {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.tests-info-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(72, 39, 70, 0.10);
+}
+
+.info-icon {
+    animation: cmLightPulse 3s ease-in-out infinite;
+}
+
+@keyframes cmLightPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.tests-footer a {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.tests-footer a:hover {
+    color: var(--cm-champagne);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   MOBİL VE HAREKET HASSASİYETİ
+========================================= */
+
+@media (max-width: 768px) {
+    .hero-decoration-one {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-decoration-two {
+        width: 150px;
+        height: 150px;
+    }
+
+    .test-card:hover,
+    .test-detail-card:hover {
+        transform: translateY(-4px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tests-page *,
+    .tests-page *::before,
+    .tests-page *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+

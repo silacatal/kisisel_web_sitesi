@@ -758,3 +758,1144 @@
         padding: 32px 25px;
     }
 }
+
+
+
+/* ==================================================
+   ANA SAYFA - ÖZEL ANİMASYON TASARIMI
+   Cream / Lavender / Plum
+================================================== */
+
+:root {
+    --home-cream: #FBF7F1;
+    --home-lavender: #E9DFF0;
+    --home-lilac: #CDB8DD;
+    --home-plum: #482746;
+    --home-purple: #80609A;
+    --home-champagne: #C9A77B;
+}
+
+/* Sayfa taşmalarını kontrol et */
+body {
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.custom-navbar {
+    animation: homeNavEnter 0.8s ease both;
+}
+
+@keyframes homeNavEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.custom-navbar .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 3px;
+    width: 0;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--home-champagne);
+    transform: translateX(-50%);
+    transition: width 0.35s ease;
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+    width: 65%;
+}
+
+/* ==================================================
+   HERO - IŞIK VE DERİNLİK EFEKTİ
+================================================== */
+
+.hero-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+/* Büyük, yumuşak ışık lekeleri */
+.hero-section::before,
+.hero-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(12px);
+}
+
+.hero-section::before {
+    width: 440px;
+    height: 440px;
+    top: -150px;
+    right: -100px;
+    background: radial-gradient(
+        circle,
+        rgba(205, 184, 221, 0.55),
+        rgba(205, 184, 221, 0)
+    );
+    animation: heroGlowOne 11s ease-in-out infinite alternate;
+}
+
+.hero-section::after {
+    width: 380px;
+    height: 380px;
+    bottom: -160px;
+    left: -100px;
+    background: radial-gradient(
+        circle,
+        rgba(201, 167, 123, 0.24),
+        rgba(201, 167, 123, 0)
+    );
+    animation: heroGlowTwo 13s ease-in-out infinite alternate;
+}
+
+@keyframes heroGlowOne {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+    to {
+        transform: translate(-55px, 45px) scale(1.18);
+    }
+}
+
+@keyframes heroGlowTwo {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+    to {
+        transform: translate(45px, -35px) scale(1.15);
+    }
+}
+
+/* Hero yazılarının girişi */
+.hero-content {
+    animation: heroContentEnter 1s 0.15s ease both;
+}
+
+@keyframes heroContentEnter {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-label {
+    animation: heroLabelEnter 0.8s 0.25s ease both;
+}
+
+@keyframes heroLabelEnter {
+    from {
+        opacity: 0;
+        letter-spacing: 5px;
+    }
+    to {
+        opacity: 1;
+        letter-spacing: normal;
+    }
+}
+
+/* Hero başlığındaki vurgu */
+.hero-content h1 span {
+    display: inline-block;
+    background: linear-gradient(
+        100deg,
+        var(--home-plum),
+        var(--home-purple),
+        #A88DBB,
+        var(--home-plum)
+    );
+    background-size: 250% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: titleColorFlow 7s linear infinite;
+}
+
+@keyframes titleColorFlow {
+    to {
+        background-position: 250% center;
+    }
+}
+
+/* Hero butonları */
+.hero-buttons .btn {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(72, 39, 70, 0.16);
+}
+
+/* ==================================================
+   HERO GÖRSEL ALANI
+================================================== */
+
+.hero-art {
+    animation: heroArtEnter 1.1s 0.3s ease both;
+}
+
+@keyframes heroArtEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.94);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.circle-one {
+    animation: circleDriftOne 12s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.circle-two {
+    animation: circleDriftTwo 10s ease-in-out infinite;
+    transform-origin: center;
+}
+
+@keyframes circleDriftOne {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(12px, -18px) scale(1.06);
+    }
+}
+
+@keyframes circleDriftTwo {
+    0%, 100% {
+        transform: rotate(-35deg) translate(0, 0);
+    }
+    50% {
+        transform: rotate(-35deg) translate(-15px, 12px) scale(1.08);
+    }
+}
+
+
+@keyframes centerFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+.floating-note {
+    animation: noteFloat 5s ease-in-out infinite;
+    transition: box-shadow 0.3s ease;
+}
+
+.note-one {
+    animation-delay: 0s;
+}
+
+.note-two {
+    animation-delay: 1s;
+}
+
+.note-three {
+    animation-delay: 2s;
+}
+
+@keyframes noteFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.floating-note:hover {
+    box-shadow: 0 12px 28px rgba(72, 39, 70, 0.16);
+}
+
+/* ==================================================
+   BÖLÜM BAŞLIKLARI
+================================================== */
+
+.section-heading h2 {
+    transition: color 0.3s ease;
+}
+
+.section-label {
+    position: relative;
+}
+
+/* ==================================================
+   PROJELER VE TESTLER KARTLARI
+================================================== */
+
+.discovery-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transition:
+        transform 0.45s ease,
+        box-shadow 0.45s ease,
+        border-color 0.45s ease;
+}
+
+/* Kartın içinden geçen renk ışığı */
+.discovery-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 180px;
+    height: 180px;
+    top: -90px;
+    right: -90px;
+    border-radius: 50%;
+    background: rgba(205, 184, 221, 0.35);
+    filter: blur(15px);
+    transition:
+        transform 0.6s ease,
+        opacity 0.6s ease;
+    opacity: 0.65;
+}
+
+.discovery-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 22px 45px rgba(72, 39, 70, 0.14);
+}
+
+.discovery-card:hover::before {
+    transform: scale(2.2);
+    opacity: 1;
+}
+
+.project-card:hover {
+    border-color: rgba(128, 96, 154, 0.45);
+}
+
+.test-card:hover {
+    border-color: rgba(201, 167, 123, 0.65);
+}
+
+/* Kart ikonları */
+.discovery-icon {
+    transition:
+        transform 0.45s ease,
+        background-color 0.45s ease;
+}
+
+.discovery-card:hover .discovery-icon {
+    transform: rotate(-8deg) scale(1.12);
+}
+
+.discovery-card > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.discovery-card > a:hover {
+    gap: 14px;
+    color: var(--home-purple);
+}
+
+.discovery-card > a i {
+    transition: transform 0.3s ease;
+}
+
+.discovery-card > a:hover i {
+    transform: translateX(4px);
+}
+
+/* Kartın dekoratif ikonu */
+.card-decoration {
+    transition:
+        transform 0.6s ease,
+        opacity 0.4s ease;
+}
+
+.discovery-card:hover .card-decoration {
+    transform: rotate(-12deg) scale(1.12);
+    opacity: 0.22;
+}
+
+/* ==================================================
+   ARAŞTIRMA KARTLARI
+================================================== */
+
+.research-card {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background-color 0.4s ease;
+}
+
+.research-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        var(--home-purple),
+        var(--home-champagne)
+    );
+    transition: width 0.45s ease;
+}
+
+.research-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 17px 35px rgba(72, 39, 70, 0.11);
+}
+
+.research-card:hover::after {
+    width: 100%;
+}
+
+.research-card > i {
+    display: inline-block;
+    transition: transform 0.45s ease;
+}
+
+.research-card:hover > i {
+    transform: translateY(-5px) rotate(-7deg) scale(1.12);
+}
+
+/* ==================================================
+   CAREERMAP - DÖNEN YÖRÜNGELER
+================================================== */
+
+.careermap-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.career-visual {
+    position: relative;
+    perspective: 900px;
+}
+
+.career-orbit {
+    transform-origin: center;
+}
+
+.orbit-one {
+    animation: orbitRotate 24s linear infinite;
+}
+
+.orbit-two {
+    animation: orbitRotateReverse 30s linear infinite;
+}
+
+@keyframes orbitRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes orbitRotateReverse {
+    from {
+        transform: rotate(42deg);
+    }
+    to {
+        transform: rotate(-318deg);
+    }
+}
+
+.career-icon {
+    animation: careerIconFloat 4s ease-in-out infinite;
+}
+
+@keyframes careerIconFloat {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-9px) scale(1.04);
+    }
+}
+
+.career-mini-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.mini-one {
+    animation: miniFloat 5s ease-in-out infinite;
+}
+
+.mini-two {
+    animation: miniFloat 6s 0.7s ease-in-out infinite;
+}
+
+.mini-three {
+    animation: miniFloat 5.5s 1.2s ease-in-out infinite;
+}
+
+@keyframes miniFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.career-mini-card:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 12px 25px rgba(72, 39, 70, 0.14);
+}
+
+/* ==================================================
+   AKADEMİK ÖZGEÇMİŞ ALANI
+================================================== */
+
+.about-highlight {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.about-highlight:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(72, 39, 70, 0.12);
+}
+
+.about-highlight > i {
+    display: inline-block;
+    transition: transform 0.4s ease;
+}
+
+.about-highlight:hover > i {
+    transform: rotate(-8deg) scale(1.12);
+}
+
+/* ==================================================
+   SCROLL REVEAL - JS İLE TETİKLENİR
+================================================== */
+
+.js-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==================================================
+   SAYFA İLERLEME ÇİZGİSİ
+================================================== */
+
+.home-progress {
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    pointer-events: none;
+}
+
+.home-progress-bar {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #80609A,
+        #CDB8DD,
+        #C9A77B
+    );
+    box-shadow: 0 0 10px rgba(128, 96, 154, 0.4);
+}
+
+/* ==================================================
+   SAYFALAR ARASI GEÇİŞ
+================================================== */
+
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root) {
+    animation: homePageOut 0.2s ease both;
+}
+
+::view-transition-new(root) {
+    animation: homePageIn 0.4s ease both;
+}
+
+@keyframes homePageOut {
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes homePageIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==================================================
+   MOBİL UYUMLULUK
+================================================== */
+
+@media (max-width: 991px) {
+    .hero-section::before {
+        width: 280px;
+        height: 280px;
+    }
+
+    .hero-section::after {
+        width: 250px;
+        height: 250px;
+    }
+
+    .discovery-card:hover,
+    .research-card:hover,
+    .about-highlight:hover {
+        transform: translateY(-5px);
+    }
+}
+
+/* Hareket azaltma tercihi */
+@media (prefers-reduced-motion: reduce) {
+    .custom-navbar,
+    .hero-content,
+    .hero-label,
+    .hero-art,
+    .hero-center,
+    .hero-circle,
+    .floating-note,
+    .hero-section::before,
+    .hero-section::after,
+    .career-orbit,
+    .career-icon,
+    .career-mini-card {
+        animation: none !important;
+    }
+
+    .js-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-art {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .note-one {
+        left: 0;
+    }
+
+    .note-two {
+        right: 0;
+    }
+
+    .note-three {
+        left: 0;
+    }
+}
+
+/* JavaScript çalışmadığında içerikler görünür kalsın */
+.no-js .js-reveal {
+    opacity: 1;
+    transform: none;
+}
+
+/* ==================================================
+   MODERN ANA SAYFA RENK DOKUNUŞLARI
+================================================== */
+
+:root {
+    --modern-purple: #80609A;
+    --modern-lilac: #CDB8DD;
+    --modern-pink: #D9A9B7;
+    --modern-sage: #B9C9B1;
+    --modern-blue: #B9C9E5;
+}
+
+/* Hero alanına daha güçlü renk derinliği */
+.hero-section {
+    background:
+        radial-gradient(
+            circle at 85% 35%,
+            rgba(168, 141, 187, .30),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(185, 201, 177, .28),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 50% 5%,
+            rgba(217, 169, 183, .17),
+            transparent 30%
+        ),
+        linear-gradient(115deg, #FBF7F1 35%, #F0E7F4 100%);
+}
+
+/* Başlığın daha belirgin görünmesi */
+.hero-content h1 span {
+    background: linear-gradient(
+        100deg,
+        #482746,
+        #80609A,
+        #B28BC8,
+        #D09EAE,
+        #482746
+    );
+    background-size: 300% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Hero görselinin arkasındaki renkli hale */
+.hero-art::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        rgba(205, 184, 221, .55),
+        rgba(185, 201, 177, .35),
+        rgba(217, 169, 183, .30)
+    );
+    filter: blur(35px);
+    animation: modernHalo 9s ease-in-out infinite alternate;
+    z-index: 0;
+}
+
+@keyframes modernHalo {
+    from {
+        transform: scale(.9);
+        opacity: .65;
+    }
+    to {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+.hero-center {
+    z-index: 2;
+    background: linear-gradient(
+        145deg,
+        #482746,
+        #765080,
+        #9270A8
+    );
+    box-shadow:
+        0 25px 65px rgba(72, 39, 70, .22),
+        0 0 35px rgba(128, 96, 154, .20);
+}
+
+.floating-note {
+    border: 1px solid rgba(205, 184, 221, .55);
+}
+
+/* ==================================================
+   MODERN PROJE VE TEST KARTLARI
+================================================== */
+
+.project-card {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(168, 141, 187, .35),
+            transparent 40%
+        ),
+        linear-gradient(135deg, #F0E4F4, #E4D7EE);
+}
+
+.test-card {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(185, 201, 177, .45),
+            transparent 40%
+        ),
+        linear-gradient(135deg, #EAF0E5, #E9E0EF);
+}
+
+.discovery-icon {
+    color: #68466F;
+    background: rgba(255, 255, 255, .78);
+    box-shadow: 0 8px 20px rgba(72, 39, 70, .07);
+}
+
+.discovery-card:hover .discovery-icon {
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(128, 96, 154, .20);
+}
+
+.card-decoration {
+    color: rgba(105, 70, 120, .17);
+}
+
+/* ==================================================
+   MODERN ARAŞTIRMA KARTLARI
+================================================== */
+
+.research-section {
+    background:
+        radial-gradient(
+            circle at 5% 15%,
+            rgba(217, 169, 183, .18),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 95% 85%,
+            rgba(185, 201, 177, .25),
+            transparent 30%
+        ),
+        #F2EBF2;
+}
+
+.research-card {
+    background: rgba(255, 255, 255, .82);
+    backdrop-filter: blur(12px);
+    border-color: rgba(128, 96, 154, .12);
+}
+
+.research-card > i {
+    color: #72517F;
+    background: linear-gradient(
+        135deg,
+        #E9DFF0,
+        #DCD0EA
+    );
+}
+
+.research-card:hover {
+    border-color: rgba(128, 96, 154, .30);
+}
+
+/* ==================================================
+   MODERN CAREERMAP AI ALANI
+================================================== */
+
+.careermap-box {
+    position: relative;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(255, 255, 255, .50),
+            transparent 28%
+        ),
+        linear-gradient(
+            115deg,
+            #E5D7ED,
+            #E9E5F0,
+            #DCE8D9
+        );
+    border: 1px solid rgba(128, 96, 154, .13);
+    box-shadow: 0 20px 55px rgba(72, 39, 70, .07);
+}
+
+.careermap-box::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    top: -130px;
+    right: -80px;
+    border-radius: 50%;
+    background: rgba(168, 141, 187, .22);
+    filter: blur(25px);
+    pointer-events: none;
+}
+
+.career-icon {
+    background: linear-gradient(
+        145deg,
+        #482746,
+        #80609A,
+        #A88DBB
+    );
+    box-shadow:
+        0 15px 40px rgba(72, 39, 70, .20),
+        0 0 30px rgba(128, 96, 154, .18);
+}
+
+.career-mini-card {
+    border: 1px solid rgba(205, 184, 221, .45);
+    background: rgba(255, 255, 255, .94);
+}
+
+.orbit-two {
+    border-color: rgba(128, 96, 154, .55);
+}
+
+/* ==================================================
+   MODERN DETAYLAR
+================================================== */
+
+.about-preview {
+    background:
+        radial-gradient(
+            circle at 90% 50%,
+            rgba(185, 201, 177, .20),
+            transparent 30%
+        ),
+        #F2EBF2;
+}
+
+.about-highlight {
+    background: linear-gradient(
+        145deg,
+        #FBF7F1,
+        #F1E9F3
+    );
+    border-color: rgba(128, 96, 154, .15);
+}
+
+.about-highlight > i {
+    color: #72517F;
+    background: linear-gradient(
+        135deg,
+        #E9DFF0,
+        #D8C7E4
+    );
+}
+
+/* Klavye odağı */
+.custom-navbar .nav-link:focus-visible,
+.hero-buttons a:focus-visible,
+.discovery-card a:focus-visible {
+    outline: 3px solid #80609A;
+    outline-offset: 5px;
+    border-radius: 5px;
+}
+
+/* Mobilde renkli hale boyutunu küçült */
+@media (max-width: 575.98px) {
+    .hero-art::before {
+        width: 260px;
+        height: 260px;
+    }
+
+    .careermap-box {
+        box-shadow: 0 12px 30px rgba(72, 39, 70, .07);
+    }
+}
+
+/* Hareket azaltma tercihi */
+@media (prefers-reduced-motion: reduce) {
+    .hero-art::before {
+        animation: none !important;
+    }
+}
+
+/* HERO DEKORATİF KÜRELER */
+.hero-art {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero-center {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero-center::before {
+    content: "";
+    position: absolute;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    top: -45px;
+    right: -55px;
+    background: radial-gradient(
+        circle at 30% 30%,
+        rgba(255, 255, 255, 0.9),
+        rgba(205, 184, 221, 0.35),
+        rgba(128, 96, 154, 0.08)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+    animation: glassFloat 6s ease-in-out infinite;
+}
+
+.hero-center::after {
+    content: "✦";
+    position: absolute;
+    color: #C9A77B;
+    font-size: 27px;
+    left: -45px;
+    top: 15px;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+@keyframes glassFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-18px) rotate(12deg);
+    }
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.35;
+        transform: scale(0.8) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.25) rotate(35deg);
+    }
+}
+
+/* DEKORATİF NOKTA DESENLERİ */
+.discovery-section,
+.research-section,
+.careermap-section {
+    position: relative;
+}
+
+.discovery-section::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: 35px;
+    right: 4%;
+    background-image: radial-gradient(
+        rgba(128, 96, 154, 0.25) 2px,
+        transparent 2px
+    );
+    background-size: 15px 15px;
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+.research-section::before {
+    content: "";
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    bottom: 25px;
+    left: 3%;
+    background-image: radial-gradient(
+        rgba(201, 167, 122, 0.35) 2px,
+        transparent 2px
+    );
+    background-size: 13px 13px;
+    pointer-events: none;
+}
+
+/* KART DEKORASYONLARI */
+.discovery-card,
+.research-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.discovery-card::after {
+    content: "✧";
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 25px;
+    color: rgba(128, 96, 154, 0.45);
+    pointer-events: none;
+    transition: transform 0.4s ease;
+}
+
+.discovery-card:hover::after {
+    transform: rotate(45deg) scale(1.4);
+}
+
+.research-card::before {
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    top: -45px;
+    right: -35px;
+    border: 1px solid rgba(201, 167, 122, 0.4);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* SOYUT HALKA DEKORU */
+.careermap-box {
+    position: relative;
+    isolation: isolate;
+}
+
+.careermap-box::after {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    left: -75px;
+    bottom: -100px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 15px rgba(255, 255, 255, 0.06),
+        0 0 0 30px rgba(255, 255, 255, 0.04);
+    pointer-events: none;
+    z-index: -1;
+}
+

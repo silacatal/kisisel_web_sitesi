@@ -71,4 +71,35 @@ document.querySelector("#currentYear").textContent =
 
 
 
+document.addEventListener("DOMContentLoaded", () => {
+    const transition = document.querySelector(".page-transition");
+
+    if (!transition) return;
+
+    document.querySelectorAll("a[href]").forEach(link => {
+        link.addEventListener("click", event => {
+            const url = new URL(link.href, window.location.href);
+
+            if (
+                url.origin !== window.location.origin ||
+                url.pathname === window.location.pathname ||
+                link.target === "_blank" ||
+                event.ctrlKey ||
+                event.metaKey ||
+                event.shiftKey ||
+                event.altKey
+            ) {
+                return;
+            }
+
+            event.preventDefault();
+            transition.classList.add("is-active");
+
+            setTimeout(() => {
+                window.location.href = url.href;
+            }, 650);
+        });
+    });
+});
+
     
