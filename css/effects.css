@@ -1,0 +1,49 @@
+/* =====================================================
+   EKSTRA ANİMASYON VE ETKİLEŞİM KATMANI (effects.css)
+===================================================== */
+
+/* Ana sayfa kartları ve butonları için yumuşak parlama ve mikro etkileşim */
+.discovery-card,
+.research-card,
+.about-highlight,
+.careermap-box {
+    will-change: transform;
+}
+
+.btn-plum,
+.btn-outline-plum {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-plum::before,
+.btn-outline-plum::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -110%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(
+        105deg,
+        transparent 0%,
+        rgba(255, 255, 255, .28) 50%,
+        transparent 100%
+    );
+    transform: skewX(-20deg);
+    transition: left .65s cubic-bezier(.22, 1, .36, 1);
+    pointer-events: none;
+}
+
+.btn-plum:hover::before,
+.btn-outline-plum:hover::before {
+    left: 135%;
+}
+
+/* Hareket azaltma tercihi */
+@media (prefers-reduced-motion: reduce) {
+    .btn-plum::before,
+    .btn-outline-plum::before {
+        display: none;
+    }
+}

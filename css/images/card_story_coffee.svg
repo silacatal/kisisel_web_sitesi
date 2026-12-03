@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF7F1"/>
+      <stop offset="55%" stop-color="#F4F6EE"/>
+      <stop offset="100%" stop-color="#E7EDE2"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.72" cy="0.28" r="0.45">
+      <stop offset="0%" stop-color="#EED7B4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#EED7B4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mugGrad" x1="295" y1="220" x2="485" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EFE4D7"/>
+    </linearGradient>
+    <linearGradient id="deskGrad" x1="0" y1="355" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE4D3"/>
+      <stop offset="100%" stop-color="#E3D4BE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Cream & Sage Backdrop -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+  <circle cx="570" cy="130" r="220" fill="url(#sunGlow)"/>
+  <ellipse cx="145" cy="120" rx="135" ry="90" fill="#E9DFF0" opacity="0.42"/>
+  <ellipse cx="660" cy="310" rx="150" ry="85" fill="#DCE5D7" opacity="0.65"/>
+
+  <!-- Cozy Desk Surface -->
+  <path d="M0 358 Q400 348 800 362 L800 450 L0 450 Z" fill="url(#deskGrad)"/>
+  <path d="M0 358 Q400 348 800 362" stroke="#C9A77B" stroke-width="2" stroke-opacity="0.45"/>
+
+  <!-- Soft Shadow Under Saucer -->
+  <ellipse cx="395" cy="376" rx="142" ry="18" fill="#482746" opacity="0.10"/>
+
+  <!-- Ceramic Saucer -->
+  <ellipse cx="392" cy="364" rx="126" ry="20" fill="#FFFDF9" stroke="#482746" stroke-width="2.4"/>
+  <ellipse cx="392" cy="362" rx="88" ry="11" fill="#F3EAE0" stroke="#C9A77B" stroke-width="1.4"/>
+
+  <!-- Mug Handle -->
+  <path d="M475 245 C522 242 526 312 472 315" stroke="#482746" stroke-width="9" stroke-linecap="round"/>
+  <path d="M475 245 C522 242 526 312 472 315" stroke="#FFFDF8" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Ceramic Mug Body -->
+  <path d="M304 222 L480 222 L470 336 C468 355 442 365 392 365 C342 365 316 355 314 336 Z" fill="url(#mugGrad)" stroke="#482746" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="392" cy="222" rx="88" ry="17" fill="#FAF2E8" stroke="#482746" stroke-width="2.4"/>
+  <!-- Coffee Surface -->
+  <ellipse cx="392" cy="225" rx="76" ry="12" fill="#8B614C"/>
+  <path d="M352 225 Q392 232 432 225" stroke="#DFC39B" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Decorative Mug Band & Botanical Motif -->
+  <path d="M312 292 Q392 308 472 292" stroke="#C9A77B" stroke-width="2" stroke-dasharray="5 5" opacity="0.7"/>
+  <circle cx="392" cy="272" r="14" fill="#DCE5D7" opacity="0.75"/>
+  <path d="M392 263 C396 268 396 276 392 281 C388 276 388 268 392 263 Z" fill="#482746" opacity="0.78"/>
+
+  <!-- Swirling Aromatic Steam -->
+  <path d="M358 198 C342 168 378 148 356 115 C346 100 356 84 366 74" stroke="#B9C9B1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M394 195 C414 162 376 136 402 100 C414 84 405 64 395 56" stroke="#C9A77B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M430 202 C448 176 420 152 440 124" stroke="#A987A4" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Botanical Sage Leaves Floating -->
+  <g stroke="#482746" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 344 C192 290 218 242 252 212" fill="none"/>
+    <path d="M212 290 C186 284 176 264 194 252 C208 262 214 276 212 290 Z" fill="#B9C9B1"/>
+    <path d="M225 260 C250 250 258 232 242 222 C228 230 223 245 225 260 Z" fill="#DCE5D7"/>
+    <path d="M206 320 C178 318 166 300 184 288 C198 296 205 308 206 320 Z" fill="#DCE5D7"/>
+
+    <path d="M585 338 C606 286 588 238 556 206" fill="none"/>
+    <path d="M584 286 C610 278 620 258 602 248 C588 258 582 272 584 286 Z" fill="#B9C9B1"/>
+    <path d="M572 252 C548 242 542 224 558 216 C572 224 576 238 572 252 Z" fill="#DCE5D7"/>
+  </g>
+
+  <!-- Golden Sparkle Stars -->
+  <path d="M278 135 L282 146 L293 150 L282 154 L278 165 L274 154 L263 150 L274 146 Z" fill="#C9A77B"/>
+  <path d="M510 112 L514 121 L523 125 L514 129 L510 138 L506 129 L497 125 L506 121 Z" fill="#C9A77B"/>
+  <circle cx="318" cy="110" r="4" fill="#EFC9BD"/>
+  <circle cx="486" cy="166" r="4.5" fill="#C9A77B" opacity="0.7"/>
+  <circle cx="545" cy="182" r="3" fill="#482746" opacity="0.35"/>
+</svg>

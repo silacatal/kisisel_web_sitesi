@@ -1,6 +1,9 @@
 .tubitak-stats {
     padding: 100px 8%;
-    background: var(--cream, #FBF7F1);
+    background:
+        radial-gradient(circle at 12% 18%, rgba(230, 212, 247, .70), transparent 34%),
+        radial-gradient(circle at 90% 82%, rgba(196, 224, 191, .48), transparent 34%),
+        #FDF9F4;
     text-align: center;
 }
 
@@ -9,7 +12,7 @@
 }
 
 .stats-label {
-    color: var(--plum, #482746);
+    color: #7C4FB0;
     letter-spacing: 4px;
     font-size: 12px;
     font-weight: 700;
@@ -18,12 +21,12 @@
 .stats-heading h2 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(32px, 5vw, 48px);
-    color: var(--plum, #482746);
+    color: #4A2559;
     margin: 15px 0;
 }
 
 .stats-heading p {
-    color: #777;
+    color: #6C5D72;
 }
 
 .stats-container {
@@ -36,22 +39,54 @@
 
 .stat-card {
     padding: 40px 20px;
+    border: 1px solid rgba(224, 169, 88, 0.28);
     border-radius: 25px;
-    background: white;
-    box-shadow: 0 10px 35px rgba(72, 39, 70, 0.08);
-    transition: transform 0.3s ease;
+    background: linear-gradient(155deg, #FFFFFF 0%, #FBF0DC 100%);
+    box-shadow: 0 10px 35px rgba(74, 37, 89, 0.08);
+    transition: transform 0.35s cubic-bezier(.22, 1, .36, 1), box-shadow 0.35s ease;
 }
 
 .stat-card:nth-child(2) {
-    background: var(--lavender, #E9DFF0);
+    border-color: rgba(124, 79, 176, 0.22);
+    background: linear-gradient(155deg, #FFFFFF 0%, #EFE2FA 100%);
 }
 
 .stat-card:nth-child(3) {
-    background: var(--sage, #B9C9B1);
+    border-color: rgba(90, 127, 94, 0.22);
+    background: linear-gradient(155deg, #FFFFFF 0%, #DCEAD6 100%);
 }
 
 .stat-card:hover {
     transform: translateY(-10px);
+    box-shadow: 0 18px 42px rgba(74, 37, 89, 0.15);
+}
+
+.stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 14px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .92);
+    color: #C08332;
+    font-size: 24px;
+    box-shadow: 0 6px 18px rgba(74, 37, 89, .09);
+    transition: transform .35s ease;
+}
+
+.stat-card:nth-child(2) .stat-icon {
+    color: #7C4FB0;
+}
+
+.stat-card:nth-child(3) .stat-icon {
+    background: #E6EFE8;
+    color: #55725C;
+}
+
+.stat-card:hover .stat-icon {
+    transform: rotate(-8deg) scale(1.1);
 }
 
 .stat-number {
@@ -59,7 +94,7 @@
     font-family: 'Playfair Display', serif;
     font-size: 65px;
     font-weight: 700;
-    color: var(--plum, #482746);
+    color: #4A2559;
 }
 
 .stat-title {
@@ -67,7 +102,7 @@
     margin-top: 10px;
     font-size: 15px;
     font-weight: 600;
-    color: #482746;
+    color: #4A2559;
 }
 
 @media (max-width: 768px) {
@@ -88,7 +123,7 @@
 .tubitak-projects {
     position: relative;
     padding: 120px 0 130px;
-    background: #F7F2EC;
+    background: linear-gradient(150deg, #F6EEFC 0%, #FDF9F4 52%, #F4EBFC 100%);
     overflow: hidden;
 }
 
@@ -98,11 +133,11 @@
     position: absolute;
     width: 350px;
     height: 350px;
-    background: #E9DFF0;
+    background: #E6D4F7;
     border-radius: 50%;
     top: 100px;
     right: -180px;
-    opacity: 0.55;
+    opacity: 0.72;
     filter: blur(2px);
     pointer-events: none;
 }
@@ -112,11 +147,11 @@
     position: absolute;
     width: 280px;
     height: 280px;
-    background: #B9C9B1;
+    background: #DCE6DD;
     border-radius: 50%;
     bottom: 80px;
     left: -150px;
-    opacity: 0.35;
+    opacity: 0.45;
     pointer-events: none;
 }
 
@@ -137,8 +172,8 @@
 .projects-heading .section-label {
     display: inline-block;
     padding: 9px 18px;
-    background: #E9DFF0;
-    color: #482746;
+    background: linear-gradient(135deg, #EFE2FA, #F6EEFD);
+    color: #4A2559;
     border-radius: 30px;
     font-family: 'DM Sans', sans-serif;
     font-size: 11px;
@@ -152,7 +187,7 @@
     font-size: clamp(38px, 5vw, 58px);
     line-height: 1.2;
     font-weight: 600;
-    color: #482746;
+    color: #4A2559;
     margin-bottom: 22px;
     letter-spacing: -1.5px;
 }
@@ -160,7 +195,7 @@
 .projects-heading p {
     max-width: 570px;
     margin: 0 auto;
-    color: #777078;
+    color: #6C5D72;
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
     line-height: 1.9;
@@ -182,10 +217,10 @@
     flex-direction: column;
     min-height: 310px;
     padding: 32px;
-    border: 1px solid rgba(72, 39, 70, 0.10);
+    border: 1px solid rgba(124, 79, 176, 0.14);
     border-radius: 24px;
-    background: #FFFCF8;
-    box-shadow: 0 8px 30px rgba(72, 39, 70, 0.045);
+    background: linear-gradient(170deg, #FFFFFF 55%, #FAF3FE 100%);
+    box-shadow: 0 8px 30px rgba(74, 37, 89, 0.06);
     transition: transform 0.35s ease,
                 box-shadow 0.35s ease,
                 border-color 0.35s ease;
@@ -200,28 +235,28 @@
     left: 0;
     width: 100%;
     height: 5px;
-    background: #B9C9B1;
+    background: #6F8E75;
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.4s ease;
 }
 
 .project-card:nth-child(4n + 2)::before {
-    background: #397BFF;
+    background: #4D82B8;
 }
 
 .project-card:nth-child(4n + 3)::before {
-    background: #FF873D;
+    background: #E0A958;
 }
 
 .project-card:nth-child(4n + 4)::before {
-    background: #9163E8;
+    background: #7C4FB0;
 }
 
 .project-card:hover {
     transform: translateY(-9px);
-    box-shadow: 0 20px 45px rgba(72, 39, 70, 0.12);
-    border-color: rgba(72, 39, 70, 0.18);
+    box-shadow: 0 20px 45px rgba(74, 37, 89, 0.14);
+    border-color: rgba(124, 79, 176, 0.36);
 }
 
 .project-card:hover::before {
@@ -245,8 +280,8 @@
     justify-content: center;
     padding: 8px 14px;
     border-radius: 8px;
-    background: #E9DFF0;
-    color: #482746;
+    background: #EFE2FA;
+    color: #5D3472;
     font-family: 'DM Sans', sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -255,7 +290,7 @@
 
 .project-period {
     display: block;
-    color: #A08D9C;
+    color: #7C4FB0;
     font-family: 'DM Sans', sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -279,13 +314,13 @@
 }
 
 .project-status.completed {
-    background: #E7F1E5;
-    color: #477345;
+    background: #E6EFE8;
+    color: #4A6650;
 }
 
 .project-status.ongoing {
-    background: #FFF0D9;
-    color: #A56820;
+    background: #F8DFB4;
+    color: #9A5E14;
 }
 
 
@@ -336,7 +371,7 @@
 
 .project-student i {
     flex-shrink: 0;
-    color: #9163E8;
+    color: #7C4FB0;
     font-size: 16px;
     margin-top: 2px;
 }
@@ -345,12 +380,12 @@
 /* DEVAM EDEN PROJELER */
 
 .ongoing-card {
-    background: #FFFCF7;
+    background: linear-gradient(170deg, #FFFFFF 55%, #F9EFFB 100%);
 }
 
 .ongoing-card .project-program {
-    background: #FCE8D8;
-    color: #A45A2C;
+    background: #FCE2DE;
+    color: #B85360;
 }
 
 
@@ -417,7 +452,10 @@
 .tubitak-timeline {
     position: relative;
     padding: 120px 0;
-    background: #FBF7F1;
+    background:
+        radial-gradient(circle at 8% 15%, rgba(230, 212, 247, .68), transparent 34%),
+        radial-gradient(circle at 92% 75%, rgba(244, 200, 194, .34), transparent 34%),
+        #FDF9F4;
     overflow: hidden;
 }
 
@@ -430,8 +468,8 @@
 .timeline-label {
     display: inline-block;
     padding: 9px 18px;
-    background: #E9DFF0;
-    color: #482746;
+    background: linear-gradient(135deg, #EFE2FA, #F6EEFD);
+    color: #4A2559;
     border-radius: 30px;
     font-family: 'DM Sans', sans-serif;
     font-size: 11px;
@@ -443,13 +481,13 @@
 .timeline-heading h2 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(36px, 5vw, 55px);
-    color: #482746;
+    color: #4A2559;
     line-height: 1.25;
     margin-bottom: 20px;
 }
 
 .timeline-heading h2 span {
-    color: #9163E8;
+    color: #7C4FB0;
     font-style: italic;
 }
 
@@ -457,7 +495,7 @@
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
     line-height: 1.8;
-    color: #777078;
+    color: #6C5D72;
 }
 
 
@@ -478,10 +516,10 @@
     width: 2px;
     background: linear-gradient(
         to bottom,
-        #B9C9B1,
-        #9163E8,
-        #397BFF,
-        #FF873D
+        #6F8E75,
+        #7C4FB0,
+        #4D82B8,
+        #E0A958
     );
 }
 
@@ -515,10 +553,10 @@
     width: 90px;
     height: 90px;
     border-radius: 50%;
-    background: #E9DFF0;
-    color: #482746;
-    border: 7px solid #FBF7F1;
-    outline: 2px solid #B9C9B1;
+    background: #EFE2FA;
+    color: #4A2559;
+    border: 7px solid #FDF9F4;
+    outline: 2px solid #85A38A;
     font-family: 'Playfair Display', serif;
     font-size: 23px;
     font-weight: 700;
@@ -527,15 +565,15 @@
 
 .timeline-year:hover .timeline-year-marker span {
     transform: scale(1.08) rotate(-5deg);
-    background: #482746;
+    background: linear-gradient(135deg, #5D3472, #7C4FB0);
     color: white;
-    outline-color: #9163E8;
+    outline-color: #E0A958;
 }
 
 .timeline-year-marker.current-year span {
-    background: #482746;
+    background: linear-gradient(135deg, #5D3472, #7C4FB0);
     color: white;
-    outline-color: #9163E8;
+    outline-color: #85A38A;
 }
 
 
@@ -553,14 +591,14 @@
 .timeline-year-heading h3 {
     font-family: 'Playfair Display', serif;
     font-size: 29px;
-    color: #482746;
+    color: #4A2559;
     margin: 0;
 }
 
 .timeline-year-heading > span {
     padding: 8px 15px;
-    background: #E9DFF0;
-    color: #482746;
+    background: #E6EFE8;
+    color: #4A6650;
     border-radius: 20px;
     font-family: 'DM Sans', sans-serif;
     font-size: 12px;
@@ -578,17 +616,53 @@
 }
 
 .timeline-card {
+    position: relative;
     width: 100%;
-}
-
-.timeline-card {
+    overflow: hidden;
     padding: 25px;
     border-radius: 20px;
-    background: #FFFFFF;
-    border: 1px solid #EEE7E9;
+    background: linear-gradient(170deg, #FFFFFF 55%, #FAF7FB 100%);
+    border: 1px solid #EAE1EA;
     box-shadow: 0 8px 25px rgba(72, 39, 70, 0.05);
-    transition: transform 0.35s ease,
-                box-shadow 0.35s ease;
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+        opacity 0.65s cubic-bezier(.22, 1, .36, 1),
+        transform 0.45s cubic-bezier(.22, 1, .36, 1),
+        box-shadow 0.35s ease;
+}
+
+.timeline-card.timeline-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-year-marker {
+    opacity: 0;
+    transform: scale(.9);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(.22, 1, .36, 1);
+}
+
+.timeline-year-marker.timeline-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Yıllara göre canlı pastel kart renk dokunuşları */
+.timeline-year:nth-child(1) .timeline-card {
+    background: linear-gradient(165deg, #FFFFFF 42%, #E2EFE0 100%);
+}
+
+.timeline-year:nth-child(2) .timeline-card {
+    background: linear-gradient(165deg, #FFFFFF 42%, #EAE2FA 100%);
+}
+
+.timeline-year:nth-child(3) .timeline-card {
+    background: linear-gradient(165deg, #FFFFFF 42%, #ECE6FB 100%);
+}
+
+.timeline-year:nth-child(4) .timeline-card {
+    background: linear-gradient(165deg, #FFFFFF 42%, #FCECDD 100%);
 }
 
 
@@ -612,24 +686,24 @@
     transform: scaleX(1);
 }
 
-/* 2022 - Adaçayı yeşili */
+/* 2022 - Adaçayı Yeşili Çizgi */
 .timeline-year:nth-child(1) .timeline-card::before {
-    background: #72A887;
+    background: #6F8E75;
 }
 
-/* 2023 - Lavanta */
+/* 2023 - Canlı Lila */
 .timeline-year:nth-child(2) .timeline-card::before {
-    background: #9163E8;
+    background: #7C4FB0;
 }
 
-/* 2024 - Mavi */
+/* 2024 - Sabah Mavisi */
 .timeline-year:nth-child(3) .timeline-card::before {
-    background: #9cbcfb;
+    background: #6B89C9;
 }
 
-/* 2025 - Sıcak turuncu */
+/* 2025 - Sıcak Bal Altın */
 .timeline-year:nth-child(4) .timeline-card::before {
-    background: #f3a677;
+    background: #E0A958;
 }
 
 .timeline-card:hover::before {
@@ -639,7 +713,7 @@
 
 .timeline-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 16px 35px rgba(72, 39, 70, 0.12);
+    box-shadow: 0 16px 35px rgba(74, 37, 89, 0.14);
 }
 
 .timeline-card-top {
@@ -652,8 +726,8 @@
 }
 
 .timeline-program {
-    background: #E9DFF0;
-    color: #482746;
+    background: #EFE2FA;
+    color: #5D3472;
     padding: 7px 12px;
     border-radius: 8px;
     font-family: 'DM Sans', sans-serif;
@@ -662,8 +736,8 @@
 }
 
 .timeline-program.program-b {
-    background: #FCE8D8;
-    color: #A45A2C;
+    background: #FCE2DE;
+    color: #B85360;
 }
 
 .timeline-status {
@@ -675,18 +749,18 @@
 }
 
 .timeline-status.completed {
-    background: #E7F1E5;
-    color: #477345;
+    background: #E6EFE8;
+    color: #4A6650;
 }
 
 .timeline-status.ongoing {
-    background: #FFF0D9;
-    color: #A56820;
+    background: #F8DFB4;
+    color: #9A5E14;
 }
 
 .timeline-period {
     display: block;
-    color: #9163E8;
+    color: #7C4FB0;
     font-family: 'DM Sans', sans-serif;
     font-size: 11px;
     font-weight: 700;
@@ -698,7 +772,7 @@
     font-family: 'Playfair Display', serif;
     font-size: 20px;
     line-height: 1.5;
-    color: #482746;
+    color: #4A2559;
     font-weight: 600;
     margin-bottom: 18px;
 }
@@ -706,9 +780,9 @@
 .timeline-project-number {
     display: inline-block;
     padding: 6px 9px;
-    background: #F3EDF4;
+    background: rgba(255, 255, 255, .82);
     border-radius: 6px;
-    color: #796477;
+    color: #6C5D72;
     font-family: 'DM Sans', sans-serif;
     font-size: 10px;
     margin-bottom: 15px;
@@ -720,15 +794,15 @@
     gap: 9px;
     padding-top: 14px;
     margin: 0;
-    border-top: 1px solid #EEE7E9;
-    color: #777078;
+    border-top: 1px solid rgba(124, 79, 176, .14);
+    color: #6C5D72;
     font-family: 'DM Sans', sans-serif;
     font-size: 12px;
     line-height: 1.7;
 }
 
 .timeline-student i {
-    color: #9163E8;
+    color: #64846B;
     font-size: 15px;
     flex-shrink: 0;
 }
@@ -835,13 +909,210 @@
     }
 }
 
-/* TÜBİTAK sayfasında navbar ve hero çakışmasını önle */
+/* Hero alanı ve kapanış alanı için renk zenginleştirmesi */
 .tubitak-hero {
     position: relative;
     z-index: 1;
+    padding: 155px 0 95px;
+    background:
+        radial-gradient(circle at 85% 24%, rgba(230, 212, 247, .82), transparent 38%),
+        radial-gradient(circle at 12% 80%, rgba(196, 224, 191, .52), transparent 36%),
+        radial-gradient(circle at 52% 48%, rgba(244, 200, 194, .32), transparent 44%),
+        linear-gradient(125deg, #FDF9F4 0%, #EFE2FA 56%, #EAF3E7 100%);
+    overflow: hidden;
 }
 
-.custom-navbar {
+.tubitak-hero .container {
     position: relative;
-    z-index: 1000;
+    z-index: 2;
+}
+
+.tubitak-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.tubitak-label {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 22px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(239, 226, 250, .94), rgba(247, 238, 254, .94));
+    border: 1px solid rgba(124, 79, 176, .24);
+    color: #5D3472;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.tubitak-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 5.5vw, 66px);
+    line-height: 1.14;
+    font-weight: 600;
+    color: #4A2559;
+    letter-spacing: -1.4px;
+    margin: 0;
+}
+
+.tubitak-hero-content h1 span {
+    color: #7C4FB0;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.tubitak-hero .hero-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.tubitak-hero .hero-decoration-one {
+    width: 260px;
+    height: 260px;
+    top: -40px;
+    right: 6%;
+    background: radial-gradient(circle, rgba(166, 123, 212, .42), transparent 72%);
+    animation: tubitakFloatA 9s ease-in-out infinite;
+}
+
+.tubitak-hero .hero-decoration-two {
+    width: 190px;
+    height: 190px;
+    bottom: -55px;
+    right: 22%;
+    background: radial-gradient(circle, rgba(142, 169, 147, .34), transparent 72%);
+    animation: tubitakFloatB 11s ease-in-out infinite;
+}
+
+.tubitak-hero .hero-decoration-three {
+    width: 120px;
+    height: 120px;
+    top: 38%;
+    right: 3%;
+    border: 1.5px solid rgba(224, 169, 88, .58);
+    animation: tubitakFloatA 8s ease-in-out infinite reverse;
+}
+
+@keyframes tubitakFloatA {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-14px) scale(1.05);
+    }
+}
+
+@keyframes tubitakFloatB {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(12px, -10px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tubitak-hero .hero-decoration-one,
+    .tubitak-hero .hero-decoration-two,
+    .tubitak-hero .hero-decoration-three {
+        animation: none !important;
+    }
+}
+
+.tubitak-closing {
+    padding: 85px 0;
+    text-align: center;
+    background:
+        radial-gradient(circle at 18% 25%, rgba(196, 224, 191, .54), transparent 36%),
+        radial-gradient(circle at 82% 75%, rgba(230, 212, 247, .74), transparent 36%),
+        linear-gradient(135deg, #EFE2FA 0%, #FDF9F4 52%, #EAF3E7 100%);
+}
+
+.tubitak-closing .closing-content {
+    max-width: 680px;
+    margin: auto;
+}
+
+.tubitak-closing h2 {
+    margin: 18px 0 14px;
+    color: #4A2559;
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.tubitak-closing p {
+    margin: 0 auto;
+    max-width: 540px;
+    color: #6C5D72;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .timeline-card,
+    .timeline-year-marker {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* Hero açıklama yazısı */
+.tubitak-hero-content p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0.1px;
+    color: #5D4A64;
+    max-width: 580px;
+}
+
+/* HERO AÇIKLAMA – DEKORATİF TASARIM */
+.tubitak-hero-content p {
+    position: relative;
+    max-width: 570px;
+    margin-top: 28px;
+    padding: 18px 22px 18px 26px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.9;
+    letter-spacing: 0.2px;
+
+    color: #4A2559;
+    background: linear-gradient(125deg, rgba(239, 226, 250, 0.78), rgba(248, 236, 253, 0.70));
+
+    border-left: 4px solid #7C4FB0;
+    border-radius: 0 16px 16px 0;
+
+    box-shadow: 0 8px 25px rgba(74, 37, 89, 0.08);
+
+    transition: all 0.35s ease;
+}
+
+/* Üzerine gelince hafif hareket */
+.tubitak-hero-content p:hover {
+    transform: translateX(6px);
+    background: linear-gradient(125deg, rgba(230, 212, 247, 0.90), rgba(244, 228, 252, 0.85));
+    box-shadow: 0 12px 28px rgba(74, 37, 89, 0.12);
+}
+
+/* İstatistik kartlarının tıklanabilir görünümü */
+.stats-container .stat-card {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+/* Tıklanınca yumuşak kaydırma */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbarın hedeflenen alanı kapatmaması */
+.timeline-year {
+    scroll-margin-top: 110px;
 }

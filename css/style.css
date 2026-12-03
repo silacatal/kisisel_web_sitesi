@@ -5,21 +5,21 @@
 
 /* RENK DEĞİŞKENLERİ */
 :root {
-    --primary: #59445F;
-    --secondary: #DCE9D5;
-    --accent: #EFC9BD;
-    --lavender: #E9D9EA;
-    --cream: #F8F3E9;
-    --gold: #D9B96E;
-    --text: #514B52;
+    --primary: #5D3472;
+    --secondary: #DCEAD6;
+    --accent: #F4C8C2;
+    --lavender: #E6D4F7;
+    --cream: #FDF9F4;
+    --gold: #DCAA66;
+    --text: #443948;
     --white: #FFFFFF;
 
-    --plum: #59445F;
-    --plum-dark: #45334D;
-    --lavender-dark: #CBB5C9;
-    --muted: #81727F;
-    --champagne: #D9B96E;
-    --shadow: 0 15px 35px rgba(72, 39, 70, .10);
+    --plum: #5D3472;
+    --plum-dark: #422054;
+    --lavender-dark: #C4A6E2;
+    --muted: #6C5D72;
+    --champagne: #DCAA66;
+    --shadow: 0 15px 38px rgba(74, 37, 89, .12);
 }
 
 /* GENEL SIFIRLAMA */

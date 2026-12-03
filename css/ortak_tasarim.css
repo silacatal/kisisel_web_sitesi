@@ -3,6 +3,14 @@
    BAHAR TEMASI - ORTAK TASARIM
 ===================================== */
 
+:root {
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --home-champagne: #E0A958;
+    --bs-font-sans-serif: var(--font-body);
+    --bs-body-font-family: var(--font-body);
+}
+
 /* Sayfa başlıklarının navbar altında kalmasını önle */
 .projects-hero,
 .about-hero,
@@ -13,7 +21,7 @@
 
 /* Ortak bölüm etiketleri */
 .section-label {
-    color: #795A7B;
+    color: #6B428A;
     letter-spacing: 2.5px;
 }
 
@@ -34,7 +42,7 @@
     position: absolute;
     top: 105px;
     left: 5%;
-    color: rgba(169, 135, 164, .25);
+    color: rgba(139, 95, 184, .28);
     font-size: 90px;
     transform: rotate(-20deg);
     pointer-events: none;
@@ -48,7 +56,7 @@
     position: absolute;
     right: 7%;
     bottom: 20px;
-    color: rgba(217, 185, 110, .35);
+    color: rgba(111, 142, 117, .36);
     font-size: 65px;
     transform: rotate(18deg);
     pointer-events: none;
@@ -57,42 +65,30 @@
 /* SAYFA ARKA PLANLARI */
 .projects-hero {
     background:
-        radial-gradient(
-            circle at 90% 15%,
-            rgba(233, 217, 234, .8),
-            transparent 28%
-        ),
-        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+        radial-gradient(circle at 88% 18%, rgba(214, 184, 244, .76), transparent 34%),
+        radial-gradient(circle at 12% 82%, rgba(196, 224, 191, .52), transparent 34%),
+        linear-gradient(135deg, #FDF9F4 0%, #EFE2FA 58%, #EAF3E7 100%);
 }
 
 .about-hero {
     background:
-        radial-gradient(
-            circle at 10% 20%,
-            rgba(220, 233, 213, .7),
-            transparent 30%
-        ),
-        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+        radial-gradient(circle at 12% 20%, rgba(214, 184, 244, .72), transparent 34%),
+        radial-gradient(circle at 85% 30%, rgba(196, 224, 191, .48), transparent 34%),
+        linear-gradient(135deg, #FDF9F4 0%, #EFE2FA 60%, #ECF4EA 100%);
 }
 
 .contact-hero {
     background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(239, 201, 189, .55),
-            transparent 30%
-        ),
-        linear-gradient(135deg, #F8F3E9, #F0E7F0);
+        radial-gradient(circle at 85% 22%, rgba(244, 200, 194, .54), transparent 34%),
+        radial-gradient(circle at 14% 78%, rgba(196, 224, 191, .50), transparent 32%),
+        linear-gradient(135deg, #FDF9F4 0%, #EFE2FA 58%, #EBF4E9 100%);
 }
 
 .career-hero {
     background:
-        radial-gradient(
-            circle at 90% 20%,
-            rgba(220, 233, 213, .7),
-            transparent 30%
-        ),
-        linear-gradient(120deg, #F8F3E9, #F0E7F0);
+        radial-gradient(circle at 88% 20%, rgba(196, 224, 191, .58), transparent 34%),
+        radial-gradient(circle at 10% 80%, rgba(214, 184, 244, .68), transparent 32%),
+        linear-gradient(120deg, #FDF9F4 0%, #EFE2FA 56%, #EAF3E7 100%);
 }
 
 /* KARTLAR */
@@ -180,18 +176,14 @@
 /* İLETİŞİM SAYFASI */
 .contact-info {
     background:
-        radial-gradient(
-            circle at 95% 5%,
-            rgba(255,255,255,.7),
-            transparent 30%
-        ),
-        #DCE9D5;
+        radial-gradient(circle at 95% 5%, rgba(255, 255, 255, .78), transparent 34%),
+        linear-gradient(145deg, #EFE2FA 0%, #E2EFE0 100%);
 }
 
 .contact-form {
     background: #FFFFFF;
-    box-shadow: 0 12px 35px rgba(72,39,70,.06);
-    border: 1px solid rgba(89,68,95,.08);
+    box-shadow: 0 12px 35px rgba(74, 37, 89, .08);
+    border: 1px solid rgba(139, 95, 184, .14);
 }
 
 .contact-item {
@@ -199,7 +191,7 @@
 }
 
 .contact-icon {
-    background: #E9D9EA;
+    background: #EFE2FA;
     border-radius: 50%;
     transition: transform .3s ease;
 }
@@ -221,21 +213,21 @@
 .contact-button {
     border-radius: 30px;
     padding: 14px 25px;
-    background: var(--primary);
+    background: linear-gradient(135deg, #5D3472, #8B5FB8);
 }
 
 .contact-button:hover {
-    background: #765477;
+    background: linear-gradient(135deg, #422054, #70439E);
     transform: translateY(-2px);
 }
 
 /* PROJELER SAYFASI */
 .careermap-visual {
-    background: linear-gradient(135deg, #E9D9EA, #EFC9BD);
+    background: linear-gradient(135deg, #E6D4F7, #F4C8C2);
 }
 
 .tubitak-visual {
-    background: linear-gradient(135deg, #DCE9D5, #F0E5CE);
+    background: linear-gradient(135deg, #E2EFE0, #C2DBBE);
 }
 
 .project-content {
@@ -243,17 +235,17 @@
 }
 
 .project-tags span {
-    background: #F2EBF2;
-    border: 1px solid rgba(89,68,95,.05);
+    background: #EFE2FA;
+    border: 1px solid rgba(139, 95, 184, .12);
 }
 
 /* CAREERMAP SAYFASI */
 .career-highlight {
-    background: linear-gradient(120deg, #E9D9EA, #F8F3E9);
+    background: linear-gradient(120deg, #EFE2FA, #E4F0E2);
 }
 
 .ai-report-box {
-    background: linear-gradient(120deg, #E9D9EA, #DCE9D5);
+    background: linear-gradient(120deg, #E6D4F7 0%, #FAF3FE 48%, #DCEAD6 100%);
 }
 
 .career-test-card {
@@ -265,12 +257,12 @@
     box-shadow: 0 4px 20px rgba(72,39,70,.04);
 }
 
-/* YENİ LOGO TASARIMI */
+/* LOGO VE MARKA TİPOGRAFİSİ */
 
 .brand-logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
     text-decoration: none;
     padding: 5px 0;
 }
@@ -282,6 +274,12 @@
     flex-shrink: 0;
 }
 
+.brand-mark {
+    width: 76px;
+    height: 76px;
+    flex-shrink: 0;
+}
+
 .brand-copy {
     display: flex;
     flex-direction: column;
@@ -289,86 +287,833 @@
 }
 
 .brand-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
+    font-family: var(--font-display);
+    font-size: 26px;
     font-weight: 600;
     color: #482746;
-    line-height: 1.3;
+    line-height: 1.25;
+    letter-spacing: -.4px;
 }
 
 .brand-caption {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: #8c718a;
-    margin-top: 4px;
+    display: block;
+    margin-top: 6px;
+    font-family: var(--font-body);
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    color: #876E86;
 }
 
-/* MOBİL UYUMLULUK */
-
 @media (max-width: 576px) {
-
     .brand-emblem {
         width: 58px;
         height: 52px;
     }
 
-    .brand-name {
-        font-size: 17px;
-    }
-
-    .brand-caption {
-        font-size: 7px;
-        letter-spacing: 1px;
-    }
-
-}
-
-/* LOGO YENİ TASARIM */
-
-.brand-logo {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.brand-mark {
-    width: 76px;
-    height: 76px;
-    flex-shrink: 0;
-}
-
-.brand-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    font-weight: 700;
-    color: #482746;
-    letter-spacing: -.5px;
-}
-
-.brand-caption {
-    display: block;
-    margin-top: 7px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 1.3px;
-    color: #927A91;
-}
-
-@media (max-width: 576px) {
     .brand-mark {
         width: 58px;
         height: 58px;
     }
 
     .brand-name {
-        font-size: 21px;
+        font-size: 20px;
     }
 
     .brand-caption {
-        font-size: 8px;
+        font-size: 8.5px;
         letter-spacing: .7px;
     }
 }
 
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.custom-navbar {
+    animation: homeNavEnter 0.8s ease both;
+}
+
+@keyframes homeNavEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.custom-navbar .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-menu .nav-link {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .15px;
+}
+
+.custom-navbar .nav-menu .nav-link.active {
+    color: #482746;
+    font-weight: 600;
+}
+
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 3px;
+    width: 0;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--home-champagne);
+    transform: translateX(-50%);
+    transition: width 0.35s ease;
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+    width: 65%;
+}
+
+
+/* ==================================================
+   SİTE GENELİ TİPOGRAFİ VE YAZI TİPİ SİSTEMİ
+================================================== */
+
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+body {
+    font-family: var(--font-body);
+    font-kerning: normal;
+    line-height: 1.7;
+}
+
+p,
+li,
+small,
+label,
+input,
+textarea,
+select,
+button,
+.btn {
+    font-family: var(--font-body);
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-family: var(--font-body);
+    letter-spacing: .1px;
+}
+
+/* Başlıklar ve editoryal vurgu metinleri */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-initials,
+.footer-logo {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-feature-settings: "kern" 1, "liga" 1;
+}
+
+h1 {
+    line-height: 1.15;
+    letter-spacing: -.02em;
+}
+
+h2 {
+    line-height: 1.24;
+    letter-spacing: -.012em;
+}
+
+h3,
+h4 {
+    line-height: 1.34;
+}
+
+/* Georgia ile tanımlı sayfa başlıklarını ve sayaçları site fontuna eşitle */
+.projects-hero h1,
+.projects-heading h2,
+.project-content h3,
+.note-content h2,
+.visual-number,
+.visual-symbol,
+.career-hero h1,
+.career-hero-note,
+.career-center span,
+.career-section-heading h2,
+.career-highlight h3,
+.career-test-card h3,
+.process-number,
+.process-content h3,
+.ai-report-content h2,
+.report-circle,
+.disclaimer-content h3,
+.career-ending h2 {
+    font-family: var(--font-display);
+}
+
+.projects-hero h1,
+.career-hero h1,
+.contact-hero h1 {
+    font-weight: 600;
+    line-height: 1.16;
+    letter-spacing: -1.1px;
+}
+
+.projects-hero h1 span,
+.career-hero h1 span,
+.career-section-heading h2 span,
+.career-hero-note {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.career-hero-note {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #7C607B;
+}
+
+/* Serif numaraların satır hizasını eşitle */
+.visual-number,
+.process-number,
+.report-circle,
+.stat-number {
+    font-variant-numeric: lining-nums tabular-nums;
+    font-weight: 600;
+}
+
+/* Bölüm üst etiketleri */
+.section-label,
+.career-label,
+.project-category,
+.test-number {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+
+/* Okunabilir paragraf ve açıklama ölçekleri */
+.projects-hero p,
+.career-hero-text,
+.contact-hero p {
+    font-size: 15.5px;
+    line-height: 1.88;
+}
+
+.projects-heading p,
+.career-section-heading p,
+.section-heading p {
+    font-size: 14.5px;
+    line-height: 1.85;
+}
+
+.project-content p,
+.career-test-card p,
+.process-content p,
+.ai-report-content p,
+.career-highlight p,
+.note-content p,
+.career-ending p,
+.contact-info > p,
+.contact-form > p {
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.disclaimer-content p,
+.contact-item p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.project-tags span,
+.career-floating,
+.ai-note {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Form alanları ve CTA bağlantıları */
+.contact-form label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-form .form-control {
+    font-family: var(--font-body);
+    font-size: 14px;
+}
+
+.contact-form small {
+    font-family: var(--font-body);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.projects-scroll,
+.project-link,
+.career-primary-btn,
+.career-secondary-btn,
+.test-link,
+.career-ending a,
+.contact-button {
+    font-family: var(--font-body);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+.btn-plum,
+.btn-outline-plum {
+    font-family: var(--font-body);
+    font-weight: 600;
+    letter-spacing: .15px;
+}
+
+/* Ortak footer tipografisi */
+.footer-section p,
+.site-footer p,
+.contact-footer p,
+.tests-footer p {
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    line-height: 1.8;
+}
+
+.footer-links a {
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.footer-bottom {
+    font-family: var(--font-body);
+    font-size: 11.5px;
+}
+
+@media (max-width: 576px) {
+    .custom-navbar .nav-menu .nav-link {
+        font-size: 12.5px;
+    }
+
+    .projects-hero p,
+    .career-hero-text,
+    .contact-hero p {
+        font-size: 14.5px;
+    }
+}
+
+
+/* ==================================================
+   SAYFA GENELİ ANİMASYONLAR, EFEKTLER VE RENK DESTEĞİ
+================================================== */
+
+/* Üst kaydırma ilerleme çizgisi */
+.site-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 3px;
+    pointer-events: none;
+    background: rgba(72, 39, 70, .05);
+}
+
+.site-progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: 0 3px 3px 0;
+    background: linear-gradient(90deg, #7C4FB0 0%, #A67BD4 52%, #6F8E75 82%, #DCAA66 100%);
+    box-shadow: 0 0 12px rgba(124, 79, 176, .42);
+    transition: width .08s linear;
+}
+
+/* Kaydırma ile yumuşak görünüm */
+:where(.site-reveal) {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+        opacity .75s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms),
+        transform .75s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms);
+}
+
+:where(.site-reveal.is-revealed) {
+    opacity: 1;
+    transform: none;
+}
+
+/* Kart görselleri ve zarif parlama efektleri */
+.card-visual,
+.test-card-visual,
+.survey-card-visual,
+.discovery-visual {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(72, 39, 70, .09);
+    background: linear-gradient(135deg, #F8F3EC, #EFE7F2);
+}
+
+.card-visual img,
+.test-card-visual img,
+.survey-card-visual img,
+.discovery-visual img,
+.project-visual-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .65s cubic-bezier(.22, 1, .36, 1), filter .5s ease;
+}
+
+/* Kartlar için hafif ışık geçişi */
+.projects-area .project-card,
+.career-test-card,
+.test-card,
+.survey-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.projects-area .project-card::after,
+.career-test-card::after,
+.survey-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(
+        105deg,
+        transparent 0%,
+        rgba(255, 255, 255, .28) 50%,
+        transparent 100%
+    );
+    transform: skewX(-18deg);
+    transition: left .85s cubic-bezier(.22, 1, .36, 1);
+    pointer-events: none;
+}
+
+.projects-area .project-card:hover::after,
+.career-test-card:hover::after,
+.survey-card:hover::after {
+    left: 145%;
+}
+
+/* Hero alanları için yumuşak giriş animasyonu */
+.projects-hero .container,
+.contact-hero .container,
+.career-hero .col-lg-7,
+.survey-hero-content,
+.tubitak-hero-content {
+    animation: ortakHeroRise .85s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.career-hero .col-lg-5,
+.survey-hero-decoration {
+    animation: ortakHeroFloatIn 1s .12s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+/* Botanik köşe süslemelerine hafif nefes alma hareketi */
+.projects-hero::before,
+.contact-hero::before,
+.career-hero::before {
+    animation: ortakPetalDrift 9s ease-in-out infinite;
+}
+
+.projects-hero::after,
+.contact-hero::after,
+.career-hero::after {
+    animation: ortakPetalDriftReverse 11s ease-in-out infinite;
+}
+
+/* Butonlara zarif parlama ve basış hissi */
+.career-primary-btn,
+.career-ending a,
+.contact-button,
+.test-hero-btn {
+    position: relative;
+    overflow: hidden;
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1), box-shadow .3s ease, background-color .3s ease;
+}
+
+.career-primary-btn:hover,
+.career-ending a:hover,
+.contact-button:hover,
+.test-hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(72, 39, 70, .18);
+}
+
+/* Keyframes */
+@keyframes ortakHeroRise {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes ortakHeroFloatIn {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes ortakPetalDrift {
+    0%, 100% {
+        transform: rotate(-20deg) translateY(0);
+    }
+    50% {
+        transform: rotate(-12deg) translateY(-10px);
+    }
+}
+
+@keyframes ortakPetalDriftReverse {
+    0%, 100% {
+        transform: rotate(18deg) translateY(0);
+    }
+    50% {
+        transform: rotate(26deg) translateY(9px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :where(.site-reveal) {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .projects-hero .container,
+    .contact-hero .container,
+    .career-hero .col-lg-7,
+    .career-hero .col-lg-5,
+    .survey-hero-content,
+    .survey-hero-decoration,
+    .tubitak-hero-content,
+    .projects-hero::before,
+    .projects-hero::after,
+    .contact-hero::before,
+    .contact-hero::after,
+    .career-hero::before,
+    .career-hero::after {
+        animation: none !important;
+    }
+
+    .projects-area .project-card::after,
+    .career-test-card::after,
+    .survey-card::after {
+        display: none;
+    }
+}
+
+/* ==================================================
+   NAVBAR & FOOTER GERÇEKÇİ 3 BOYUTLU SARMAŞIK SİSTEMİ
+   ================================================== */
+
+.custom-navbar {
+    overflow: visible !important;
+}
+
+.custom-navbar > .container {
+    position: relative;
+    z-index: 3;
+}
+
+.nav-ivy-ground {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% - 11px);
+    height: 30px;
+    pointer-events: none;
+    z-index: 2;
+    overflow: visible;
+}
+
+.nav-ivy-ground-svg,
+.footer-ivy-ground-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible;
+    filter: drop-shadow(0 4px 8px rgba(42, 24, 58, .16));
+}
+
+.nav-ivy,
+.footer-ivy {
+    position: absolute;
+    width: 100px;
+    height: 112px;
+    pointer-events: none;
+    z-index: 4;
+    perspective: 780px;
+    transform-style: preserve-3d;
+    transition: transform .35s cubic-bezier(.22, 1, .36, 1), opacity .35s ease;
+}
+
+.nav-ivy {
+    top: calc(100% - 9px);
+}
+
+.nav-ivy-left {
+    left: 0;
+    transform-origin: top left;
+}
+
+.nav-ivy-right {
+    right: 0;
+    transform-origin: top right;
+}
+
+.custom-navbar.scrolled .nav-ivy-left,
+.custom-navbar.scrolled .nav-ivy-right {
+    transform: scale(.86);
+}
+
+.ivy-footer-target {
+    position: relative;
+    overflow: visible !important;
+}
+
+.ivy-footer-target > :not(.footer-ivy):not(.footer-ivy-ground) {
+    position: relative;
+    z-index: 3;
+}
+
+.footer-ivy-ground {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 32px;
+    pointer-events: none;
+    z-index: 2;
+    overflow: visible;
+}
+
+.footer-ivy {
+    bottom: 0;
+    width: 102px;
+    height: 116px;
+}
+
+.footer-ivy-left {
+    left: 0;
+    transform-origin: bottom left;
+}
+
+.footer-ivy-right {
+    right: 0;
+    transform-origin: bottom right;
+}
+
+.site-footer .footer-ivy,
+.contact-footer .footer-ivy,
+.story-footer .footer-ivy {
+    width: 86px;
+    height: 92px;
+}
+
+.site-footer .footer-ivy-ground,
+.contact-footer .footer-ivy-ground,
+.story-footer .footer-ivy-ground {
+    height: 28px;
+}
+
+.nav-ivy-svg,
+.footer-ivy-svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    display: block;
+}
+
+.ivy-layer {
+    transform-box: view-box;
+    transform-style: preserve-3d;
+}
+
+.ivy-layer-back {
+    transform-origin: 11% 0%;
+    filter: blur(.45px) drop-shadow(0 8px 10px rgba(42, 24, 58, .22));
+    animation: ivySwayBack 9.5s ease-in-out infinite;
+}
+
+.ivy-layer-mid {
+    transform-origin: 11% 0%;
+    filter: drop-shadow(0 10px 12px rgba(42, 24, 58, .24)) drop-shadow(2px 4px 5px rgba(38, 56, 42, .22));
+    animation: ivySwayMid 7.8s ease-in-out infinite;
+}
+
+.ivy-layer-front {
+    transform-origin: 22% 0%;
+    filter: drop-shadow(0 14px 16px rgba(42, 24, 58, .26)) drop-shadow(0 3px 5px rgba(42, 62, 46, .24));
+    animation: ivySwayFront 6.8s ease-in-out infinite;
+}
+
+.nav-ivy-right .ivy-layer-back,
+.footer-ivy-right .ivy-layer-back {
+    transform-origin: 89% 0%;
+    animation-delay: -2.4s;
+}
+
+.nav-ivy-right .ivy-layer-mid,
+.footer-ivy-right .ivy-layer-mid {
+    transform-origin: 89% 0%;
+    animation-delay: -1.3s;
+}
+
+.nav-ivy-right .ivy-layer-front,
+.footer-ivy-right .ivy-layer-front {
+    transform-origin: 78% 0%;
+    animation-delay: -3.1s;
+}
+
+.footer-ivy .ivy-layer-back {
+    transform-origin: 11% 100%;
+}
+
+.footer-ivy .ivy-layer-mid {
+    transform-origin: 11% 100%;
+}
+
+.footer-ivy .ivy-layer-front {
+    transform-origin: 22% 100%;
+}
+
+.footer-ivy-right .ivy-layer-back {
+    transform-origin: 89% 100%;
+}
+
+.footer-ivy-right .ivy-layer-mid {
+    transform-origin: 89% 100%;
+}
+
+.footer-ivy-right .ivy-layer-front {
+    transform-origin: 78% 100%;
+}
+
+.ivy-leaf-swing {
+    transform-box: fill-box;
+    transform-origin: top center;
+    animation: ivyLeafFlutter 5.6s ease-in-out infinite;
+}
+
+.footer-ivy .ivy-leaf-swing {
+    transform-origin: bottom center;
+}
+
+.ivy-delay-1 {
+    animation-delay: -1.2s;
+}
+
+.ivy-delay-2 {
+    animation-delay: -2.6s;
+}
+
+.ivy-delay-3 {
+    animation-delay: -3.8s;
+}
+
+@keyframes ivySwayBack {
+    0%, 100% {
+        transform: rotateZ(-1.5deg) rotateY(-6deg) translateZ(-16px);
+    }
+    50% {
+        transform: rotateZ(2.4deg) rotateY(8deg) translateZ(-16px);
+    }
+}
+
+@keyframes ivySwayMid {
+    0%, 100% {
+        transform: rotateZ(-2.2deg) rotateY(-8deg) rotateX(2deg) translateZ(2px);
+    }
+    50% {
+        transform: rotateZ(2.8deg) rotateY(9deg) rotateX(-3deg) translateZ(2px);
+    }
+}
+
+@keyframes ivySwayFront {
+    0%, 100% {
+        transform: rotateZ(2.6deg) rotateY(10deg) translateZ(18px);
+    }
+    50% {
+        transform: rotateZ(-2.8deg) rotateY(-11deg) translateZ(18px);
+    }
+}
+
+@keyframes ivyLeafFlutter {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.07);
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .nav-ivy,
+    .footer-ivy {
+        width: 82px;
+        height: 92px;
+    }
+
+    .site-footer .footer-ivy,
+    .contact-footer .footer-ivy {
+        width: 72px;
+        height: 78px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .nav-ivy,
+    .footer-ivy {
+        width: 58px;
+        height: 66px;
+        opacity: .88;
+    }
+
+    .nav-ivy-ground,
+    .footer-ivy-ground {
+        opacity: .68;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ivy-layer-back,
+    .ivy-layer-mid,
+    .ivy-layer-front,
+    .ivy-leaf-swing {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişilik Envanteri (IPIP-NEO-120) | CareerMap AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/ortak_tasarim.css">
+    <link rel="stylesheet" href="css/test_engine.css">
+</head>
+<body class="test-page-body theme-personality">
+
+<header>
+    <nav class="navbar navbar-expand-lg custom-navbar" aria-label="Ana navigasyon">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="index.html" aria-label="Aycan Pekpazar ana sayfa">
+                <img src="css/images/logo.png" alt="" class="brand-emblem" aria-hidden="true">
+                <span class="brand-copy">
+                    <span class="brand-name">Aycan Pekpazar</span>
+                    <span class="brand-caption">Araştırmadan yeniliğe, fikirden geleceğe.</span>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainMenu" aria-controls="mainMenu"
+                aria-expanded="false" aria-label="Menüyü aç veya kapat">
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
+                <ul class="navbar-nav nav-menu">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projeler.html">Projeler</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="careermap.html">CareerMap AI'ı Keşfet</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hakkimda.html">Hakkımda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="anketler.html">Anketler</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="test-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <a href="careermap_testler.html" class="test-back-link">
+                        <i class="bi bi-arrow-left"></i> CareerMap Testlerine Dön
+                    </a>
+                    <div>
+                        <span class="test-hero-badge">
+                            <i class="bi bi-stars"></i> CAREERMAP AI · KİŞİLİK ANALİZİ
+                        </span>
+                    </div>
+                    <h1 class="test-hero-title">
+                        Kişilik Envanteri<br>
+                        <span>(IPIP-NEO-120)</span>
+                    </h1>
+                    <p class="test-hero-subtitle">
+                        Beş Faktör Kişilik Modeli temelinde 5 ana boyut ve 30 alt boyut üzerinden
+                        davranış örüntülerini ve kişisel eğilimlerini keşfet.
+                    </p>
+                    <div class="test-meta-chips">
+                        <span class="test-meta-chip"><i class="bi bi-layers"></i> 5 Boyut · 30 Alt Boyut</span>
+                        <span class="test-meta-chip"><i class="bi bi-list-check"></i> 120 Madde</span>
+                        <span class="test-meta-chip"><i class="bi bi-clock"></i> Tahmini Süre: 15–20 dk</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="test-hero-visual">
+                        <div class="test-hero-art-frame">
+                            <img src="css/images/card_personality.jpg" alt="Kişilik Envanteri illüstrasyonu">
+                        </div>
+                        <div class="theme-deco-row" aria-hidden="true">
+                            <span class="theme-deco-pill">Duygusal Denge</span>
+                            <span class="theme-deco-pill">Dışadönüklük</span>
+                            <span class="theme-deco-pill">Deneyime Açıklık</span>
+                            <span class="theme-deco-pill">Uyumluluk</span>
+                            <span class="theme-deco-pill">Sorumluluk</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="test-workspace" id="testWorkspace" data-test-id="ipip120">
+        <div class="container">
+            <div id="testFormSection">
+                <div class="test-instructions-card">
+                    <div class="test-participant-row">
+                        <div class="test-participant-field">
+                            <label for="participantInput">Ad Soyad / Kod:</label>
+                            <input type="text" id="participantInput" placeholder="İsteğe bağlı isim veya katılımcı kodu">
+                        </div>
+                        <span class="test-date-chip">
+                            <i class="bi bi-calendar3"></i>
+                            <span id="testDateLabel"></span>
+                        </span>
+                    </div>
+                    <p class="test-instruction-text">
+                        <strong>Yönerge:</strong> Aşağıda insanların davranışlarını tanımlayan ifadeler yer alıyor.
+                        Her ifadenin <strong>şu anki hâlinle</strong> seni ne kadar doğru tanımladığını işaretle;
+                        olmak istediğin hâli değil, genel olarak nasıl olduğunu düşün. Doğru ya da yanlış cevap yoktur.
+                        Her satırda yalnızca bir seçeneği işaretle.
+                    </p>
+                    <div class="test-scale-legend">
+                        <span class="legend-pill">1 = Çok Yanlış</span>
+                        <span class="legend-pill">2 = Oldukça Yanlış</span>
+                        <span class="legend-pill">3 = Ne Doğru Ne Yanlış</span>
+                        <span class="legend-pill">4 = Oldukça Doğru</span>
+                        <span class="legend-pill">5 = Çok Doğru</span>
+                    </div>
+                </div>
+
+                <div class="test-progress-sticky">
+                    <div class="test-progress-top">
+                        <span class="test-progress-title">İlerleme Durumu (Sayfa Başına 12 Madde)</span>
+                        <span class="test-progress-count" id="progressCount">0 / 120 madde (%0)</span>
+                    </div>
+                    <div class="test-progress-track">
+                        <div class="test-progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="test-step-dots" id="stepDots"></div>
+                </div>
+
+                <div class="questions-list" id="questionsContainer"></div>
+
+                <div class="test-validation-banner" id="validationBanner" role="alert"></div>
+
+                <div class="test-nav-bar">
+                    <button type="button" class="te-btn te-btn-secondary" id="prevStepBtn">
+                        <i class="bi bi-arrow-left"></i> Önceki Bölüm
+                    </button>
+                    <div>
+                        <button type="button" class="te-btn te-btn-primary" id="nextStepBtn">
+                            Sonraki Bölüm <i class="bi bi-arrow-right"></i>
+                        </button>
+                        <button type="button" class="te-btn te-btn-primary" id="submitTestBtn" style="display:none;">
+                            Sonuçları Hesapla <i class="bi bi-stars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="test-results-panel" id="testResultsPanel" aria-live="polite"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Aycan Pekpazar · CareerMap AI · Tüm hakları saklıdır.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="css/js/script.js"></script>
+<script src="css/js/test_data.js"></script>
+<script src="css/js/test_runner.js"></script>
+</body>
+</html>

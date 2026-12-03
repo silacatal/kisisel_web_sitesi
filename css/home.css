@@ -780,47 +780,6 @@ body {
     overflow-x: hidden;
 }
 
-/* ==================================================
-   NAVBAR
-================================================== */
-
-.custom-navbar {
-    animation: homeNavEnter 0.8s ease both;
-}
-
-@keyframes homeNavEnter {
-    from {
-        opacity: 0;
-        transform: translateY(-18px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.custom-navbar .nav-link {
-    position: relative;
-    transition: color 0.3s ease;
-}
-
-.custom-navbar .nav-link::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    bottom: 3px;
-    width: 0;
-    height: 2px;
-    border-radius: 5px;
-    background: var(--home-champagne);
-    transform: translateX(-50%);
-    transition: width 0.35s ease;
-}
-
-.custom-navbar .nav-link:hover::after,
-.custom-navbar .nav-link.active::after {
-    width: 65%;
-}
 
 /* ==================================================
    HERO - IŞIK VE DERİNLİK EFEKTİ
@@ -1461,43 +1420,31 @@ body {
 ================================================== */
 
 :root {
-    --modern-purple: #80609A;
-    --modern-lilac: #CDB8DD;
-    --modern-pink: #D9A9B7;
-    --modern-sage: #B9C9B1;
-    --modern-blue: #B9C9E5;
+    --modern-purple: #7C4FB0;
+    --modern-lilac: #DFC7F5;
+    --modern-pink: #F4C8C2;
+    --modern-sage: #7E9D83;
+    --modern-blue: #C4DCF7;
 }
 
 /* Hero alanına daha güçlü renk derinliği */
 .hero-section {
     background:
-        radial-gradient(
-            circle at 85% 35%,
-            rgba(168, 141, 187, .30),
-            transparent 32%
-        ),
-        radial-gradient(
-            circle at 15% 80%,
-            rgba(185, 201, 177, .28),
-            transparent 28%
-        ),
-        radial-gradient(
-            circle at 50% 5%,
-            rgba(217, 169, 183, .17),
-            transparent 30%
-        ),
-        linear-gradient(115deg, #FBF7F1 35%, #F0E7F4 100%);
+        radial-gradient(circle at 84% 34%, rgba(176, 134, 224, .44), transparent 34%),
+        radial-gradient(circle at 14% 80%, rgba(190, 220, 184, .50), transparent 34%),
+        radial-gradient(circle at 52% 6%, rgba(244, 200, 194, .30), transparent 32%),
+        linear-gradient(118deg, #FDF9F4 28%, #EFE2FA 66%, #EAF3E7 100%);
 }
 
 /* Başlığın daha belirgin görünmesi */
 .hero-content h1 span {
     background: linear-gradient(
         100deg,
-        #482746,
-        #80609A,
-        #B28BC8,
-        #D09EAE,
-        #482746
+        #422054,
+        #7C4FB0,
+        #4E7A56,
+        #C96B84,
+        #422054
     );
     background-size: 300% auto;
     background-clip: text;
@@ -1509,16 +1456,16 @@ body {
 .hero-art::before {
     content: "";
     position: absolute;
-    width: 350px;
-    height: 350px;
+    width: 360px;
+    height: 360px;
     border-radius: 50%;
     background: linear-gradient(
         135deg,
-        rgba(205, 184, 221, .55),
-        rgba(185, 201, 177, .35),
-        rgba(217, 169, 183, .30)
+        rgba(206, 172, 240, .68),
+        rgba(196, 224, 191, .55),
+        rgba(244, 200, 194, .42)
     );
-    filter: blur(35px);
+    filter: blur(34px);
     animation: modernHalo 9s ease-in-out infinite alternate;
     z-index: 0;
 }
@@ -1538,17 +1485,17 @@ body {
     z-index: 2;
     background: linear-gradient(
         145deg,
-        #482746,
-        #765080,
-        #9270A8
+        #4A2559,
+        #7C4FB0,
+        #9F72D0
     );
     box-shadow:
-        0 25px 65px rgba(72, 39, 70, .22),
-        0 0 35px rgba(128, 96, 154, .20);
+        0 25px 65px rgba(74, 37, 89, .24),
+        0 0 38px rgba(124, 79, 176, .26);
 }
 
 .floating-note {
-    border: 1px solid rgba(205, 184, 221, .55);
+    border: 1px solid rgba(166, 123, 212, .42);
 }
 
 /* ==================================================
@@ -1557,37 +1504,39 @@ body {
 
 .project-card {
     background:
-        radial-gradient(
-            circle at 90% 10%,
-            rgba(168, 141, 187, .35),
-            transparent 40%
-        ),
-        linear-gradient(135deg, #F0E4F4, #E4D7EE);
+        radial-gradient(circle at 90% 10%, rgba(176, 134, 224, .38), transparent 44%),
+        linear-gradient(140deg, #F5ECFD, #E6D4F7);
 }
 
 .test-card {
     background:
-        radial-gradient(
-            circle at 90% 10%,
-            rgba(185, 201, 177, .45),
-            transparent 40%
-        ),
-        linear-gradient(135deg, #EAF0E5, #E9E0EF);
+        radial-gradient(circle at 90% 10%, rgba(190, 220, 184, .54), transparent 44%),
+        linear-gradient(140deg, #F4F9F2, #DCEAD6);
+    border-top: 3px solid rgba(90, 127, 94, .52);
 }
 
 .discovery-icon {
-    color: #68466F;
-    background: rgba(255, 255, 255, .78);
-    box-shadow: 0 8px 20px rgba(72, 39, 70, .07);
+    color: #5D3472;
+    background: rgba(255, 255, 255, .86);
+    box-shadow: 0 8px 20px rgba(74, 37, 89, .09);
+}
+
+.test-card .discovery-icon {
+    color: #4A6B4E;
+    background: #F4F9F2;
 }
 
 .discovery-card:hover .discovery-icon {
     background: #fff;
-    box-shadow: 0 8px 25px rgba(128, 96, 154, .20);
+    box-shadow: 0 8px 25px rgba(124, 79, 176, .24);
 }
 
 .card-decoration {
-    color: rgba(105, 70, 120, .17);
+    color: rgba(124, 79, 176, .16);
+}
+
+.test-card .card-decoration {
+    color: rgba(111, 142, 117, .18);
 }
 
 /* ==================================================
@@ -1596,36 +1545,24 @@ body {
 
 .research-section {
     background:
-        radial-gradient(
-            circle at 5% 15%,
-            rgba(217, 169, 183, .18),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 95% 85%,
-            rgba(185, 201, 177, .25),
-            transparent 30%
-        ),
-        #F2EBF2;
+        radial-gradient(circle at 6% 18%, rgba(214, 184, 244, .48), transparent 34%),
+        radial-gradient(circle at 94% 82%, rgba(190, 220, 184, .46), transparent 34%),
+        linear-gradient(135deg, #F5ECFC 0%, #FDF9F4 55%, #EDF5EB 100%);
 }
 
 .research-card {
-    background: rgba(255, 255, 255, .82);
+    background: rgba(255, 255, 255, .88);
     backdrop-filter: blur(12px);
-    border-color: rgba(128, 96, 154, .12);
+    border-color: rgba(139, 95, 184, .16);
 }
 
 .research-card > i {
-    color: #72517F;
-    background: linear-gradient(
-        135deg,
-        #E9DFF0,
-        #DCD0EA
-    );
+    color: #6B428A;
+    background: linear-gradient(135deg, #EDE0FA, #DAC2F4);
 }
 
 .research-card:hover {
-    border-color: rgba(128, 96, 154, .30);
+    border-color: rgba(139, 95, 184, .38);
 }
 
 /* ==================================================
@@ -1635,19 +1572,11 @@ body {
 .careermap-box {
     position: relative;
     background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(255, 255, 255, .50),
-            transparent 28%
-        ),
-        linear-gradient(
-            115deg,
-            #E5D7ED,
-            #E9E5F0,
-            #DCE8D9
-        );
-    border: 1px solid rgba(128, 96, 154, .13);
-    box-shadow: 0 20px 55px rgba(72, 39, 70, .07);
+        radial-gradient(circle at 86% 18%, rgba(255, 255, 255, .62), transparent 30%),
+        radial-gradient(circle at 12% 88%, rgba(244, 200, 194, .34), transparent 30%),
+        linear-gradient(118deg, #E8D5F8 0%, #FAF7F4 48%, #DCEAD6 100%);
+    border: 1px solid rgba(139, 95, 184, .20);
+    box-shadow: 0 22px 58px rgba(74, 37, 89, .10);
 }
 
 .careermap-box::before {
@@ -1658,30 +1587,25 @@ body {
     top: -130px;
     right: -80px;
     border-radius: 50%;
-    background: rgba(168, 141, 187, .22);
+    background: rgba(166, 123, 212, .28);
     filter: blur(25px);
     pointer-events: none;
 }
 
 .career-icon {
-    background: linear-gradient(
-        145deg,
-        #482746,
-        #80609A,
-        #A88DBB
-    );
+    background: linear-gradient(145deg, #4A2559, #7C4FB0, #9E72CD);
     box-shadow:
-        0 15px 40px rgba(72, 39, 70, .20),
-        0 0 30px rgba(128, 96, 154, .18);
+        0 15px 40px rgba(74, 37, 89, .24),
+        0 0 32px rgba(124, 79, 176, .24);
 }
 
 .career-mini-card {
-    border: 1px solid rgba(205, 184, 221, .45);
-    background: rgba(255, 255, 255, .94);
+    border: 1px solid rgba(166, 123, 212, .45);
+    background: rgba(255, 255, 255, .95);
 }
 
 .orbit-two {
-    border-color: rgba(128, 96, 154, .55);
+    border-color: rgba(111, 142, 117, .48);
 }
 
 /* ==================================================
@@ -1690,30 +1614,19 @@ body {
 
 .about-preview {
     background:
-        radial-gradient(
-            circle at 90% 50%,
-            rgba(185, 201, 177, .20),
-            transparent 30%
-        ),
-        #F2EBF2;
+        radial-gradient(circle at 90% 45%, rgba(190, 220, 184, .46), transparent 34%),
+        radial-gradient(circle at 10% 25%, rgba(214, 184, 244, .44), transparent 32%),
+        linear-gradient(135deg, #F4EBFC 0%, #EEF6EC 100%);
 }
 
 .about-highlight {
-    background: linear-gradient(
-        145deg,
-        #FBF7F1,
-        #F1E9F3
-    );
-    border-color: rgba(128, 96, 154, .15);
+    background: linear-gradient(145deg, #FFFDF9 0%, #EFE2FA 56%, #E5EFE2 100%);
+    border-color: rgba(139, 95, 184, .18);
 }
 
 .about-highlight > i {
-    color: #72517F;
-    background: linear-gradient(
-        135deg,
-        #E9DFF0,
-        #D8C7E4
-    );
+    color: #4A6B4E;
+    background: #DCEAD6;
 }
 
 /* Klavye odağı */
@@ -1898,4 +1811,100 @@ body {
     pointer-events: none;
     z-index: -1;
 }
+
+/* ==================================================
+   KART GÖRSELLERİ VE PASTEL RENK ZENGİNLEŞTİRMESİ
+================================================== */
+
+.discovery-visual {
+    position: relative;
+    z-index: 2;
+    height: 168px;
+    margin-bottom: 22px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, .85);
+    box-shadow: 0 10px 26px rgba(72, 39, 70, .09);
+}
+
+.discovery-visual img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .65s cubic-bezier(.22, 1, .36, 1);
+}
+
+.discovery-card:hover .discovery-visual img {
+    transform: scale(1.06);
+}
+
+.discovery-card .discovery-icon {
+    position: relative;
+    z-index: 3;
+    margin-top: -46px;
+    margin-left: 16px;
+    margin-bottom: 18px;
+    border: 3px solid rgba(255, 255, 255, .95);
+    box-shadow: 0 8px 22px rgba(72, 39, 70, .12);
+}
+
+/* Keşif alanına yumuşak sıcak arka plan dokunuşları */
+.discovery-section {
+    background:
+        radial-gradient(circle at 8% 20%, rgba(214, 184, 244, .52), transparent 34%),
+        radial-gradient(circle at 92% 82%, rgba(190, 220, 184, .46), transparent 34%),
+        #FDF9F4;
+}
+
+/* 4 Araştırma kartına dengeli pastel ton ayrımı */
+.research-section .col-md-6:nth-child(1) .research-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(232, 212, 249, .86));
+}
+
+.research-section .col-md-6:nth-child(2) .research-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(220, 234, 214, .88));
+}
+
+.research-section .col-md-6:nth-child(2) .research-card > i {
+    color: #4A6B4E;
+    background: linear-gradient(135deg, #E9F3E6, #C9DFC7);
+}
+
+.research-section .col-md-6:nth-child(2) .research-card::after {
+    background: linear-gradient(90deg, #5A7F5E, #DCAA66);
+}
+
+.research-section .col-md-6:nth-child(3) .research-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(248, 226, 188, .85));
+}
+
+.research-section .col-md-6:nth-child(3) .research-card > i {
+    color: #A66E24;
+    background: linear-gradient(135deg, #FAECD4, #F2D7A8);
+}
+
+.research-section .col-md-6:nth-child(3) .research-card::after {
+    background: linear-gradient(90deg, #E0A958, #8B5FB8);
+}
+
+.research-section .col-md-6:nth-child(4) .research-card {
+    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(247, 204, 196, .84));
+}
+
+.research-section .col-md-6:nth-child(4) .research-card > i {
+    color: #B44F5A;
+    background: linear-gradient(135deg, #FBE2DE, #F4C3BA);
+}
+
+.research-section .col-md-6:nth-child(4) .research-card::after {
+    background: linear-gradient(90deg, #D96F7E, #7C4FB0);
+}
+
+@media (max-width: 575.98px) {
+    .discovery-visual {
+        height: 145px;
+    }
+}
+
 

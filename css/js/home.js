@@ -71,34 +71,36 @@ document.addEventListener("DOMContentLoaded", () => {
 
     /* 2. SAYFA İLERLEME ÇİZGİSİ */
 
-    const progress = document.createElement("div");
-    progress.className = "home-progress";
-    progress.setAttribute("aria-hidden", "true");
+    if (!document.querySelector(".home-progress, .site-progress")) {
+        const progress = document.createElement("div");
+        progress.className = "home-progress";
+        progress.setAttribute("aria-hidden", "true");
 
-    const progressBar = document.createElement("div");
-    progressBar.className = "home-progress-bar";
+        const progressBar = document.createElement("div");
+        progressBar.className = "home-progress-bar";
 
-    progress.appendChild(progressBar);
-    document.body.appendChild(progress);
+        progress.appendChild(progressBar);
+        document.body.appendChild(progress);
 
-    function updateProgress() {
-        const scrollTop = window.scrollY;
-        const scrollHeight =
-            document.documentElement.scrollHeight - window.innerHeight;
+        function updateProgress() {
+            const scrollTop = window.scrollY;
+            const scrollHeight =
+                document.documentElement.scrollHeight - window.innerHeight;
 
-        const percentage = scrollHeight > 0
-            ? (scrollTop / scrollHeight) * 100
-            : 0;
+            const percentage = scrollHeight > 0
+                ? (scrollTop / scrollHeight) * 100
+                : 0;
 
-        progressBar.style.width = `${percentage}%`;
+            progressBar.style.width = `${percentage}%`;
+        }
+
+        window.addEventListener("scroll", updateProgress, {
+            passive: true
+        });
+
+        window.addEventListener("resize", updateProgress);
+
+        updateProgress();
     }
-
-    window.addEventListener("scroll", updateProgress, {
-        passive: true
-    });
-
-    window.addEventListener("resize", updateProgress);
-
-    updateProgress();
 
 });
