@@ -4,15 +4,22 @@
 ===================================== */
 
 .projects-hero {
-    padding: 150px 0 95px;
+    padding: 124px 0 48px;
     background:
-        radial-gradient(circle at 14% 22%, rgba(196, 224, 191, .54), transparent 36%),
-        radial-gradient(circle at 86% 24%, rgba(230, 212, 247, .78), transparent 38%),
-        radial-gradient(circle at 52% 84%, rgba(244, 200, 194, .34), transparent 40%),
-        linear-gradient(135deg, #FDF9F4 0%, #EFE2FA 56%, #EAF3E7 100%);
+        radial-gradient(circle at 86% 24%, rgba(167, 118, 244, .32), transparent 38%),
+        radial-gradient(circle at 14% 22%, rgba(214, 184, 244, .34), transparent 36%),
+        #FAF7FF;
     text-align: center;
     position: relative;
     overflow: hidden;
+}
+
+.projects-hero.articles-hero-compact {
+    padding: 122px 0 32px;
+}
+
+.projects-hero.articles-hero-compact + .pub-explorer-section {
+    padding-top: 32px;
 }
 
 .section-label {
@@ -20,16 +27,16 @@
     color: #7C4FB0;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 3.5px;
-    margin-bottom: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
 }
 
 .projects-hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 5vw, 62px);
-    line-height: 1.18;
+    font-size: clamp(30px, 3.8vw, 44px);
+    line-height: 1.15;
     color: #4A2559;
-    margin-bottom: 22px;
+    margin-bottom: 14px;
 }
 
 .projects-hero h1 span {
@@ -38,29 +45,29 @@
 }
 
 .projects-hero-desc {
-    max-width: 660px;
-    margin: 0 auto 30px;
+    max-width: 600px;
+    margin: 0 auto 20px;
     color: #6C5D72;
-    font-size: 16px;
-    line-height: 1.88;
+    font-size: 14.5px;
+    line-height: 1.72;
 }
 
 .projects-hero-actions {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 14px;
-    margin-bottom: 42px;
+    gap: 11px;
+    margin-bottom: 24px;
 }
 
 .projects-scroll-btn,
 .projects-outline-btn {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-    padding: 13px 24px;
+    gap: 8px;
+    padding: 10px 20px;
     border-radius: 999px;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 600;
     text-decoration: none;
     transition: transform .3s cubic-bezier(.22, 1, .36, 1), box-shadow .3s ease, background .3s ease, color .3s ease;
@@ -97,14 +104,19 @@
 /* ÖZET METRİK ŞERİDİ */
 
 .hero-metrics-strip {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
     gap: 14px;
     max-width: 920px;
     margin: 0 auto;
 }
 
 .hero-metric-pill {
+    flex: 1 1 200px;
+    max-width: 240px;
+    min-width: 175px;
     padding: 18px 14px;
     border-radius: 18px;
     background: rgba(255, 255, 255, .84);
@@ -115,8 +127,8 @@
 }
 
 .hero-metric-pill.metric-sage {
-    background: linear-gradient(155deg, rgba(255, 255, 255, .9), rgba(226, 239, 224, .88));
-    border-color: rgba(90, 127, 94, .2);
+    background: #EAF6EF;
+    border-color: rgba(46, 130, 90, .24);
 }
 
 .hero-metric-pill:hover {
@@ -150,41 +162,38 @@
 ===================================== */
 
 .projects-area {
-    padding: 95px 0;
-    background:
-        radial-gradient(circle at 8% 12%, rgba(230, 212, 247, .62), transparent 32%),
-        radial-gradient(circle at 92% 85%, rgba(196, 224, 191, .46), transparent 34%),
-        #FDF9F4;
+    padding: 52px 0;
+    background: #FAF7FF;
 }
 
 .projects-heading {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 32px;
-    gap: 30px;
+    margin-bottom: 22px;
+    gap: 24px;
 }
 
 .projects-heading h2 {
     font-family: 'Playfair Display', serif;
     color: #4A2559;
-    font-size: clamp(30px, 3.8vw, 40px);
+    font-size: clamp(24px, 3vw, 32px);
     margin: 0;
 }
 
 .projects-heading p {
     max-width: 380px;
     color: #6C5D72;
-    font-size: 14.5px;
-    line-height: 1.8;
-    margin-bottom: 4px;
+    font-size: 13.5px;
+    line-height: 1.65;
+    margin-bottom: 2px;
 }
 
 .project-filters {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 38px;
+    gap: 8px;
+    margin-bottom: 24px;
 }
 
 .project-filter-btn {
@@ -301,7 +310,7 @@
 }
 
 .project-visual {
-    height: 235px;
+    height: 162px;
     position: relative;
     display: flex;
     align-items: center;
@@ -352,7 +361,7 @@
 }
 
 .story-visual {
-    background: linear-gradient(135deg, #EFE2FA, #DCEAD6);
+    background: #EFE3FF;
 }
 
 .visual-number {
@@ -394,7 +403,7 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    padding: 30px;
+    padding: 22px;
 }
 
 .project-meta-row {
@@ -548,19 +557,16 @@
 ===================================== */
 
 .quick-lab-section {
-    padding: 85px 0;
-    background:
-        radial-gradient(circle at 86% 18%, rgba(214, 184, 244, .56), transparent 34%),
-        radial-gradient(circle at 12% 82%, rgba(196, 224, 191, .50), transparent 34%),
-        linear-gradient(135deg, #F6EEFD 0%, #EEF5EC 100%);
+    padding: 48px 0;
+    background: #F4ECFF;
 }
 
 .lab-heading {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    gap: 28px;
-    margin-bottom: 36px;
+    gap: 24px;
+    margin-bottom: 22px;
 }
 
 .lab-heading h2 {
@@ -626,8 +632,8 @@
 }
 
 .lab-sage-lilac .lab-icon {
-    background: linear-gradient(135deg, #DCEAD6, #EFE2FA);
-    color: #4A6B4E;
+    background: #E9F6EE;
+    color: #256B4B;
 }
 
 .lab-badge {
@@ -681,23 +687,21 @@
 ===================================== */
 
 .collab-section {
-    padding: 85px 0;
-    background: #FDF9F4;
+    padding: 48px 0;
+    background: #FAF7FF;
 }
 
 .collab-panel {
-    padding: 46px 42px;
-    border-radius: 28px;
-    border: 1px solid rgba(124, 79, 176, .16);
-    background:
-        radial-gradient(circle at 92% 12%, rgba(255, 255, 255, .75), transparent 32%),
-        linear-gradient(130deg, #EFE2FA 0%, #FDF9F4 52%, #E2EFE0 100%);
-    box-shadow: 0 16px 40px rgba(74, 37, 89, .07);
+    padding: 32px 30px;
+    border-radius: 24px;
+    border: 1px solid rgba(110, 52, 184, .16);
+    background: #FFFFFF;
+    box-shadow: 0 14px 34px rgba(74, 37, 89, .07);
 }
 
 .collab-header {
     text-align: center;
-    margin-bottom: 34px;
+    margin-bottom: 22px;
 }
 
 .collab-header h2 {
@@ -785,7 +789,7 @@
     gap: 8px;
     padding: 12px 22px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #5D3472, #7C4FB0);
+    background: #6E34B8;
     color: #FFFFFF;
     font-size: 13px;
     font-weight: 600;
@@ -795,7 +799,7 @@
 
 .collab-btn:hover {
     transform: translateY(-2px);
-    background: linear-gradient(135deg, #422054, #4E7A56);
+    background: #552296;
     color: #FFFFFF;
 }
 
@@ -804,18 +808,15 @@
 ===================================== */
 
 .projects-note {
-    background:
-        radial-gradient(circle at 20% 20%, rgba(196, 224, 191, .56), transparent 34%),
-        radial-gradient(circle at 85% 80%, rgba(214, 184, 244, .58), transparent 34%),
-        linear-gradient(135deg, #EFE2FA, #ECF4EA);
-    padding: 75px 0;
+    background: #F4ECFF;
+    padding: 44px 0;
     text-align: center;
 }
 
 .note-content span {
     display: inline-block;
     color: #E0A958;
-    font-size: 32px;
+    font-size: 26px;
     animation: projectsStarSpin 12s linear infinite;
 }
 
@@ -828,15 +829,16 @@
 .note-content h2 {
     font-family: 'Playfair Display', serif;
     color: #4A2559;
-    font-size: 32px;
-    margin: 15px 0;
+    font-size: 26px;
+    margin: 10px 0;
 }
 
 .note-content p {
     color: #6C5D72;
     margin: 0 auto;
-    max-width: 560px;
-    line-height: 1.8;
+    max-width: 540px;
+    font-size: 14px;
+    line-height: 1.72;
 }
 
 /* =====================================
@@ -844,8 +846,8 @@
 ===================================== */
 
 .site-footer {
-    background: linear-gradient(135deg, #3D1E52 0%, #522B6C 58%, #395442 100%);
-    padding: 25px;
+    background: #3D166C;
+    padding: 18px;
     text-align: center;
 }
 
@@ -860,8 +862,9 @@
 ===================================== */
 
 @media (max-width: 991.98px) {
-    .hero-metrics-strip {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .hero-metric-pill {
+        flex: 1 1 calc(50% - 14px);
+        max-width: 260px;
     }
 
     .projects-heading,
@@ -901,8 +904,9 @@
 }
 
 @media (max-width: 479.98px) {
-    .hero-metrics-strip {
-        grid-template-columns: 1fr;
+    .hero-metric-pill {
+        flex: 1 1 100%;
+        max-width: 100%;
     }
 }
 

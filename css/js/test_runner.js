@@ -508,7 +508,7 @@
         function renderResults() {
             const participantDisplay = state.participant.trim()
                 ? `<span class="results-eyebrow"><i class="bi bi-person-check"></i> ${escapeHtml(state.participant.trim())} · ${escapeHtml(dateLabel ? dateLabel.textContent : "")}</span>`
-                : `<span class="results-eyebrow"><i class="bi bi-stars"></i> CareerMap AI Değerlendirme Özeti</span>`;
+                : `<span class="results-eyebrow"><i class="bi bi-patch-check-fill"></i> CareerMap AI Değerlendirme Özeti</span>`;
 
             let resultsHtml = "";
 
@@ -686,6 +686,16 @@
             }
 
             resultsHtml += `
+                <div class="results-sync-card is-pending" id="testSyncStatusBox" role="status" aria-live="polite">
+                    <div class="results-sync-info">
+                        <span class="results-sync-icon" id="testSyncIcon"><i class="bi bi-cloud-arrow-up"></i></span>
+                        <div>
+                            <strong id="testSyncTitle">Sonuçlarınız backend sistemine aktarılıyor...</strong>
+                            <p id="testSyncDesc">Yanıtlarınız ve hesaplanan profil puanlarınız araştırma raporlarına kaydediliyor.</p>
+                        </div>
+                    </div>
+                    <div class="results-sync-actions" id="testSyncActions"></div>
+                </div>
                 <div class="results-source-box">
                     <strong>Bilimsel Bilgilendirme ve Kaynak:</strong> ${escapeHtml(testConfig.source)}
                     Bu sonuçlar kişisel farkındalık amaçlıdır; klinik veya resmî psikolojik tanı yerine geçmez.
@@ -699,7 +709,7 @@
                             <i class="bi bi-arrow-counterclockwise"></i> Testi Yeniden Başlat
                         </button>
                     </div>
-                    <a href="careermap_testler.html" class="te-btn te-btn-secondary">
+                    <a href="careermap.html#tests" class="te-btn te-btn-secondary">
                         <i class="bi bi-grid"></i> Tüm Testlere Dön
                     </a>
                 </div>
@@ -715,6 +725,75 @@
                 });
             });
 
+            let isSyncedToBackend = false;
+            const syncBox = document.getElementById("testSyncStatusBox");
+            const syncIcon = document.getElementById("testSyncIcon");
+            const syncTitle = document.getElementById("testSyncTitle");
+            const syncDesc = document.getElementById("testSyncDesc");
+            const syncActions = document.getElementById("testSyncActions");
+
+            const syncResultToBackend = async () => {
+                if (isSyncedToBackend || !syncBox) return;
+
+                const api = globalScope.AycanApi;
+                syncBox.className = "results-sync-card is-pending";
+                if (syncIcon) syncIcon.innerHTML = '<i class="bi bi-cloud-arrow-up"></i>';
+                if (syncTitle) syncTitle.textContent = "Sonuçlarınız backend sistemine aktarılıyor...";
+                if (syncDesc) syncDesc.textContent = "Yanıtlarınız ve hesaplanan profil puanlarınız araştırma raporlarına kaydediliyor.";
+                if (syncActions) syncActions.innerHTML = "";
+
+                if (!api || typeof api.fetchJson !== "function") {
+                    syncBox.className = "results-sync-card is-error";
+                    if (syncIcon) syncIcon.innerHTML = '<i class="bi bi-exclamation-triangle-fill"></i>';
+                    if (syncTitle) syncTitle.textContent = "Backend bağlantısı hazır değil";
+                    if (syncDesc) syncDesc.textContent = "Sonucunuz yalnızca bu tarayıcıda görüntülendi.";
+                    return;
+                }
+
+                try {
+                    const resp = await api.fetchJson(`/api/tests/${encodeURIComponent(testId)}/submit`, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                            participant_name: state.participant.trim() || null,
+                            answers: state.answers
+                        })
+                    });
+
+                    if (!resp.ok) {
+                        throw new Error(resp.data?.message || `HTTP ${resp.status}`);
+                    }
+
+                    isSyncedToBackend = true;
+                    syncBox.className = "results-sync-card is-synced";
+                    if (syncIcon) syncIcon.innerHTML = '<i class="bi bi-check-circle-fill"></i>';
+                    if (syncTitle) syncTitle.textContent = "Test sonucunuz backend sistemine aktarıldı";
+                    if (syncDesc) {
+                        const subId = resp.data?.submission_id ? `#${resp.data.submission_id}` : "";
+                        const totalSolvers = resp.data?.total_submissions_for_test;
+                        const countText = totalSolvers ? ` · Bu testi tamamlayan ${totalSolvers}. katılımcısınız.` : ".";
+                        syncDesc.textContent = `Kayıt ${subId} yönetici test raporlarına işlendi${countText}`;
+                    }
+                    if (syncActions) {
+                        syncActions.innerHTML = '<span class="results-sync-pill"><i class="bi bi-database-check"></i> Veritabanına Kaydedildi</span>';
+                    }
+                } catch (err) {
+                    syncBox.className = "results-sync-card is-error";
+                    if (syncIcon) syncIcon.innerHTML = '<i class="bi bi-wifi-off"></i>';
+                    if (syncTitle) syncTitle.textContent = "Backend aktarımı şu an tamamlanamadı";
+                    if (syncDesc) {
+                        syncDesc.textContent = "Sunucuya (127.0.0.1:8000) ulaşılamadığı için sonucunuz şimdilik tarayıcıda tutuluyor.";
+                    }
+                    if (syncActions) {
+                        syncActions.innerHTML = '<button type="button" class="te-btn te-btn-secondary results-retry-btn" id="retryBackendSyncBtn"><i class="bi bi-arrow-repeat"></i> Tekrar Aktar</button>';
+                        const retryBtn = document.getElementById("retryBackendSyncBtn");
+                        if (retryBtn) retryBtn.addEventListener("click", syncResultToBackend);
+                    }
+                }
+            };
+
+            syncResultToBackend();
+
             const printBtn = document.getElementById("printResultBtn");
             if (printBtn) {
                 printBtn.addEventListener("click", () => window.print());
@@ -723,6 +802,7 @@
             const restartBtn = document.getElementById("restartTestBtn");
             if (restartBtn) {
                 restartBtn.addEventListener("click", () => {
+                    isSyncedToBackend = false;
                     state.answers = {};
                     state.step = 0;
                     saveDraft();

@@ -3,292 +3,226 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="backend-url" content="http://127.0.0.1:8000">
+    <meta name="description" content="Dr. Öğr. Üyesi Aycan Pekpazar — Akademik çalışmalar, projeler, yayınlar ve etkileşimli araştırmalar.">
     <title>Projeler ve Çalışmalar | Aycan Pekpazar</title>
+    <link rel="icon" type="image/png" href="css/images/logo.png">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/ortak_tasarim.css">
-    <link rel="stylesheet" href="css/projects.css">
+        <link rel="stylesheet" href="css/projects.css">
 </head>
+<body class="">
 
-<body>
-    <a href="#main-content" class="skip-link">İçeriğe geç</a>
+<a href="#main-content" class="skip-link">İçeriğe geç</a>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar navbar-expand-lg custom-navbar" aria-label="Ana navigasyon">
-            <div class="container">
-                <a class="navbar-brand brand-logo"
-                   href="index.html"
-                   aria-label="Aycan Pekpazar ana sayfa">
-                    <img src="css/images/logo.png"
-                         alt=""
-                         class="brand-emblem"
-                         aria-hidden="true">
-                    <span class="brand-copy">
-                        <span class="brand-name">Aycan Pekpazar</span>
-                        <span class="brand-caption">
-                            Araştırmadan yeniliğe, fikirden geleceğe.
-                        </span>
-                    </span>
-                </a>
+<header>
+    <nav class="navbar navbar-expand-lg custom-navbar" aria-label="Ana navigasyon">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="index.html" aria-label="Aycan Pekpazar ana sayfa">
+                <img src="css/images/logo.png" alt="" class="brand-emblem" aria-hidden="true">
+                <span class="brand-copy">
+                    <span class="brand-name">Aycan Pekpazar</span>
+                    <span class="brand-caption">Araştırmadan yeniliğe, fikirden geleceğe.</span>
+                </span>
+            </a>
 
-                <button class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#mainMenu"
-                    aria-controls="mainMenu"
-                    aria-expanded="false"
-                    aria-label="Menüyü aç veya kapat">
-                    <i class="bi bi-list" aria-hidden="true"></i>
-                </button>
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu"
+                aria-controls="mainMenu"
+                aria-expanded="false"
+                aria-label="Menüyü aç veya kapat">
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
 
-                <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
-                    <ul class="navbar-nav nav-menu">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Ana Sayfa</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" href="projeler.html">Projeler</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="careermap.html">CareerMap AI'ı Keşfet</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="hakkimda.html">Hakkımda</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="iletisim.html">İletişim</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="anketler.html">Anketler</a>
-                        </li>
-                    </ul>
-                </div>
+            <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
+                <ul class="navbar-nav nav-menu">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projeler.html">Projeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="careermap.html">CareerMap AI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="hakkimda.html">Hakkımda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="iletisim.html">İletişim</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link " href="makaleler.html">Makaleler</a></li>
+                </ul>
             </div>
-        </nav>
-    </header>
+        </div>
+    </nav>
+</header>
 
-    <main id="main-content">
+<main id="main-content" tabindex="-1">
         <!-- PROJELER GİRİŞ (HERO) -->
-        <section class="projects-hero">
-            <div class="container">
-                <span class="section-label">✦ AKADEMİK ÜRETİM & DİJİTAL ÇALIŞMALAR</span>
+    <section class="projects-hero">
+        <div class="container">
+            <span class="section-label"><i class="bi bi-layers-fill" aria-hidden="true"></i> AKADEMİK ÜRETİM &amp; DİJİTAL ÇALIŞMALAR</span>
 
-                <h1>
-                    Fikirlerden projelere,<br>
-                    <span>araştırmadan geleceğe.</span>
-                </h1>
+            <h1>
+                Fikirlerden projelere,<br>
+                <span>araştırmadan geleceğe.</span>
+            </h1>
 
-                <p class="projects-hero-desc">
-                    Yapay zekâ destekli kariyer yönlendirme araçlarından TÜBİTAK öğrenci
-                    projelerine, çevrim içi saha anketlerinden psikometrik ölçme modüllerine
-                    uzanan disiplinler arası çalışmaların bütüncül vitrini.
-                </p>
+            <p class="projects-hero-desc">
+                Yapay zekâ destekli kariyer yönlendirme araçlarından TÜBİTAK öğrenci
+                projelerine, psikometrik ölçme modüllerinden yayınlanmış makalelere
+                uzanan disiplinler arası çalışmaların bütüncül vitrini.
+            </p>
 
-                <div class="projects-hero-actions">
-                    <a href="#project-list" class="projects-scroll-btn">
-                        Tüm Çalışmaları Gör <i class="bi bi-arrow-down"></i>
-                    </a>
-                    <a href="anketler.html" class="projects-outline-btn">
-                        Anketlere Katıl <i class="bi bi-arrow-up-right"></i>
-                    </a>
+            <div class="projects-hero-actions">
+                <a href="#project-list" class="projects-scroll-btn">
+                    Tüm Çalışmaları Gör <i class="bi bi-arrow-down"></i>
+                </a>
+                <a href="makaleler.html" class="projects-outline-btn">
+                    Makaleleri İncele <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+            <!-- ÖZET METRİK ŞERİDİ -->
+            <div class="hero-metrics-strip" aria-label="Akademik çalışma özeti">
+                <div class="hero-metric-pill">
+                    <strong data-cms-stat="publications">39</strong>
+                    <span>Akademik Yayın</span>
                 </div>
-
-                <!-- ÖZET METRİK ŞERİDİ -->
-                <div class="hero-metrics-strip" aria-label="Akademik çalışma özeti">
-                    <div class="hero-metric-pill">
-                        <strong>39</strong>
-                        <span>Akademik Yayın</span>
-                    </div>
-                    <div class="hero-metric-pill metric-sage">
-                        <strong>8</strong>
-                        <span>TÜBİTAK Projesi</span>
-                    </div>
-                    <div class="hero-metric-pill">
-                        <strong>3</strong>
-                        <span>Psikometrik Test</span>
-                    </div>
-                    <div class="hero-metric-pill metric-sage">
-                        <strong>4</strong>
-                        <span>Araştırma Anketi Modülü</span>
-                    </div>
+                <div class="hero-metric-pill metric-sage">
+                    <strong data-cms-stat="tubitak_total">8</strong>
+                    <span>TÜBİTAK Projesi</span>
+                </div>
+                <div class="hero-metric-pill">
+                    <strong>3</strong>
+                    <span>Psikometrik Test</span>
+                </div>
+                <div class="hero-metric-pill metric-sage" data-requires-surveys hidden>
+                    <strong data-cms-stat="surveys_count">0</strong>
+                    <span>Araştırma Anketi Modülü</span>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- PROJELER, ANKETLER VE ARAŞTIRMA VİTRİNİ -->
-        <section class="projects-area" id="project-list">
-            <div class="container">
-
-                <div class="projects-heading">
-                    <div>
-                        <span class="section-label">ÇALIŞMA ALANLARI & ÜRETİM</span>
-                        <h2>Projeler, Anketler ve Araştırmalar</h2>
-                    </div>
-
-                    <p>
-                        Farklı soruların bilimsel verilere, etkileşimli araçlara ve
-                        uygulamalı Ar-Ge çıktılarına dönüştüğü çalışmalar.
-                    </p>
+    <!-- PROJELER VE ARAŞTIRMA VİTRİNİ -->
+    <section class="projects-area" id="project-list">
+        <div class="container">
+            <div class="projects-heading">
+                <div>
+                    <span class="section-label">ÇALIŞMA ALANLARI &amp; ÜRETİM</span>
+                    <h2>Projeler ve Araştırmalar</h2>
                 </div>
+                <p>
+                    Farklı soruların bilimsel verilere, etkileşimli araçlara ve
+                    uygulamalı Ar-Ge çıktılarına dönüştüğü çalışmalar.
+                </p>
+            </div>
 
-                <!-- KATEGORİ FİLTRESİ -->
-                <div class="project-filters" role="group" aria-label="Çalışmaları kategoriye göre filtrele">
-                    <button type="button" class="project-filter-btn is-active" data-filter="all" aria-pressed="true">
-                        Tümü <span>6</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="ai" aria-pressed="false">
-                        Yapay Zekâ &amp; Testler <span>2</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="research" aria-pressed="false">
-                        TÜBİTAK &amp; Bilim <span>2</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="survey" aria-pressed="false">
-                        Anketler &amp; Kültür <span>2</span>
-                    </button>
-                </div>
+            <!-- KATEGORİ FİLTRESİ -->
+            <div class="project-filters" role="group" aria-label="Çalışmaları kategoriye göre filtrele">
+                <button type="button" class="project-filter-btn is-active" data-filter="all" aria-pressed="true">
+                    Tümü <span data-filter-count="all">5</span>
+                </button>
+                <button type="button" class="project-filter-btn" data-filter="ai" aria-pressed="false">
+                    Yapay Zekâ &amp; Testler <span data-filter-count="ai">2</span>
+                </button>
+                <button type="button" class="project-filter-btn" data-filter="research" aria-pressed="false">
+                    TÜBİTAK &amp; Bilim <span data-filter-count="research">2</span>
+                </button>
+                <button type="button" class="project-filter-btn" data-filter="survey" aria-pressed="false">
+                    Anlatı &amp; Kültür <span data-filter-count="survey">1</span>
+                </button>
+            </div>
 
-                <div class="row g-4">
-
-                    <!-- 01 CAREERMAP AI -->
-                    <div class="col-lg-6 project-filter-item" data-category="ai">
+            <div class="row g-4" id="portfolioProjectsGrid">
+                                                        <div class="col-lg-6 project-filter-item" data-category="ai">
                         <article class="project-card card-tone-lilac">
-                            <div class="project-visual careermap-visual">
-                                <img src="css/images/card_careermap.jpg" alt="CareerMap AI illüstrasyonu" class="project-visual-img" loading="lazy">
+                            <div class="project-visual">
+                                <img src="css/images/card_careermap.jpg" alt="CareerMap AI" class="project-visual-img" loading="lazy">
                                 <span class="visual-number">01</span>
-                                <span class="visual-caption">CAREER DEVELOPMENT</span>
+                                <span class="visual-caption">YAPAY ZEKÂ</span>
                             </div>
 
                             <div class="project-content">
                                 <div class="project-meta-row">
                                     <span class="project-category">YAPAY ZEKÂ</span>
-                                    <span class="project-status status-lilac">Aktif Platform</span>
-                                </div>
+                                                                            <span class="project-status status-lilac">Aktif Platform</span>
+                                                                    </div>
 
                                 <h3>CareerMap AI</h3>
+                                <p>Bireylerin kişilik özelliklerini, stres dayanıklılıklarını ve mesleki kariyer eğilimlerini bütüncül olarak değerlendiren yapay zekâ destekli kariyer yönlendirme projesi.</p>
 
-                                <p>
-                                    Bireylerin kişilik özelliklerini, stres dayanıklılıklarını
-                                    ve mesleki kariyer eğilimlerini bütüncül olarak değerlendiren
-                                    yapay zekâ destekli kariyer yönlendirme projesi.
-                                </p>
-
-                                <div class="project-tags">
-                                    <span>Yapay Zekâ</span>
-                                    <span>Kariyer Analizi</span>
-                                    <span>Kişilik Modelleme</span>
-                                </div>
-
-                                <a href="careermap.html" class="project-link">
-                                    Projeyi incele <span>↗</span>
-                                </a>
-                            </div>
+                                                                    <div class="project-tags">
+                                                                                    <span>Yapay Zekâ</span>
+                                                                                    <span>Kariyer Analizi</span>
+                                                                                    <span>Kişilik Modelleme</span>
+                                                                            </div>
+                                
+                                                                    <a href="careermap.html" class="project-link" >
+                                        Projeyi incele <span>↗</span>
+                                    </a>
+                                                            </div>
                         </article>
                     </div>
-
-                    <!-- 02 TÜBİTAK 2209-A & B -->
-                    <div class="col-lg-6 project-filter-item" data-category="research">
+                                                        <div class="col-lg-6 project-filter-item" data-category="research">
                         <article class="project-card card-tone-sage">
-                            <div class="project-visual tubitak-visual">
-                                <img src="css/images/card_tubitak.jpg" alt="TÜBİTAK 2209-A bilimsel araştırma illüstrasyonu" class="project-visual-img" loading="lazy">
+                            <div class="project-visual">
+                                <img src="css/images/card_tubitak.jpg" alt="TÜBİTAK 2209-A &amp; B Projeleri" class="project-visual-img" loading="lazy">
                                 <span class="visual-number">02</span>
-                                <span class="visual-caption">RESEARCH &amp; INNOVATION</span>
+                                <span class="visual-caption">BİLİMSEL ARAŞTIRMA</span>
                             </div>
 
                             <div class="project-content">
                                 <div class="project-meta-row">
-                                    <span class="project-category category-sage">BİLİMSEL ARAŞTIRMA</span>
-                                    <span class="project-status status-sage">6 Tamamlandı · 2 Devam Ediyor</span>
-                                </div>
+                                    <span class="project-category">BİLİMSEL ARAŞTIRMA</span>
+                                                                            <span class="project-status status-lilac">6 Tamamlandı · 2 Devam Ediyor</span>
+                                                                    </div>
 
                                 <h3>TÜBİTAK 2209-A &amp; B Projeleri</h3>
+                                <p>Üniversite öğrencilerinin araştırma kültürünü güçlendirmek ve bilimsel fikirlerini desteklenen Ar-Ge projelerine dönüştürmek amacıyla yürütülen danışmanlık çalışmaları.</p>
 
-                                <p>
-                                    Üniversite öğrencilerinin araştırma kültürünü güçlendirmek
-                                    ve bilimsel fikirlerini desteklenen Ar-Ge projelerine dönüştürmek
-                                    amacıyla yürütülen danışmanlık çalışmaları.
-                                </p>
-
-                                <div class="project-tags tags-sage">
-                                    <span>TÜBİTAK 2209</span>
-                                    <span>Öğrenci Mentörlüğü</span>
-                                    <span>8 Proje</span>
-                                </div>
-
-                                <a href="tubitak.html" class="project-link link-sage">
-                                    Proje yolculuğunu incele <span>↗</span>
-                                </a>
-                            </div>
+                                                                    <div class="project-tags">
+                                                                                    <span>TÜBİTAK 2209</span>
+                                                                                    <span>Öğrenci Mentörlüğü</span>
+                                                                                    <span>8 Proje</span>
+                                                                            </div>
+                                
+                                                                    <a href="tubitak.html" class="project-link" >
+                                        Proje yolculuğunu incele <span>↗</span>
+                                    </a>
+                                                            </div>
                         </article>
                     </div>
-
-                    <!-- 03 AKADEMİK ARAŞTIRMA ANKETLERİ -->
-                    <div class="col-lg-6 project-filter-item" data-category="survey">
-                        <article class="project-card card-tone-sage">
-                            <div class="project-visual survey-visual">
-                                <img src="css/images/card_surveys.jpg" alt="Akademik araştırma anketleri illüstrasyonu" class="project-visual-img" loading="lazy">
-                                <span class="visual-number">03</span>
-                                <span class="visual-caption">FIELD DATA &amp; SURVEYS</span>
-                            </div>
-
-                            <div class="project-content">
-                                <div class="project-meta-row">
-                                    <span class="project-category category-sage">SAHA ARAŞTIRMASI</span>
-                                    <span class="project-status status-sage">4 Araştırma Modülü</span>
-                                </div>
-
-                                <h3>Akademik Araştırma Anketleri</h3>
-
-                                <p>
-                                    Bilimsel çalışmalar için davranış, kullanıcı deneyimi ve
-                                    eğilim verilerinin toplandığı; katılımcı görüşleriyle bilgi
-                                    üretimine katkı sunan çevrim içi anket platformu.
-                                </p>
-
-                                <div class="project-tags tags-sage">
-                                    <span>Anket Modülleri</span>
-                                    <span>Veri Toplama</span>
-                                    <span>Katılımcı Katkısı</span>
-                                </div>
-
-                                <a href="anketler.html" class="project-link link-sage">
-                                    Anketleri keşfet <span>↗</span>
-                                </a>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- 04 PSİKOMETRİK ÖLÇÜM EKOSİSTEMİ -->
                     <div class="col-lg-6 project-filter-item" data-category="ai">
                         <article class="project-card card-tone-gold">
-                            <div class="project-visual psychometric-visual">
-                                <img src="css/images/card_personality.jpg" alt="Psikometrik ölçüm testleri illüstrasyonu" class="project-visual-img" loading="lazy">
-                                <span class="visual-number">04</span>
-                                <span class="visual-caption">PSYCHOMETRIC LAB</span>
+                            <div class="project-visual">
+                                <img src="css/images/card_personality.jpg" alt="Psikometrik Test Ekosistemi" class="project-visual-img" loading="lazy">
+                                <span class="visual-number">03</span>
+                                <span class="visual-caption">ETKİLEŞİMLİ ÖLÇÜM</span>
                             </div>
 
                             <div class="project-content">
                                 <div class="project-meta-row">
-                                    <span class="project-category category-gold">ETKİLEŞİMLİ ÖLÇÜM</span>
-                                    <span class="project-status status-gold">186 Bilimsel Madde</span>
+                                    <span class="project-category">ETKİLEŞİMLİ ÖLÇÜM</span>
+                                    <span class="project-status status-lilac">186 Bilimsel Madde</span>
                                 </div>
 
                                 <h3>Psikometrik Test Ekosistemi</h3>
+                                <p>IPIP-NEO-120 Kişilik Envanteri, BRS-6 Stres Dayanıklılığı ve RIASEC-60 Holland Kariyer Eğilimi ölçeklerini anlık radar grafiği ve alt boyut analizleriyle sunan modül.</p>
 
-                                <p>
-                                    IPIP-NEO-120 Kişilik Envanteri, BRS-6 Stres Dayanıklılığı
-                                    ve RIASEC-60 Holland Kariyer Eğilimi ölçeklerini anlık
-                                    radar grafiği ve alt boyut analizleriyle sunan modül.
-                                </p>
-
-                                <div class="project-tags tags-gold">
+                                <div class="project-tags">
                                     <span>IPIP-NEO-120</span>
                                     <span>BRS-6</span>
                                     <span>RIASEC-60</span>
@@ -300,70 +234,56 @@
                             </div>
                         </article>
                     </div>
-
-                    <!-- 05 KULLANILABİLİRLİK & HCI -->
                     <div class="col-lg-6 project-filter-item" data-category="research">
                         <article class="project-card card-tone-rose">
-                            <div class="project-visual hci-visual">
-                                <img src="css/images/card_career_path.jpg" alt="Kullanılabilirlik ve İnsan-Bilgisayar Etkileşimi illüstrasyonu" class="project-visual-img" loading="lazy">
-                                <span class="visual-number">05</span>
-                                <span class="visual-caption">USABILITY &amp; HCI</span>
+                            <div class="project-visual">
+                                <img src="css/images/card_career_path.jpg" alt="Makaleler &amp; Akademik Yayınlar" class="project-visual-img" loading="lazy">
+                                <span class="visual-number">04</span>
+                                <span class="visual-caption">MAKALELER &amp; YAYIN</span>
                             </div>
 
                             <div class="project-content">
                                 <div class="project-meta-row">
-                                    <span class="project-category category-rose">AKADEMİK ÇALIŞMA</span>
-                                    <span class="project-status status-rose">39 Yayın · 157+ Atıf</span>
+                                    <span class="project-category">MAKALELER &amp; YAYIN</span>
+                                    <span class="project-status status-lilac">39 Yayın · 168 Scopus Atıfı</span>
                                 </div>
 
-                                <h3>Kullanılabilirlik &amp; İBE Araştırmaları</h3>
+                                <h3>Makaleler &amp; Akademik Yayınlar</h3>
+                                <p>Endüstri mühendisliği sistemleri, dijital platformların kullanılabilirlik değerlendirmeleri, yapay zekâ ve insan-bilgisayar etkileşimi üzerine yayınlanmış makaleler ve akademik eserler.</p>
 
-                                <p>
-                                    Endüstri mühendisliği sistemleri, dijital platformların
-                                    kullanılabilirlik değerlendirmeleri, yapay zekâ ve insan-bilgisayar
-                                    etkileşimi üzerine yürütülen akademik yayın ve araştırmalar.
-                                </p>
-
-                                <div class="project-tags tags-rose">
+                                <div class="project-tags">
                                     <span>Kullanılabilirlik</span>
                                     <span>İnsan-Bilgisayar Etkileşimi</span>
-                                    <span>Sistemler</span>
+                                    <span>Akademik Yayınlar</span>
                                 </div>
 
-                                <a href="hakkimda.html" class="project-link">
-                                    Akademik profili incele <span>↗</span>
+                                <a href="makaleler.html" class="project-link">
+                                    Makaleleri incele <span>↗</span>
                                 </a>
                             </div>
                         </article>
                     </div>
-
-                    <!-- 06 BİLİMSEL YAŞAMDAN KISA HİKÂYELER -->
                     <div class="col-lg-6 project-filter-item" data-category="survey">
                         <article class="project-card card-tone-lilac">
-                            <div class="project-visual story-visual">
-                                <img src="css/images/card_story_time.jpg" alt="Bilimsel yaşamdan kısa hikâyeler illüstrasyonu" class="project-visual-img" loading="lazy">
-                                <span class="visual-number">06</span>
-                                <span class="visual-caption">NOTES &amp; STORIES</span>
+                            <div class="project-visual">
+                                <img src="css/images/card_ilahi_komedya.jpg" alt="Hikâyeler &amp; Yazım İpuçları" class="project-visual-img" loading="lazy">
+                                <span class="visual-number">05</span>
+                                <span class="visual-caption">AKADEMİK KÜLTÜR</span>
                             </div>
 
                             <div class="project-content">
                                 <div class="project-meta-row">
                                     <span class="project-category">AKADEMİK KÜLTÜR</span>
-                                    <span class="project-status status-lilac">Okuma Molası</span>
+                                    <span class="project-status status-lilac">Okuma &amp; İpuçları</span>
                                 </div>
 
-                                <h3>Günün İçinden Kısa Hikâyeler</h3>
-
-                                <p>
-                                    Yoğun araştırma ve mühendislik gündeminin arasında gülümseten,
-                                    günlük hayattan küçük ayrıntıları ve tatlı tesadüfleri paylaşan
-                                    kısa öykü seçkisi.
-                                </p>
+                                <h3>Hikâyeler &amp; Yazım İpuçları</h3>
+                                <p>Mühendislik kavramlarını kara mizah ve kurguyla buluşturan özgün hikâyeler ve etkileşimli yazım ipuçları.</p>
 
                                 <div class="project-tags">
                                     <span>Kısa Anlatı</span>
-                                    <span>Gündelik Gözlem</span>
-                                    <span>Motivasyon</span>
+                                    <span>Kara Mizah</span>
+                                    <span>Yazım İpuçları</span>
                                 </div>
 
                                 <a href="hikaye.html" class="project-link">
@@ -372,142 +292,185 @@
                             </div>
                         </article>
                     </div>
+                            </div>
 
+            <p class="projects-empty-state" hidden>Seçili kategoride çalışma bulunamadı.</p>
+        </div>
+    </section>
+
+    <!-- HIZLI TEST LABORATUVARI -->
+    <section class="quick-lab-section" aria-labelledby="quick-lab-heading">
+        <div class="container">
+            <div class="lab-heading">
+                <div>
+                    <span class="section-label">ETKİLEŞİMLİ ARAÇLAR</span>
+                    <h2 id="quick-lab-heading">Doğrudan Deneyimle: Psikometrik Testler</h2>
                 </div>
-
-                <p class="projects-empty-state" hidden>
-                    Seçili kategoride çalışma bulunamadı.
+                <p>
+                    Kapsamlı kariyer analiz testlerini ve bilimsel ölçme modüllerini
+                    doğrudan çözebilirsiniz.
                 </p>
             </div>
-        </section>
 
-        <!-- HIZLI TEST & ANKET LABORATUVARI -->
-        <section class="quick-lab-section" aria-labelledby="quick-lab-heading">
-            <div class="container">
-                <div class="lab-heading">
+            <div class="row g-3 justify-content-center">
+                <div class="col-md-6 col-lg-3">
+                    <a href="kisilik_testi.html" class="quick-lab-card lab-lilac">
+                        <div class="lab-icon"><i class="bi bi-person-hearts" aria-hidden="true"></i></div>
+                        <span class="lab-badge">120 Madde · IPIP-NEO</span>
+                        <h3>Kişilik Testi</h3>
+                        <p>Beş Büyük Faktör ve 30 alt boyut ile karakter profilini keşfet.</p>
+                        <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="stres_testi.html" class="quick-lab-card lab-sage">
+                        <div class="lab-icon"><i class="bi bi-feather" aria-hidden="true"></i></div>
+                        <span class="lab-badge">6 Madde · BRS-6</span>
+                        <h3>Stres Testi</h3>
+                        <p>Psikolojik sağlamlık ve stresle başa çıkma kapasiteni ölç.</p>
+                        <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="kariyer_testi.html" class="quick-lab-card lab-gold">
+                        <div class="lab-icon"><i class="bi bi-compass" aria-hidden="true"></i></div>
+                        <span class="lab-badge">60 Madde · RIASEC</span>
+                        <h3>Kariyer Eğilimi</h3>
+                        <p>Holland Kodunu hesaplayıp mesleki ilgi haritanı gör.</p>
+                        <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-requires-surveys hidden>
+                    <a href="anketler.html" class="quick-lab-card lab-sage-lilac">
+                        <div class="lab-icon"><i class="bi bi-clipboard2-data" aria-hidden="true"></i></div>
+                        <span class="lab-badge" data-cms-survey-badge>0 Modül · Saha</span>
+                        <h3>Anketler</h3>
+                        <p>Akademik araştırmalar için hazırlanan anket çalışmalarını incele.</p>
+                        <span class="lab-cta">Anketlere Git <i class="bi bi-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARAŞTIRMA SÜRECİ & İŞ BİRLİĞİ -->
+    <section class="collab-section" aria-labelledby="collab-heading">
+        <div class="container">
+            <div class="collab-panel">
+                <div class="collab-header">
+                    <span class="section-label">PROJE ÜRETİM SÜRECİ</span>
+                    <h2 id="collab-heading">Bir fikir nasıl bilimsel projeye dönüşür?</h2>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-md-4">
+                        <div class="collab-step">
+                            <span class="step-no">01</span>
+                            <h3>Merak &amp; Araştırma Sorusu</h3>
+                            <p>İnsan-bilgisayar etkileşimi, mühendislik veya yapay zekâ odağında net bir problem çerçevesi kurulur.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="collab-step step-sage">
+                            <span class="step-no">02</span>
+                            <h3>Ölçek, Anket &amp; Analiz</h3>
+                            <p>Geçerli psikometrik ölçekler, kullanıcı deneyimi testleri ve saha anketleriyle nesnel veri toplanır.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="collab-step">
+                            <span class="step-no">03</span>
+                            <h3>TÜBİTAK, Yayın &amp; Etki</h3>
+                            <p>Elde edilen bulgular öğrenci projelerine, bilimsel makalelere ve dijital araçlara dönüştürülür.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="collab-cta-bar">
                     <div>
-                        <span class="section-label">ETKİLEŞİMLİ ARAÇLAR</span>
-                        <h2 id="quick-lab-heading">Doğrudan Deneyimle: Testler &amp; Anketler</h2>
+                        <strong>Ortak proje fikrin veya araştırma önerin mi var?</strong>
+                        <span>Akademik iş birlikleri, öğrenci projeleri ve anket çalışmaları için iletişime geçebilirsin.</span>
                     </div>
-                    <p>
-                        Kapsamlı kariyer analiz testlerini hemen çözebilir veya açık bilimsel
-                        anket modüllerine doğrudan geçebilirsin.
-                    </p>
-                </div>
-
-                <div class="row g-3">
-                    <div class="col-md-6 col-lg-3">
-                        <a href="kisilik_testi.html" class="quick-lab-card lab-lilac">
-                            <div class="lab-icon"><i class="bi bi-stars" aria-hidden="true"></i></div>
-                            <span class="lab-badge">120 Madde · IPIP-NEO</span>
-                            <h3>Kişilik Testi</h3>
-                            <p>Beş Büyük Faktör ve 30 alt boyut ile karakter profilini keşfet.</p>
-                            <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
-                        </a>
-                    </div>
-
-                    <div class="col-md-6 col-lg-3">
-                        <a href="stres_testi.html" class="quick-lab-card lab-sage">
-                            <div class="lab-icon"><i class="bi bi-feather" aria-hidden="true"></i></div>
-                            <span class="lab-badge">6 Madde · BRS-6</span>
-                            <h3>Stres Testi</h3>
-                            <p>Psikolojik sağlamlık ve stresle başa çıkma kapasiteni ölç.</p>
-                            <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
-                        </a>
-                    </div>
-
-                    <div class="col-md-6 col-lg-3">
-                        <a href="kariyer_testi.html" class="quick-lab-card lab-gold">
-                            <div class="lab-icon"><i class="bi bi-compass" aria-hidden="true"></i></div>
-                            <span class="lab-badge">60 Madde · RIASEC</span>
-                            <h3>Kariyer Eğilimi</h3>
-                            <p>Holland Kodunu hesaplayıp mesleki ilgi haritanı gör.</p>
-                            <span class="lab-cta">Teste Başla <i class="bi bi-arrow-right"></i></span>
-                        </a>
-                    </div>
-
-                    <div class="col-md-6 col-lg-3">
-                        <a href="anketler.html" class="quick-lab-card lab-sage-lilac">
-                            <div class="lab-icon"><i class="bi bi-clipboard2-data" aria-hidden="true"></i></div>
-                            <span class="lab-badge">4 Modül · Saha</span>
-                            <h3>Anketler</h3>
-                            <p>Akademik araştırmalar için hazırlanan anket çalışmalarını incele.</p>
-                            <span class="lab-cta">Anketlere Git <i class="bi bi-arrow-right"></i></span>
-                        </a>
-                    </div>
+                    <a href="iletisim.html" class="collab-btn">
+                        İletişime Geç <i class="bi bi-arrow-up-right"></i>
+                    </a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- ARAŞTIRMA SÜRECİ & İŞ BİRLİĞİ -->
-        <section class="collab-section" aria-labelledby="collab-heading">
-            <div class="container">
-                <div class="collab-panel">
-                    <div class="collab-header">
-                        <span class="section-label">PROJE ÜRETİM SÜRECİ</span>
-                        <h2 id="collab-heading">Bir fikir nasıl bilimsel projeye dönüşür?</h2>
-                    </div>
+    <!-- ALT BİLGİ NOTU -->
+    <section class="projects-note">
+        <div class="container">
+            <div class="note-content">
+                <span><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <h2>Her proje doğru sorulan bir soruyla başlar.</h2>
+                <p>
+                    Araştırmak, ölçmek, geliştirmek ve yeni fikirleri öğrencilere ilham
+                    veren çıktılara dönüştürmek bu yolculuğun merkezindedir.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
 
-                    <div class="row g-4 align-items-stretch">
-                        <div class="col-md-4">
-                            <div class="collab-step">
-                                <span class="step-no">01</span>
-                                <h3>Merak &amp; Araştırma Sorusu</h3>
-                                <p>İnsan-bilgisayar etkileşimi, mühendislik veya yapay zekâ odağında net bir problem çerçevesi kurulur.</p>
-                            </div>
-                        </div>
+<footer class="footer-section">
+    <div class="container">
+        <div class="row gy-4 align-items-center">
+            <div class="col-lg-5">
+                <a href="index.html" class="footer-logo">Aycan Pekpazar</a>
+                <p>
+                    Dr. Öğr. Üyesi Aycan Pekpazar<br>
+                    Samsun Üniversitesi · Endüstri Mühendisliği
+                </p>
+            </div>
 
-                        <div class="col-md-4">
-                            <div class="collab-step step-sage">
-                                <span class="step-no">02</span>
-                                <h3>Ölçek, Anket &amp; Analiz</h3>
-                                <p>Geçerli psikometrik ölçekler, kullanıcı deneyimi testleri ve saha anketleriyle nesnel veri toplanır.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-4">
-                            <div class="collab-step">
-                                <span class="step-no">03</span>
-                                <h3>TÜBİTAK, Yayın &amp; Etki</h3>
-                                <p>Elde edilen bulgular öğrenci projelerine, bilimsel makalelere ve dijital araçlara dönüştürülür.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="collab-cta-bar">
-                        <div>
-                            <strong>Ortak proje fikrin veya araştırma önerin mi var?</strong>
-                            <span>Akademik iş birlikleri, öğrenci projeleri ve anket çalışmaları için iletişime geçebilirsin.</span>
-                        </div>
-                        <a href="iletisim.html" class="collab-btn">
-                            İletişime Geç <i class="bi bi-arrow-up-right"></i>
-                        </a>
-                    </div>
+            <div class="col-lg-4">
+                <div class="footer-links">
+                    <a href="projeler.html">Projeler</a>
+                    <a href="makaleler.html">Makaleler</a>
+                    <a href="careermap.html">CareerMap AI</a>
+                    <a href="hakkimda.html">Hakkımda</a>
+                    <a href="iletisim.html">İletişim</a>
                 </div>
             </div>
-        </section>
 
-        <!-- ALT BİLGİ NOTU -->
-        <section class="projects-note">
-            <div class="container">
-                <div class="note-content">
-                    <span>✦</span>
-                    <h2>Her proje doğru sorulan bir soruyla başlar.</h2>
-                    <p>
-                        Araştırmak, ölçmek, geliştirmek ve yeni fikirleri öğrencilere ilham
-                        veren çıktılara dönüştürmek bu yolculuğun merkezindedir.
-                    </p>
+            <div class="col-lg-3">
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/aycan-pekpazar-980b1431/" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profili" title="LinkedIn">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.instagram.com/aycanpekpazar/?hl=tr" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram profili" title="Instagram">
+                        <i class="bi bi-instagram" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://avesis.samsun.edu.tr/aycan.pekpazar" target="_blank" rel="noopener noreferrer" aria-label="Akademik Profil" title="Akademik Profil">
+                        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:aycan.pekpazar@samsun.edu.tr" aria-label="E-posta gönder" title="E-posta">
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
-        <p>© 2026 Aycan Pekpazar · Tüm hakları saklıdır.</p>
-    </footer>
+        <div class="footer-bottom">
+            <span>© <span id="currentYear">2026</span> Aycan Pekpazar · <span>Tüm hakları saklıdır.</span></span>
+            <span>
+                <span>Bilim, araştırma ve yenilik</span> ·
+                <a href="http://127.0.0.1:8000/admin/login" data-admin-login-link target="_blank" rel="noopener noreferrer" style="opacity:.78; text-decoration:underline;">Yönetici Girişi</a>
+            </span>
+        </div>
+    </div>
+</footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="css/js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="css/js/api_config.js"></script>
+<script src="css/js/script.js"></script>
+<script src="css/js/cms_sync.js"></script>
 </body>
 </html>

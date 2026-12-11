@@ -4,21 +4,21 @@
 ========================================================= */
 
 :root {
-    --te-cream: #FDF9F4;
+    --te-cream: #FAF7FF;
     --te-white: #FFFFFF;
-    --te-plum: #4A2559;
-    --te-plum-mid: #633B74;
-    --te-muted: #6C5D72;
-    --te-gold: #DCAA66;
-    --te-accent: #7C4FB0;
-    --te-accent-soft: #EFE2FA;
-    --te-secondary-soft: #E8EFE9;
+    --te-plum: #3D176B;
+    --te-plum-mid: #5E28A3;
+    --te-muted: #655675;
+    --te-gold: #E49E54;
+    --te-accent: #6E34B8;
+    --te-accent-soft: #EFE3FF;
+    --te-secondary-soft: #F3ECFF;
     --te-bg-gradient:
-        radial-gradient(circle at 86% 14%, rgba(214, 184, 244, .56), transparent 36%),
-        radial-gradient(circle at 12% 86%, rgba(244, 200, 194, .34), transparent 36%),
-        linear-gradient(135deg, #FDF9F4 0%, #F4EBFC 56%, #F8F0FD 100%);
-    --te-hero-glow-a: rgba(166, 123, 212, .38);
-    --te-hero-glow-b: rgba(133, 163, 138, .22);
+        radial-gradient(circle at 86% 14%, rgba(167, 118, 244, .28), transparent 38%),
+        radial-gradient(circle at 12% 86%, rgba(214, 184, 244, .34), transparent 38%),
+        #FAF7FF;
+    --te-hero-glow-a: rgba(167, 118, 244, .34);
+    --te-hero-glow-b: rgba(196, 160, 250, .28);
     --te-ease: cubic-bezier(.22, 1, .36, 1);
 }
 
@@ -40,18 +40,17 @@ body.theme-personality {
     --te-hero-glow-b: rgba(220, 170, 102, .26);
 }
 
-/* Stres Dayanıklılığı Teması: Tatlı Adaçayı Yeşili · Yumuşak Lila · Huzur */
+/* Stres Dayanıklılığı Teması: Net Canlı Botanik Nane Yeşili */
 body.theme-stress {
-    --te-accent: #4E7A56;
-    --te-accent-soft: #DCEAD6;
-    --te-secondary-soft: #EFE2FA;
+    --te-accent: #2D7D57;
+    --te-accent-soft: #DCF0E4;
+    --te-secondary-soft: #E9F7F0;
     --te-bg-gradient:
-        radial-gradient(circle at 85% 18%, rgba(214, 184, 244, .56), transparent 36%),
-        radial-gradient(circle at 10% 82%, rgba(190, 220, 184, .56), transparent 36%),
-        radial-gradient(circle at 52% 45%, rgba(230, 212, 247, .28), transparent 45%),
-        linear-gradient(135deg, #FDF9F4 0%, #F4EBFC 48%, #EAF3E7 100%);
-    --te-hero-glow-a: rgba(166, 123, 212, .38);
-    --te-hero-glow-b: rgba(90, 127, 94, .34);
+        radial-gradient(circle at 85% 18%, rgba(52, 134, 96, .16), transparent 36%),
+        radial-gradient(circle at 10% 82%, rgba(142, 214, 178, .28), transparent 36%),
+        #F3FAF6;
+    --te-hero-glow-a: rgba(52, 134, 96, .24);
+    --te-hero-glow-b: rgba(142, 214, 178, .30);
 }
 
 /* Kariyer Eğilimi Teması: Canlı Lila · Bal Altın · Adaçayı Detayı */
@@ -81,7 +80,7 @@ body.test-page-body {
 .test-hero {
     position: relative;
     overflow: hidden;
-    padding: 148px 0 72px;
+    padding: 124px 0 40px;
     background: var(--te-bg-gradient);
     border-bottom: 1px solid rgba(72, 39, 70, .08);
 }
@@ -311,13 +310,17 @@ body.test-page-body {
 
 /* Kişilik sayfası gökyüzü / prizma yıldızları */
 .theme-personality .test-hero-visual::before {
-    content: "✦";
+    content: "";
     position: absolute;
-    top: -14px;
-    right: -10px;
-    font-size: 28px;
-    color: var(--te-gold);
-    animation: teTwinkle 3.8s ease-in-out infinite;
+    top: -16px;
+    right: -16px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(124, 79, 176, .34);
+    box-shadow: 0 0 0 8px rgba(224, 169, 88, .12);
+    animation: teSlowSpin 18s linear infinite;
+    pointer-events: none;
 }
 
 /* Kariyer sayfası pusula halkası */
@@ -341,11 +344,8 @@ body.test-page-body {
 
 .test-workspace {
     position: relative;
-    padding: 55px 0 95px;
-    background:
-        radial-gradient(circle at 5% 15%, var(--te-accent-soft), transparent 28%),
-        radial-gradient(circle at 95% 85%, var(--te-secondary-soft), transparent 28%),
-        #FCFAF8;
+    padding: 34px 0 54px;
+    background: #FAF7FF;
 }
 
 .test-workspace .container {
@@ -799,9 +799,7 @@ body.test-page-body {
     margin-bottom: 26px;
     border: 1px solid rgba(72, 39, 70, .12);
     border-radius: 24px;
-    background:
-        radial-gradient(circle at 92% 14%, rgba(255, 255, 255, .8), transparent 34%),
-        linear-gradient(125deg, var(--te-accent-soft) 0%, #FFFFFF 52%, var(--te-secondary-soft) 100%);
+    background: var(--te-accent-soft);
     box-shadow: 0 18px 46px rgba(56, 32, 57, .09);
 }
 
@@ -943,7 +941,7 @@ body.test-page-body {
     height: 100%;
     width: 0;
     border-radius: 999px;
-    background: linear-gradient(90deg, var(--te-accent), #88A38C);
+    background: var(--te-accent);
     transition: width 1s var(--te-ease);
 }
 
@@ -1010,7 +1008,7 @@ body.test-page-body {
 .facet-mini-fill {
     height: 100%;
     border-radius: 999px;
-    background: linear-gradient(90deg, var(--te-accent), #88A38C);
+    background: var(--te-accent);
 }
 
 /* BRS-6 Seviye Rozeti & Madde Tablosu */
@@ -1037,6 +1035,80 @@ body.test-page-body {
 .resilience-level-pill.level-high {
     background: #E8E3FA;
     color: #5D3472;
+}
+
+/* Backend Aktarım Durumu Kartı */
+.results-sync-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px 20px;
+    margin-top: 22px;
+    border-radius: 16px;
+    border: 1px solid rgba(124, 79, 176, .24);
+    background: #F6F0FC;
+    color: #3D2056;
+    transition: background .25s ease, border-color .25s ease;
+}
+
+.results-sync-card.is-synced {
+    background: #E8F5EC;
+    border-color: rgba(45, 125, 87, .32);
+    color: #1D4D35;
+}
+
+.results-sync-card.is-error {
+    background: #FDF1EE;
+    border-color: rgba(184, 83, 96, .32);
+    color: #7D2936;
+}
+
+.results-sync-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.results-sync-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .82);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.results-sync-info strong {
+    display: block;
+    font-size: 14px;
+}
+
+.results-sync-info p {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    opacity: .9;
+}
+
+.results-sync-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: #2D7D57;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.results-retry-btn {
+    padding: 8px 14px;
+    font-size: 12.5px;
 }
 
 /* Kaynak ve Bilimsel Not Kutusu */
@@ -1123,7 +1195,7 @@ body.test-page-body {
 
 @media (max-width: 991.98px) {
     .test-hero {
-        padding: 130px 0 56px;
+        padding: 112px 0 36px;
     }
 
     .results-grid-two {
@@ -1192,6 +1264,7 @@ body.test-page-body {
     .test-progress-sticky,
     #testFormSection,
     .results-actions-bar,
+    .footer-section,
     .site-footer,
     .site-progress {
         display: none !important;
@@ -1210,4 +1283,114 @@ body.test-page-body {
     .test-results-panel {
         display: block !important;
     }
+}
+
+/* TEST SAYFALARI KARANLIK MOD UYUMU */
+html[data-theme="dark"] body.test-page-body {
+    background: #130D1B;
+    color: #EDE4F6;
+}
+
+html[data-theme="dark"] .test-hero {
+    background:
+        radial-gradient(circle at 86% 18%, rgba(140, 82, 204, .26), transparent 38%),
+        linear-gradient(135deg, #161020 0%, #211632 100%);
+    border-bottom-color: rgba(198, 155, 242, .18);
+}
+
+html[data-theme="dark"] body.theme-stress .test-hero {
+    background:
+        radial-gradient(circle at 86% 18%, rgba(52, 134, 96, .22), transparent 38%),
+        linear-gradient(135deg, #101C16 0%, #172A20 100%);
+    border-bottom-color: rgba(114, 196, 148, .22);
+}
+
+html[data-theme="dark"] .test-workspace {
+    background: #171022;
+}
+
+html[data-theme="dark"] .test-hero-title,
+html[data-theme="dark"] .question-text,
+html[data-theme="dark"] .results-hero-card h2,
+html[data-theme="dark"] .facet-group-card h4,
+html[data-theme="dark"] .score-bar-name,
+html[data-theme="dark"] .facet-item span,
+html[data-theme="dark"] .facet-item strong {
+    color: #F4ECFB;
+}
+
+html[data-theme="dark"] .test-hero-subtitle,
+html[data-theme="dark"] .test-instruction-text,
+html[data-theme="dark"] .score-bar-desc,
+html[data-theme="dark"] .results-source-box {
+    color: #C4B6D2;
+}
+
+html[data-theme="dark"] .test-back-link,
+html[data-theme="dark"] .test-instructions-card,
+html[data-theme="dark"] .test-progress-sticky,
+html[data-theme="dark"] .question-card,
+html[data-theme="dark"] .results-hero-card,
+html[data-theme="dark"] .score-bars-card,
+html[data-theme="dark"] .facet-group-card,
+html[data-theme="dark"] .results-source-box {
+    background: #231932;
+    border-color: rgba(198, 155, 242, .18);
+    color: #EDE4F6;
+}
+
+html[data-theme="dark"] .question-card.is-answered {
+    background: linear-gradient(155deg, #231932 65%, #2D2044 100%);
+}
+
+html[data-theme="dark"] .test-participant-field input,
+html[data-theme="dark"] .choice-pill,
+html[data-theme="dark"] .step-dot-btn,
+html[data-theme="dark"] .legend-pill {
+    background: #1B1328;
+    border-color: rgba(198, 155, 242, .22);
+    color: #E7DAF6;
+}
+
+html[data-theme="dark"] .test-participant-field label,
+html[data-theme="dark"] .test-progress-title,
+html[data-theme="dark"] .test-instruction-text strong {
+    color: #F4ECFB;
+}
+
+html[data-theme="dark"] .choice-pill.is-selected {
+    background: #6E34B8;
+    border-color: transparent;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] body.theme-stress .choice-pill.is-selected {
+    background: #2D7D57;
+}
+
+html[data-theme="dark"] .score-bar-track,
+html[data-theme="dark"] .facet-mini-bar {
+    background: #332548;
+}
+
+html[data-theme="dark"] .results-sync-card {
+    background: #261B38;
+    border-color: rgba(198, 155, 242, .25);
+    color: #EDE4F6;
+}
+
+html[data-theme="dark"] .results-sync-card.is-synced {
+    background: #172B21;
+    border-color: rgba(108, 200, 146, .35);
+    color: #DDF7E8;
+}
+
+html[data-theme="dark"] .results-sync-card.is-error {
+    background: #331B22;
+    border-color: rgba(224, 128, 140, .35);
+    color: #FBDDE2;
+}
+
+html[data-theme="dark"] .results-sync-icon {
+    background: rgba(255, 255, 255, .10);
 }

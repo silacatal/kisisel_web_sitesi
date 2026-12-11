@@ -7,11 +7,11 @@
 /* HERO - ANA AÇILIŞ ALANI */
 
 .hero-section {
-    min-height: 760px;
+    min-height: auto;
     display: flex;
     align-items: center;
     overflow: hidden;
-    padding: 150px 0 95px;
+    padding: 94px 0 44px;
     background:
         radial-gradient(circle at 82% 45%, rgba(216, 198, 226, .72), transparent 34%),
         radial-gradient(circle at 8% 85%, rgba(201, 167, 123, .10), transparent 28%),
@@ -24,34 +24,34 @@
 }
 
 .hero-section .row {
-    min-height: 480px;
+    min-height: 0;
 }
 
 .hero-label {
     display: inline-flex;
     align-items: center;
-    gap: 11px;
-    margin-bottom: 24px;
+    gap: 9px;
+    margin-bottom: 12px;
     color: #795A7B;
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1.7px;
+    letter-spacing: 1.6px;
 }
 
 .hero-label::before {
-    width: 30px;
+    width: 24px;
     height: 2px;
     background: var(--champagne);
     content: "";
 }
 
 .hero-section h1 {
-    max-width: 690px;
-    margin: 0 0 23px;
+    max-width: 600px;
+    margin: 0 0 14px;
     color: var(--plum-dark);
-    font-size: clamp(3.2rem, 6.2vw, 5.8rem);
-    line-height: 1.04;
-    letter-spacing: -1.8px;
+    font-size: clamp(2.15rem, 3.8vw, 3.3rem);
+    line-height: 1.08;
+    letter-spacing: -1.1px;
 }
 
 .hero-section h1 span {
@@ -60,11 +60,11 @@
 }
 
 .hero-description {
-    max-width: 510px;
+    max-width: 490px;
     margin: 0;
     color: var(--muted);
-    font-size: 15px;
-    line-height: 1.9;
+    font-size: 14px;
+    line-height: 1.72;
 }
 
 
@@ -74,8 +74,8 @@
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 32px;
+    gap: 11px;
+    margin-top: 20px;
 }
 
 .btn-plum,
@@ -83,8 +83,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 11px;
-    padding: 14px 21px;
+    gap: 9px;
+    padding: 11px 19px;
     border-radius: 30px;
     font-size: 12px;
     font-weight: 600;
@@ -122,8 +122,8 @@
 
 .hero-art {
     position: relative;
-    width: min(100%, 480px);
-    height: 455px;
+    width: min(100%, 390px);
+    height: 310px;
     margin: 0 auto;
     display: grid;
     place-items: center;
@@ -135,15 +135,15 @@
 }
 
 .circle-one {
-    width: 330px;
-    height: 330px;
-    background: linear-gradient(140deg, #E6D8EB, #DCE5D7);
-    opacity: .9;
+    width: 245px;
+    height: 245px;
+    background: #EFE3FF;
+    opacity: .92;
 }
 
 .circle-two {
-    width: 390px;
-    height: 245px;
+    width: 295px;
+    height: 185px;
     border: 1px solid rgba(72, 39, 70, .28);
     transform: rotate(-35deg);
 }
@@ -151,29 +151,29 @@
 .hero-center {
     position: relative;
     z-index: 2;
-    width: 205px;
-    height: 225px;
+    width: 158px;
+    height: 170px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 17px;
+    gap: 11px;
     color: var(--white);
     background: linear-gradient(145deg, var(--plum), #765477);
-    border: 8px solid rgba(255, 255, 255, .55);
+    border: 6px solid rgba(255, 255, 255, .55);
     border-radius: 48% 52% 44% 56%;
-    box-shadow: 0 25px 65px rgba(72, 39, 70, .2);
+    box-shadow: 0 20px 45px rgba(72, 39, 70, .18);
     text-align: center;
     animation: float 6s ease-in-out infinite;
 }
 
 .hero-center i {
-    font-size: 54px;
+    font-size: 40px;
 }
 
 .hero-center span {
     font-family: "Playfair Display", serif;
-    font-size: 22px;
+    font-size: 18px;
     line-height: 1.15;
 }
 
@@ -185,44 +185,44 @@
     z-index: 3;
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 13px 17px;
+    gap: 8px;
+    padding: 9px 13px;
     color: var(--plum);
     background: rgba(255, 255, 255, .9);
     border: 1px solid rgba(255, 255, 255, .95);
-    border-radius: 14px;
-    box-shadow: 0 12px 32px rgba(72, 39, 70, .11);
-    font-size: 12px;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(72, 39, 70, .10);
+    font-size: 11.5px;
     font-weight: 600;
     backdrop-filter: blur(10px);
 }
 
 .floating-note i {
     color: #89678C;
-    font-size: 19px;
+    font-size: 16px;
 }
 
 .note-one {
-    top: 14%;
+    top: 10%;
     left: 0;
 }
 
 .note-two {
-    top: 48%;
+    top: 46%;
     right: -2%;
 }
 
 .note-three {
-    bottom: 10%;
-    left: 8%;
+    bottom: 8%;
+    left: 6%;
 }
 
 .hero-art::after {
     position: absolute;
     right: 4%;
     top: 7%;
-    width: 45px;
-    height: 45px;
+    width: 36px;
+    height: 36px;
     border: 1px solid var(--champagne);
     border-radius: 50%;
     content: "";
@@ -234,18 +234,18 @@
 ===================================================== */
 
 .discovery-section {
-    padding: 105px 0;
+    padding: 54px 0;
     background: var(--cream);
 }
 
 .discovery-card {
     position: relative;
-    min-height: 330px;
+    min-height: 240px;
     height: 100%;
     overflow: hidden;
-    padding: 34px;
+    padding: 24px;
     border: 1px solid rgba(72, 39, 70, .06);
-    border-radius: 26px;
+    border-radius: 22px;
     transition: transform .3s, box-shadow .3s;
 }
 
@@ -259,24 +259,24 @@
 }
 
 .test-card {
-    background: linear-gradient(135deg, #E8EBDD, #E9E0EF);
+    background: #EAF6EF;
 }
 
 .discovery-icon {
-    width: 52px;
-    height: 52px;
+    width: 44px;
+    height: 44px;
     display: grid;
     place-items: center;
-    margin-bottom: 25px;
+    margin-bottom: 14px;
     color: var(--plum);
     background: rgba(255, 255, 255, .65);
-    border-radius: 16px;
-    font-size: 23px;
+    border-radius: 13px;
+    font-size: 19px;
 }
 
 .card-number {
     display: block;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
     color: #806B80;
     font-size: 9px;
     font-weight: 700;
@@ -287,20 +287,20 @@
     position: relative;
     z-index: 2;
     max-width: 390px;
-    margin: 0 0 13px;
+    margin: 0 0 9px;
     color: var(--plum-dark);
-    font-size: clamp(1.8rem, 3vw, 2.45rem);
-    line-height: 1.15;
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    line-height: 1.18;
 }
 
 .discovery-card p {
     position: relative;
     z-index: 2;
-    max-width: 370px;
-    margin-bottom: 17px;
+    max-width: 390px;
+    margin-bottom: 13px;
     color: var(--muted);
     font-size: 13px;
-    line-height: 1.8;
+    line-height: 1.68;
 }
 
 .discovery-card > a {
@@ -319,7 +319,7 @@
     right: 20px;
     bottom: -15px;
     color: rgba(72, 39, 70, .12);
-    font-size: 125px;
+    font-size: 95px;
     transform: rotate(-12deg);
 }
 
@@ -329,7 +329,7 @@
 ===================================================== */
 
 .research-section {
-    padding: 105px 0;
+    padding: 54px 0;
     background: #F2EBF2;
 }
 
@@ -344,11 +344,11 @@
 
 .research-card {
     height: 100%;
-    min-height: 220px;
-    padding: 28px 24px;
+    min-height: 165px;
+    padding: 20px 18px;
     background: rgba(255, 255, 255, .68);
     border: 1px solid rgba(72, 39, 70, .07);
-    border-radius: 20px;
+    border-radius: 18px;
     transition: transform .3s, box-shadow .3s;
 }
 
@@ -402,22 +402,22 @@
 ===================================================== */
 
 .careermap-section {
-    padding: 105px 0;
+    padding: 54px 0;
     background: var(--cream);
 }
 
 .careermap-box {
     overflow: hidden;
-    padding: 62px;
-    background: linear-gradient(115deg, #E8DCEC, #E8EBDD);
-    border-radius: 30px;
+    padding: 36px 38px;
+    background: #F4ECFF;
+    border-radius: 24px;
 }
 
 .careermap-box h2 {
-    margin: 18px 0;
+    margin: 12px 0;
     color: var(--plum-dark);
-    font-size: clamp(2.5rem, 4.5vw, 4.2rem);
-    line-height: 1.08;
+    font-size: clamp(1.85rem, 3vw, 2.65rem);
+    line-height: 1.12;
 }
 
 .careermap-box h2 span,
@@ -427,31 +427,31 @@
 }
 
 .careermap-box p {
-    max-width: 480px;
-    margin-bottom: 22px;
+    max-width: 470px;
+    margin-bottom: 18px;
     color: var(--muted);
-    font-size: 14px;
-    line-height: 1.9;
+    font-size: 13.5px;
+    line-height: 1.72;
 }
 
 .career-visual {
     position: relative;
-    min-height: 330px;
+    min-height: 235px;
     display: grid;
     place-items: center;
 }
 
 .career-orbit {
     position: absolute;
-    width: 230px;
-    height: 230px;
+    width: 185px;
+    height: 185px;
     border: 1px solid rgba(72, 39, 70, .35);
     border-radius: 50%;
 }
 
 .orbit-two {
-    width: 290px;
-    height: 155px;
+    width: 235px;
+    height: 125px;
     border-color: rgba(201, 167, 123, .8);
     transform: rotate(42deg);
 }
@@ -459,16 +459,16 @@
 .career-icon {
     position: relative;
     z-index: 2;
-    width: 112px;
-    height: 112px;
+    width: 88px;
+    height: 88px;
     display: grid;
     place-items: center;
     color: var(--white);
     background: var(--plum);
-    border: 8px solid rgba(255, 255, 255, .65);
-    border-radius: 32px;
-    box-shadow: 0 15px 40px rgba(72, 39, 70, .16);
-    font-size: 48px;
+    border: 6px solid rgba(255, 255, 255, .65);
+    border-radius: 26px;
+    box-shadow: 0 12px 32px rgba(72, 39, 70, .15);
+    font-size: 38px;
 }
 
 .career-mini-card {
@@ -511,52 +511,52 @@
 ===================================================== */
 
 .about-preview {
-    padding: 100px 0;
+    padding: 54px 0;
     background: #F2EBF2;
 }
 
 .about-preview h2 {
-    margin: 18px 0;
+    margin: 12px 0;
     color: var(--plum-dark);
-    font-size: clamp(2.4rem, 4.5vw, 4rem);
-    line-height: 1.12;
+    font-size: clamp(1.85rem, 3.2vw, 2.7rem);
+    line-height: 1.15;
 }
 
 .about-preview p {
-    max-width: 540px;
-    margin-bottom: 24px;
+    max-width: 520px;
+    margin-bottom: 18px;
     color: var(--muted);
-    font-size: 14px;
-    line-height: 1.9;
+    font-size: 13.5px;
+    line-height: 1.75;
 }
 
 .about-highlight {
-    max-width: 360px;
+    max-width: 330px;
     margin: 0 auto;
-    padding: 42px 35px;
+    padding: 28px 24px;
     background: var(--cream);
     border: 1px solid rgba(72, 39, 70, .07);
-    border-radius: 24px;
+    border-radius: 22px;
     box-shadow: 0 15px 40px rgba(72, 39, 70, .07);
     text-align: center;
 }
 
 .about-highlight > i {
     display: inline-grid;
-    width: 65px;
-    height: 65px;
+    width: 52px;
+    height: 52px;
     place-items: center;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
     color: var(--plum);
     background: var(--lavender);
-    border-radius: 20px;
-    font-size: 29px;
+    border-radius: 16px;
+    font-size: 24px;
 }
 
 .about-highlight h3 {
-    margin-bottom: 12px;
+    margin-bottom: 9px;
     color: var(--plum-dark);
-    font-size: 25px;
+    font-size: 21px;
 }
 
 .about-highlight p {
@@ -573,7 +573,7 @@
 
     .hero-section {
         min-height: auto;
-        padding: 140px 0 85px;
+        padding: 96px 0 42px;
     }
 
     .hero-section .row {
@@ -853,8 +853,8 @@ body {
 
 @keyframes heroContentEnter {
     from {
-        opacity: 0;
-        transform: translateY(35px);
+        opacity: 1;
+        transform: translateY(10px);
     }
     to {
         opacity: 1;
@@ -1427,47 +1427,74 @@ body {
     --modern-blue: #C4DCF7;
 }
 
-/* Hero alanına daha güçlü renk derinliği */
+/* Hero alanına net canlı lila derinliği */
 .hero-section {
     background:
-        radial-gradient(circle at 84% 34%, rgba(176, 134, 224, .44), transparent 34%),
-        radial-gradient(circle at 14% 80%, rgba(190, 220, 184, .50), transparent 34%),
-        radial-gradient(circle at 52% 6%, rgba(244, 200, 194, .30), transparent 32%),
-        linear-gradient(118deg, #FDF9F4 28%, #EFE2FA 66%, #EAF3E7 100%);
+        radial-gradient(circle at 84% 34%, rgba(167, 118, 244, .34), transparent 38%),
+        radial-gradient(circle at 14% 80%, rgba(214, 184, 244, .36), transparent 36%),
+        #FAF7FF;
 }
 
-/* Başlığın daha belirgin görünmesi */
+/* Başlığın canlı lila ışık akışı */
 .hero-content h1 span {
     background: linear-gradient(
         100deg,
-        #422054,
-        #7C4FB0,
-        #4E7A56,
-        #C96B84,
-        #422054
+        #4B1E84,
+        #7D3CE0,
+        #A855F7,
+        #6E34B8,
+        #4B1E84
     );
-    background-size: 300% auto;
+    background-size: 260% auto;
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    animation: heroTextShimmer 8s linear infinite;
 }
 
-/* Hero görselinin arkasındaki renkli hale */
+@keyframes heroTextShimmer {
+    to {
+        background-position: 260% center;
+    }
+}
+
+/* Hero görselinin arkasındaki saf lila hale + geometrik yörünge */
 .hero-art::before {
     content: "";
     position: absolute;
-    width: 360px;
-    height: 360px;
+    width: 340px;
+    height: 340px;
     border-radius: 50%;
-    background: linear-gradient(
-        135deg,
-        rgba(206, 172, 240, .68),
-        rgba(196, 224, 191, .55),
-        rgba(244, 200, 194, .42)
+    background: radial-gradient(
+        circle,
+        rgba(176, 134, 244, .44) 0%,
+        rgba(214, 184, 244, .22) 52%,
+        transparent 74%
     );
-    filter: blur(34px);
+    filter: blur(26px);
     animation: modernHalo 9s ease-in-out infinite alternate;
     z-index: 0;
+}
+
+.hero-constellation {
+    position: absolute;
+    inset: -14px;
+    z-index: 1;
+    pointer-events: none;
+    animation: constellationSlowSpin 48s linear infinite;
+}
+
+.hero-constellation svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible;
+}
+
+@keyframes constellationSlowSpin {
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 @keyframes modernHalo {
@@ -1503,27 +1530,28 @@ body {
 ================================================== */
 
 .project-card {
-    background:
-        radial-gradient(circle at 90% 10%, rgba(176, 134, 224, .38), transparent 44%),
-        linear-gradient(140deg, #F5ECFD, #E6D4F7);
+    background: #F4ECFF;
 }
 
 .test-card {
-    background:
-        radial-gradient(circle at 90% 10%, rgba(190, 220, 184, .54), transparent 44%),
-        linear-gradient(140deg, #F4F9F2, #DCEAD6);
-    border-top: 3px solid rgba(90, 127, 94, .52);
+    background: #E9F6EE;
+    border-top: 3px solid #348660;
 }
 
 .discovery-icon {
-    color: #5D3472;
-    background: rgba(255, 255, 255, .86);
+    color: #5E28A3;
+    background: #FFFFFF;
     box-shadow: 0 8px 20px rgba(74, 37, 89, .09);
 }
 
 .test-card .discovery-icon {
-    color: #4A6B4E;
-    background: #F4F9F2;
+    color: #256B4B;
+    background: #FFFFFF;
+}
+
+.test-card a,
+.test-card .card-number {
+    color: #256B4B;
 }
 
 .discovery-card:hover .discovery-icon {
@@ -1544,21 +1572,39 @@ body {
 ================================================== */
 
 .research-section {
-    background:
-        radial-gradient(circle at 6% 18%, rgba(214, 184, 244, .48), transparent 34%),
-        radial-gradient(circle at 94% 82%, rgba(190, 220, 184, .46), transparent 34%),
-        linear-gradient(135deg, #F5ECFC 0%, #FDF9F4 55%, #EDF5EB 100%);
+    background: #F4ECFF;
 }
 
 .research-card {
-    background: rgba(255, 255, 255, .88);
+    background: rgba(255, 255, 255, .92);
     backdrop-filter: blur(12px);
     border-color: rgba(139, 95, 184, .16);
 }
 
 .research-card > i {
     color: #6B428A;
-    background: linear-gradient(135deg, #EDE0FA, #DAC2F4);
+    background: #EFE3FF;
+}
+
+.research-topic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 12px;
+}
+
+.research-topic-tags span {
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(110, 52, 184, .09);
+    color: #5E28A3;
+    font-size: 10.5px;
+    font-weight: 600;
+}
+
+html[data-theme="dark"] .research-topic-tags span {
+    background: rgba(198, 155, 242, .16);
+    color: #E4C9FB;
 }
 
 .research-card:hover {
@@ -1571,11 +1617,8 @@ body {
 
 .careermap-box {
     position: relative;
-    background:
-        radial-gradient(circle at 86% 18%, rgba(255, 255, 255, .62), transparent 30%),
-        radial-gradient(circle at 12% 88%, rgba(244, 200, 194, .34), transparent 30%),
-        linear-gradient(118deg, #E8D5F8 0%, #FAF7F4 48%, #DCEAD6 100%);
-    border: 1px solid rgba(139, 95, 184, .20);
+    background: #F3ECFF;
+    border: 1px solid rgba(110, 52, 184, .20);
     box-shadow: 0 22px 58px rgba(74, 37, 89, .10);
 }
 
@@ -1613,20 +1656,17 @@ body {
 ================================================== */
 
 .about-preview {
-    background:
-        radial-gradient(circle at 90% 45%, rgba(190, 220, 184, .46), transparent 34%),
-        radial-gradient(circle at 10% 25%, rgba(214, 184, 244, .44), transparent 32%),
-        linear-gradient(135deg, #F4EBFC 0%, #EEF6EC 100%);
+    background: #F4ECFF;
 }
 
 .about-highlight {
-    background: linear-gradient(145deg, #FFFDF9 0%, #EFE2FA 56%, #E5EFE2 100%);
-    border-color: rgba(139, 95, 184, .18);
+    background: #EBF7F0;
+    border-color: rgba(46, 130, 90, .24);
 }
 
 .about-highlight > i {
-    color: #4A6B4E;
-    background: #DCEAD6;
+    color: #256B4B;
+    background: #FFFFFF;
 }
 
 /* Klavye odağı */
@@ -1689,13 +1729,17 @@ body {
 }
 
 .hero-center::after {
-    content: "✦";
+    content: "";
     position: absolute;
-    color: #C9A77B;
-    font-size: 27px;
-    left: -45px;
-    top: 15px;
-    animation: sparkle 3s ease-in-out infinite;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    left: -42px;
+    top: 16px;
+    border: 2px solid #E49E54;
+    background: radial-gradient(circle, #FFF8EA 34%, rgba(228, 158, 84, .28) 100%);
+    box-shadow: 0 0 18px rgba(228, 158, 84, .48);
+    animation: sparkle 3.4s ease-in-out infinite;
 }
 
 @keyframes glassFloat {
@@ -1709,51 +1753,40 @@ body {
 
 @keyframes sparkle {
     0%, 100% {
-        opacity: 0.35;
-        transform: scale(0.8) rotate(0deg);
+        opacity: 0.55;
+        transform: scale(0.88);
     }
     50% {
         opacity: 1;
-        transform: scale(1.25) rotate(35deg);
+        transform: scale(1.18);
     }
 }
 
-/* DEKORATİF NOKTA DESENLERİ */
+/* BAĞLANAN DÜĞÜMLER AĞI TUVALİ & BÖLÜM KATMANLAMA */
+.hero-section,
 .discovery-section,
 .research-section,
 .careermap-section {
     position: relative;
+    overflow: hidden;
 }
 
-.discovery-section::before {
-    content: "";
-    position: absolute;
-    width: 150px;
-    height: 150px;
-    top: 35px;
-    right: 4%;
-    background-image: radial-gradient(
-        rgba(128, 96, 154, 0.25) 2px,
-        transparent 2px
-    );
-    background-size: 15px 15px;
-    opacity: 0.65;
-    pointer-events: none;
+.hero-section > .container,
+.discovery-section > .container,
+.research-section > .container,
+.careermap-section > .container {
+    position: relative;
+    z-index: 2;
 }
 
-.research-section::before {
-    content: "";
+.home-constellation-canvas {
     position: absolute;
-    width: 125px;
-    height: 125px;
-    bottom: 25px;
-    left: 3%;
-    background-image: radial-gradient(
-        rgba(201, 167, 122, 0.35) 2px,
-        transparent 2px
-    );
-    background-size: 13px 13px;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
+    z-index: 1;
+    opacity: .92;
 }
 
 /* KART DEKORASYONLARI */
@@ -1764,18 +1797,21 @@ body {
 }
 
 .discovery-card::after {
-    content: "✧";
+    content: "";
     position: absolute;
     top: 18px;
     right: 22px;
-    font-size: 25px;
-    color: rgba(128, 96, 154, 0.45);
+    width: 28px;
+    height: 28px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='14' cy='14' r='10' stroke='%237C4FB0' stroke-opacity='.34' stroke-width='1.2' stroke-dasharray='3 3'/%3E%3Ccircle cx='14' cy='5' r='2.2' fill='%237C4FB0' fill-opacity='.55'/%3E%3Ccircle cx='22' cy='19' r='2.2' fill='%23348660' fill-opacity='.55'/%3E%3Ccircle cx='6' cy='19' r='2.2' fill='%23E49E54' fill-opacity='.65'/%3E%3Cpath d='M14 7L20.5 18H7.5Z' stroke='%237C4FB0' stroke-opacity='.24' stroke-width='1'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
     pointer-events: none;
-    transition: transform 0.4s ease;
+    transition: transform 0.45s cubic-bezier(.22, 1, .36, 1);
 }
 
 .discovery-card:hover::after {
-    transform: rotate(45deg) scale(1.4);
+    transform: rotate(35deg) scale(1.22);
 }
 
 .research-card::before {
@@ -1819,12 +1855,12 @@ body {
 .discovery-visual {
     position: relative;
     z-index: 2;
-    height: 168px;
-    margin-bottom: 22px;
-    border-radius: 18px;
+    height: 132px;
+    margin-bottom: 16px;
+    border-radius: 15px;
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, .85);
-    box-shadow: 0 10px 26px rgba(72, 39, 70, .09);
+    box-shadow: 0 8px 20px rgba(72, 39, 70, .08);
 }
 
 .discovery-visual img {
@@ -1842,63 +1878,144 @@ body {
 .discovery-card .discovery-icon {
     position: relative;
     z-index: 3;
-    margin-top: -46px;
-    margin-left: 16px;
-    margin-bottom: 18px;
+    margin-top: -38px;
+    margin-left: 14px;
+    margin-bottom: 12px;
     border: 3px solid rgba(255, 255, 255, .95);
     box-shadow: 0 8px 22px rgba(72, 39, 70, .12);
 }
 
-/* Keşif alanına yumuşak sıcak arka plan dokunuşları */
+/* Keşif alanına net düz arka plan */
 .discovery-section {
-    background:
-        radial-gradient(circle at 8% 20%, rgba(214, 184, 244, .52), transparent 34%),
-        radial-gradient(circle at 92% 82%, rgba(190, 220, 184, .46), transparent 34%),
-        #FDF9F4;
+    background: #FAF7FF;
 }
 
-/* 4 Araştırma kartına dengeli pastel ton ayrımı */
+/* 4 Araştırma kartına temiz net ton ayrımı (Lila · Yeşil · Şampanya · Pudra) */
 .research-section .col-md-6:nth-child(1) .research-card {
-    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(232, 212, 249, .86));
+    background: #FFFFFF;
+    border-color: rgba(110, 52, 184, .18);
 }
 
 .research-section .col-md-6:nth-child(2) .research-card {
-    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(220, 234, 214, .88));
+    background: #EBF7F0;
+    border-color: rgba(46, 130, 90, .24);
 }
 
 .research-section .col-md-6:nth-child(2) .research-card > i {
-    color: #4A6B4E;
-    background: linear-gradient(135deg, #E9F3E6, #C9DFC7);
+    color: #256B4B;
+    background: #FFFFFF;
+}
+
+.research-section .col-md-6:nth-child(2) .research-topic-tags span {
+    background: rgba(37, 107, 75, .12);
+    color: #1F5139;
 }
 
 .research-section .col-md-6:nth-child(2) .research-card::after {
-    background: linear-gradient(90deg, #5A7F5E, #DCAA66);
+    background: #348660;
 }
 
 .research-section .col-md-6:nth-child(3) .research-card {
-    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(248, 226, 188, .85));
+    background: #FDF5E8;
+    border-color: rgba(228, 158, 84, .28);
 }
 
 .research-section .col-md-6:nth-child(3) .research-card > i {
     color: #A66E24;
-    background: linear-gradient(135deg, #FAECD4, #F2D7A8);
+    background: #FFFFFF;
+}
+
+.research-section .col-md-6:nth-child(3) .research-topic-tags span {
+    background: rgba(166, 110, 36, .12);
+    color: #825216;
 }
 
 .research-section .col-md-6:nth-child(3) .research-card::after {
-    background: linear-gradient(90deg, #E0A958, #8B5FB8);
+    background: #E49E54;
 }
 
 .research-section .col-md-6:nth-child(4) .research-card {
-    background: linear-gradient(155deg, rgba(255, 255, 255, .95), rgba(247, 204, 196, .84));
+    background: #FDF1F3;
+    border-color: rgba(196, 102, 118, .24);
 }
 
 .research-section .col-md-6:nth-child(4) .research-card > i {
     color: #B44F5A;
-    background: linear-gradient(135deg, #FBE2DE, #F4C3BA);
+    background: #FFFFFF;
+}
+
+.research-section .col-md-6:nth-child(4) .research-topic-tags span {
+    background: rgba(180, 79, 90, .12);
+    color: #8C3540;
 }
 
 .research-section .col-md-6:nth-child(4) .research-card::after {
-    background: linear-gradient(90deg, #D96F7E, #7C4FB0);
+    background: #D96F7E;
+}
+
+/* Ana Sayfa Yüzen Kartlar & CareerMap Mini Rozetlere Canlı Pastel Renkler */
+.floating-note.note-one i,
+.career-mini-card.mini-two i {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: #E5F6EC;
+    color: #256B4B;
+    font-size: 14px;
+}
+
+.floating-note.note-two i,
+.career-mini-card.mini-one i {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: #EFE2FA;
+    color: #6E34B8;
+    font-size: 14px;
+}
+
+.floating-note.note-three i {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: #FEF2DA;
+    color: #A66E24;
+    font-size: 14px;
+}
+
+.career-mini-card.mini-three i {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    background: #FDEAEF;
+    color: #B44F5A;
+    font-size: 14px;
+}
+
+.discovery-card.project-card .discovery-icon {
+    background: #EFE2FA;
+    color: #6E34B8;
+}
+
+.discovery-card.test-card .discovery-icon {
+    background: #E5F6EC;
+    color: #256B4B;
+}
+
+.discovery-card.test-card > a {
+    color: #256B4B;
+}
+
+.about-highlight {
+    border-top: 4px solid #E49E54;
 }
 
 @media (max-width: 575.98px) {

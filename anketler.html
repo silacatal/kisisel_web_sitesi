@@ -1,58 +1,37 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="backend-url" content="http://127.0.0.1:8000">
+    <meta name="description" content="Dr. Öğr. Üyesi Aycan Pekpazar — Akademik çalışmalar, projeler, yayınlar ve etkileşimli araştırmalar.">
+    <title>Anketler | Aycan Pekpazar</title>
+    <link rel="icon" type="image/png" href="css/images/logo.png">
 
-    <meta name="description" content="Aycan Pekpazar'ın akademik araştırmaları kapsamında hazırlanan anketler ve etkileşimli çalışmalar.">
-
-    <title>Anketler ve Araştırmalar | Aycan Pekpazar</title>
-
-    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/ortak_tasarim.css">
-    <link rel="stylesheet" href="css/anketler.css">
-
+        <link rel="stylesheet" href="css/anketler.css">
 </head>
-
-<body>
+<body class="">
 
 <a href="#main-content" class="skip-link">İçeriğe geç</a>
 
-<!-- NAVBAR -->
 <header>
     <nav class="navbar navbar-expand-lg custom-navbar" aria-label="Ana navigasyon">
-
         <div class="container">
-
             <a class="navbar-brand brand-logo" href="index.html" aria-label="Aycan Pekpazar ana sayfa">
-
-                <span class="brand-mark">
-                    <span class="brand-initials">AP</span>
-                    <span class="brand-orbit"></span>
-                    <span class="brand-star star-one" aria-hidden="true">✦</span>
-                    <span class="brand-star star-two" aria-hidden="true">✦</span>
-                </span>
-
+                <img src="css/images/logo.png" alt="" class="brand-emblem" aria-hidden="true">
                 <span class="brand-copy">
                     <span class="brand-name">Aycan Pekpazar</span>
-                    <span class="brand-caption">AKADEMİK · PROJELER · YENİLİK</span>
+                    <span class="brand-caption">Araştırmadan yeniliğe, fikirden geleceğe.</span>
                 </span>
-
             </a>
 
             <button class="navbar-toggler"
@@ -62,54 +41,38 @@
                 aria-controls="mainMenu"
                 aria-expanded="false"
                 aria-label="Menüyü aç veya kapat">
-
                 <i class="bi bi-list" aria-hidden="true"></i>
-
             </button>
 
             <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
-
                 <ul class="navbar-nav nav-menu">
-    <li class="nav-item">
-        <a class="nav-link" href="index.html">Ana Sayfa</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="projeler.html">Projeler</a>
-    </li>
-
-    <li class="nav-item">
-<a class="nav-link " href="careermap.html">CareerMap AI'ı Keşfet</a>    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="hakkimda.html">Hakkımda</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link" href="iletisim.html">İletişim</a>
-    </li>
-
-    <li class="nav-item">
-        <a class="nav-link active" href="anketler.html">Anketler</a>
-    </li>
-</ul>
-
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="projeler.html">Projeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="careermap.html">CareerMap AI</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="hakkimda.html">Hakkımda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="iletisim.html">İletişim</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link " href="makaleler.html">Makaleler</a></li>
+                </ul>
             </div>
-
         </div>
     </nav>
 </header>
 
-
-<main id="main-content">
-
-    <!-- SAYFA KARŞILAMA ALANI -->
+<main id="main-content" tabindex="-1">
+        <!-- SAYFA KARŞILAMA ALANI -->
     <section class="survey-hero">
-
         <div class="container">
-
             <div class="survey-hero-content">
-
                 <span class="survey-label">
                     <i class="bi bi-journal-text" aria-hidden="true"></i>
                     AKADEMİK ARAŞTIRMALAR
@@ -130,428 +93,145 @@
                     Anketleri Keşfet
                     <i class="bi bi-arrow-down" aria-hidden="true"></i>
                 </a>
-
             </div>
 
             <div class="survey-hero-decoration" aria-hidden="true">
-
                 <div class="survey-decoration-circle circle-one"></div>
                 <div class="survey-decoration-circle circle-two"></div>
 
-                <div class="survey-hero-icon">
-                    <i class="bi bi-clipboard2-check"></i>
-                </div>
+                <div class="survey-hero-icon"><i class="bi bi-clipboard2-check"></i></div>
 
                 <div class="survey-floating floating-one">
-                    <i class="bi bi-chat-square-text"></i>
-                    Görüşlerini paylaş
+                    <i class="bi bi-chat-square-text"></i> Görüşlerini paylaş
                 </div>
-
                 <div class="survey-floating floating-two">
-                    <i class="bi bi-bar-chart-line"></i>
-                    Bilime katkı sağla
+                    <i class="bi bi-bar-chart-line"></i> Bilime katkı sağla
                 </div>
-
                 <div class="survey-floating floating-three">
-                    <i class="bi bi-lightbulb"></i>
-                    Yeni fikirler keşfet
+                    <i class="bi bi-lightbulb"></i> Yeni fikirler keşfet
                 </div>
-
             </div>
-
         </div>
-
     </section>
-
 
     <!-- BİLGİ ALANI -->
     <section class="survey-intro">
-
         <div class="container">
-
             <div class="survey-intro-box">
-
-                <div class="survey-intro-icon">
-                    <i class="bi bi-info-circle"></i>
-                </div>
-
+                <div class="survey-intro-icon"><i class="bi bi-info-circle"></i></div>
                 <div>
-                    <h2>Katılımınız değerli!</h2>
-
+                    <h2>Aktif Ölçekler ve Planlanan Çalışmalar</h2>
                     <p>
-                        Bu sayfada akademik çalışmalar ve araştırmalar
-                        kapsamında hazırlanan anketler yer alacaktır.
-                        Her anketin amacı ve katılım koşulları ilgili
-                        açıklama bölümünde paylaşılacaktır.
+                        Alan araştırması anketlerinin yanı sıra CareerMap AI kapsamındaki bilimsel
+                        ölçekleri şimdi etkileşimli olarak yanıtlayabilirsiniz:
                     </p>
+                    <div class="survey-quick-links">
+                        <a href="kisilik_testi.html" class="survey-quick-pill">
+                            <i class="bi bi-person-hearts" aria-hidden="true"></i> Kişilik Envanteri (IPIP-NEO-120)
+                        </a>
+                        <a href="kariyer_testi.html" class="survey-quick-pill">
+                            <i class="bi bi-compass" aria-hidden="true"></i> Kariyer Eğilimi (RIASEC-60)
+                        </a>
+                        <a href="stres_testi.html" class="survey-quick-pill">
+                            <i class="bi bi-heart-pulse" aria-hidden="true"></i> Psikolojik Sağlamlık (BRS-6)
+                        </a>
+                    </div>
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
-
-    <!-- ANKET LİSTESİ -->
+    <!-- ANKET LİSTESİ (DİNAMİK LARAVEL VERİTABANINDAN) -->
     <section class="survey-list-section" id="anket-listesi">
-
         <div class="container">
-
             <div class="survey-section-heading">
-
-                <span class="section-label">ANKET KOLEKSİYONU</span>
-
-                <h2>Keşfedilmeyi bekleyen araştırmalar</h2>
-
-                <p>
-                    Akademik araştırmalar kapsamında hazırlanan
-                    anketlere bu bölümden ulaşabilirsiniz.
-                </p>
-
+                <span class="section-label">ALAN ARAŞTIRMALARI</span>
+                <h2>Akademik saha anketleri</h2>
+                <p>Araştırma alanlarımız doğrultusunda veri toplama takvimine alınan tematik anket başlıkları.</p>
             </div>
 
-
-            <div class="row g-4">
-
-                <!-- ANKET KARTI 1 -->
-                <div class="col-lg-6">
-
-                    <article class="survey-card survey-card-one">
-
-                        <div class="survey-card-top">
-
-                            <div class="survey-card-icon">
-                                <i class="bi bi-clipboard-data"></i>
-                            </div>
-
-                            <span class="survey-status">
-                                <span class="status-dot"></span>
-                                İçerik bekleniyor
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-visual">
-                            <img src="css/images/card_surveys.jpg" alt="Akademik araştırma anketi illüstrasyonu" loading="lazy">
-                        </div>
-
-                        <span class="survey-number">ARAŞTIRMA 01</span>
-
-                        <h3>Yeni Araştırma Anketi</h3>
-
-                        <p>
-                            Bu alanda araştırmanın konusu, amacı ve
-                            katılımcılara yönelik kısa açıklama yer alacaktır.
+            <div class="row g-4" id="surveysListGrid">
+                <div class="col-12">
+                    <div class="survey-intro-box text-center" style="display:block; padding:34px 24px;">
+                        <div class="survey-intro-icon mx-auto mb-3"><i class="bi bi-hourglass-split"></i></div>
+                        <h3>Şu Anda Aktif Saha Anketi Bulunmuyor</h3>
+                        <p class="mb-0" style="max-width:560px; margin:0 auto;">
+                            Yeni bilimsel araştırmalar ve anket formları yayınlandığında burada otomatik olarak
+                            listelenecektir. Bu süreçte yukarıdaki CareerMap AI psikometrik ölçeklerini çözebilirsiniz.
                         </p>
-
-                        <div class="survey-card-footer">
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Süre: Belirlenecek
-                            </span>
-
-                            <span>
-                                <i class="bi bi-ui-checks"></i>
-                                Anket
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-decoration" aria-hidden="true">
-                            <i class="bi bi-journal-check"></i>
-                        </div>
-
-                    </article>
-
+                    </div>
                 </div>
-
-
-                <!-- ANKET KARTI 2 -->
-                <div class="col-lg-6">
-
-                    <article class="survey-card survey-card-two">
-
-                        <div class="survey-card-top">
-
-                            <div class="survey-card-icon">
-                                <i class="bi bi-people"></i>
-                            </div>
-
-                            <span class="survey-status">
-                                <span class="status-dot"></span>
-                                İçerik bekleniyor
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-visual">
-                            <img src="css/images/card_personality.jpg" alt="Katılımcı ve davranış analizi anketi illüstrasyonu" loading="lazy">
-                        </div>
-
-                        <span class="survey-number">ARAŞTIRMA 02</span>
-
-                        <h3>Yeni Araştırma Anketi</h3>
-
-                        <p>
-                            Bu alanda araştırmanın konusu, amacı ve
-                            katılımcılara yönelik kısa açıklama yer alacaktır.
-                        </p>
-
-                        <div class="survey-card-footer">
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Süre: Belirlenecek
-                            </span>
-
-                            <span>
-                                <i class="bi bi-ui-checks"></i>
-                                Anket
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-decoration" aria-hidden="true">
-                            <i class="bi bi-chat-square-heart"></i>
-                        </div>
-
-                    </article>
-
-                </div>
-
-
-                <!-- ANKET KARTI 3 -->
-                <div class="col-lg-6">
-
-                    <article class="survey-card survey-card-three">
-
-                        <div class="survey-card-top">
-
-                            <div class="survey-card-icon">
-                                <i class="bi bi-graph-up-arrow"></i>
-                            </div>
-
-                            <span class="survey-status">
-                                <span class="status-dot"></span>
-                                İçerik bekleniyor
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-visual">
-                            <img src="css/images/card_stress.jpg" alt="Yaşam ve denge araştırması illüstrasyonu" loading="lazy">
-                        </div>
-
-                        <span class="survey-number">ARAŞTIRMA 03</span>
-
-                        <h3>Yeni Araştırma Anketi</h3>
-
-                        <p>
-                            Bu alanda araştırmanın konusu, amacı ve
-                            katılımcılara yönelik kısa açıklama yer alacaktır.
-                        </p>
-
-                        <div class="survey-card-footer">
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Süre: Belirlenecek
-                            </span>
-
-                            <span>
-                                <i class="bi bi-ui-checks"></i>
-                                Anket
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-decoration" aria-hidden="true">
-                            <i class="bi bi-bar-chart"></i>
-                        </div>
-
-                    </article>
-
-                </div>
-
-
-                <!-- ANKET KARTI 4 -->
-                <div class="col-lg-6">
-
-                    <article class="survey-card survey-card-four">
-
-                        <div class="survey-card-top">
-
-                            <div class="survey-card-icon">
-                                <i class="bi bi-lightbulb"></i>
-                            </div>
-
-                            <span class="survey-status">
-                                <span class="status-dot"></span>
-                                İçerik bekleniyor
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-visual">
-                            <img src="css/images/card_tubitak.jpg" alt="Yeni fikirler ve bilimsel çalışma anketi illüstrasyonu" loading="lazy">
-                        </div>
-
-                        <span class="survey-number">ARAŞTIRMA 04</span>
-
-                        <h3>Yeni Araştırma Anketi</h3>
-
-                        <p>
-                            Bu alanda araştırmanın konusu, amacı ve
-                            katılımcılara yönelik kısa açıklama yer alacaktır.
-                        </p>
-
-                        <div class="survey-card-footer">
-
-                            <span>
-                                <i class="bi bi-clock"></i>
-                                Süre: Belirlenecek
-                            </span>
-
-                            <span>
-                                <i class="bi bi-ui-checks"></i>
-                                Anket
-                            </span>
-
-                        </div>
-
-                        <div class="survey-card-decoration" aria-hidden="true">
-                            <i class="bi bi-stars"></i>
-                        </div>
-
-                    </article>
-
-                </div>
-
             </div>
-
         </div>
-
     </section>
-
 
     <!-- KATILIM ÇAĞRISI -->
     <section class="survey-bottom-section">
-
         <div class="container">
-
             <div class="survey-bottom-box">
-
-                <div class="survey-bottom-icon">
-                    <i class="bi bi-chat-heart"></i>
-                </div>
-
-                <h2>
-                    Her fikir, yeni bir keşfin başlangıcıdır.
-                </h2>
-
-                <p>
-                    Akademik araştırmalara katılarak bilgi üretimine
-                    ve bilimsel çalışmalara katkıda bulunabilirsiniz.
-                </p>
-
+                <div class="survey-bottom-icon"><i class="bi bi-chat-heart"></i></div>
+                <h2>Her fikir, yeni bir keşfin başlangıcıdır.</h2>
+                <p>Akademik araştırmalara katılarak bilgi üretimine ve bilimsel çalışmalara katkıda bulunabilirsiniz.</p>
                 <a href="iletisim.html" class="btn btn-outline-plum">
-                    İletişime Geç
-                    <i class="bi bi-arrow-right"></i>
+                    İletişime Geç <i class="bi bi-arrow-right"></i>
                 </a>
-
             </div>
-
         </div>
-
     </section>
-
 </main>
 
-
-<!-- FOOTER -->
 <footer class="footer-section">
-
     <div class="container">
-
         <div class="row gy-4 align-items-center">
-
             <div class="col-lg-5">
-
-                <a href="index.html" class="footer-logo">AP.</a>
-
+                <a href="index.html" class="footer-logo">Aycan Pekpazar</a>
                 <p>
                     Dr. Öğr. Üyesi Aycan Pekpazar<br>
                     Samsun Üniversitesi · Endüstri Mühendisliği
                 </p>
-
             </div>
 
             <div class="col-lg-4">
-
                 <div class="footer-links">
-
-                    <a href="index.html">Ana Sayfa</a>
                     <a href="projeler.html">Projeler</a>
+                    <a href="makaleler.html">Makaleler</a>
                     <a href="careermap.html">CareerMap AI</a>
-                    <a href="anketler.html">Anketler</a>
                     <a href="hakkimda.html">Hakkımda</a>
                     <a href="iletisim.html">İletişim</a>
-
                 </div>
-
             </div>
 
             <div class="col-lg-3">
-
                 <div class="footer-social">
-
-                    <a href="https://avesis.samsun.edu.tr/aycan.pekpazar"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Akademik profil">
-
-                        <i class="bi bi-mortarboard"></i>
-
+                    <a href="https://www.linkedin.com/in/aycan-pekpazar-980b1431/" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profili" title="LinkedIn">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i>
                     </a>
-
-                    <a href="mailto:aycan.pekpazar@samsun.edu.tr"
-                       aria-label="E-posta gönder">
-
-                        <i class="bi bi-envelope"></i>
-
+                    <a href="https://www.instagram.com/aycanpekpazar/?hl=tr" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram profili" title="Instagram">
+                        <i class="bi bi-instagram" aria-hidden="true"></i>
                     </a>
-
+                    <a href="https://avesis.samsun.edu.tr/aycan.pekpazar" target="_blank" rel="noopener noreferrer" aria-label="Akademik Profil" title="Akademik Profil">
+                        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:aycan.pekpazar@samsun.edu.tr" aria-label="E-posta gönder" title="E-posta">
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
+                    </a>
                 </div>
-
             </div>
-
         </div>
-
 
         <div class="footer-bottom">
-
+            <span>© <span id="currentYear">2026</span> Aycan Pekpazar · <span>Tüm hakları saklıdır.</span></span>
             <span>
-                © <span id="currentYear"></span> Aycan Pekpazar
+                <span>Bilim, araştırma ve yenilik</span> ·
+                <a href="http://127.0.0.1:8000/admin/login" data-admin-login-link target="_blank" rel="noopener noreferrer" style="opacity:.78; text-decoration:underline;">Yönetici Girişi</a>
             </span>
-
-            <span>
-                Bilim, araştırma ve yenilik.
-            </span>
-
         </div>
-
     </div>
-
 </footer>
 
-
-<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- Custom JS -->
+<script src="css/js/api_config.js"></script>
 <script src="css/js/script.js"></script>
-
+<script src="css/js/cms_sync.js"></script>
 </body>
 </html>

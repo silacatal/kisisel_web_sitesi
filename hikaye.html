@@ -1,251 +1,361 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Hikâyeler | Aycan Pekpazar</title>
+    <meta name="backend-url" content="http://127.0.0.1:8000">
+    <meta name="description" content="Dr. Öğr. Üyesi Aycan Pekpazar — Akademik çalışmalar, projeler, yayınlar ve etkileşimli araştırmalar.">
+    <title>Hikâyeler &amp; Yazım İpuçları | Aycan Pekpazar</title>
+    <link rel="icon" type="image/png" href="css/images/logo.png">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/hikaye.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/ortak_tasarim.css">
+        <link rel="stylesheet" href="css/hikaye.css">
 </head>
+<body class="">
 
-<body>
+<a href="#main-content" class="skip-link">İçeriğe geç</a>
 
 <header>
-    <nav class="navbar navbar-expand-lg custom-navbar">
+    <nav class="navbar navbar-expand-lg custom-navbar" aria-label="Ana navigasyon">
         <div class="container">
-
-            <a class="navbar-brand brand-logo" href="index.html">
-                <img src="css/images/logo.png" alt="" class="brand-emblem">
+            <a class="navbar-brand brand-logo" href="index.html" aria-label="Aycan Pekpazar ana sayfa">
+                <img src="css/images/logo.png" alt="" class="brand-emblem" aria-hidden="true">
                 <span class="brand-copy">
                     <span class="brand-name">Aycan Pekpazar</span>
                     <span class="brand-caption">Araştırmadan yeniliğe, fikirden geleceğe.</span>
                 </span>
             </a>
 
-            <button class="navbar-toggler" type="button"
+            <button class="navbar-toggler"
+                type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#mainMenu"
                 aria-controls="mainMenu"
                 aria-expanded="false"
                 aria-label="Menüyü aç veya kapat">
-                <i class="bi bi-list"></i>
+                <i class="bi bi-list" aria-hidden="true"></i>
             </button>
 
             <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
                 <ul class="navbar-nav nav-menu">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Ana Sayfa</a>
+                        <a class="nav-link " href="index.html">Ana Sayfa</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="hakkimda.html">Hakkımda</a>
+                        <a class="nav-link active" href="projeler.html">Projeler</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="projeler.html">Projeler</a>
+                        <a class="nav-link " href="careermap.html">CareerMap AI</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="testler.html">Testler</a>
+                        <a class="nav-link " href="hakkimda.html">Hakkımda</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="hikaye.html">Hikâyeler</a>
+                        <a class="nav-link " href="iletisim.html">İletişim</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="iletisim.html">İletişim</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link " href="makaleler.html">Makaleler</a></li>
                 </ul>
             </div>
-
         </div>
     </nav>
 </header>
 
-<main>
-
-    <!-- SAYFA GİRİŞİ -->
+<main id="main-content" tabindex="-1">
+        
+    <!-- HERO BÖLÜMÜ -->
     <section class="story-hero">
         <div class="container">
-            <div class="row align-items-center">
-
+            <div class="row align-items-center g-4">
                 <div class="col-lg-7">
-                    <div class="hero-content">
+                    <div class="story-hero-content">
+                        <a href="projeler.html" class="story-back-link">
+                            <i class="bi bi-arrow-left" aria-hidden="true"></i> Projeler Portföyüne Dön
+                        </a>
 
-                        <span class="eyebrow">
-                            <i class="bi bi-chat-quote"></i>
-                            BİRAZ MİZAH, BİRAZ HAYAT
+                        <span class="story-badge">
+                            <i class="bi bi-feather" aria-hidden="true"></i>
+                            KARA MİZAH · OPTİMİZASYON · YAZIM NOTLARI
                         </span>
 
                         <h1>
-                            Hayatın içinden,
-                            <span>gülümseten hikâyeler.</span>
+                            Bilimin ötesinden,<br>
+                            <span>satır arası hikâyeler.</span>
                         </h1>
 
-                        <p class="hero-description">
-                            Bazen en sıradan anların içinde saklıdır en güzel
-                            hikâyeler. Küçük aksilikler, ilginç tesadüfler,
-                            tatlı telaşlar ve bolca tebessüm...
-                            Çünkü hayata biraz da gülerek bakmak gerekir.
+                        <p class="story-hero-desc">
+                            Mühendislik kavramlarını tatlı bir kara mizahla buluşturan özgün
+                            hikâyeler ve yazım mutfağından ilham veren etkileşimli ipucu kartları.
+                            Yeni öyküler tamamlandıkça bu alanda yayınlanacaktır.
                         </p>
 
-                        <a href="#oykuler" class="hero-button">
-                            Öykülere göz at
-                            <i class="bi bi-arrow-down"></i>
-                        </a>
+                        <div class="story-hero-actions">
+                            <a href="#oykuler" class="story-primary-btn">
+                                Öyküyü Oku <i class="bi bi-arrow-down" aria-hidden="true"></i>
+                            </a>
 
+                            <div class="story-hero-pills">
+                                <span class="story-meta-pill"><i class="bi bi-book" aria-hidden="true"></i> <span data-cms-stories-count>1 Yayınlanan Öykü</span></span>
+                                <span class="story-meta-pill pill-sage"><i class="bi bi-lightning-charge" aria-hidden="true"></i> Yazarlık İpuçları</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <div class="col-lg-5">
-                    <div class="hero-art">
+                    <div class="story-stage">
+                        <div class="story-orb story-orb-one" aria-hidden="true"></div>
+                        <div class="story-orb story-orb-two" aria-hidden="true"></div>
 
-                        <div class="art-paper">
-                            <span class="paper-small">GÜNÜN NOTU</span>
-                            <span class="paper-title">Gülümsemek<br>serbesttir!</span>
-                            <span class="paper-doodle">:)</span>
-                            <span class="paper-bottom">Küçük bir mola ver...</span>
+                        <div class="story-notebook-card">
+                            <div class="notebook-top-bar">
+                                <span class="notebook-tag">ÖNE ÇIKAN ÖYKÜ · 4 SAYFA</span>
+                                <span class="notebook-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            </div>
+
+                            <div class="notebook-preview-img">
+                                <img src="css/images/card_ilahi_komedya.jpg" alt="İlahi Komedya: Optimizasyon">
+                            </div>
+
+                            <div class="notebook-body">
+                                <strong>İlahi Komedya: Optimizasyon</strong>
+                                <p>“Güzellik bir KPI, yani temel performans göstergesi değil. Ölçemediğimiz şeyi yönetemeyiz.”</p>
+                            </div>
                         </div>
 
-                        <span class="art-sticker sticker-one">Bir tutam mizah</span>
-                        <span class="art-sticker sticker-two">
-                            <i class="bi bi-emoji-smile"></i>
-                        </span>
-                        <span class="art-star star-one">✳</span>
-                        <span class="art-star star-two">✦</span>
+                        <div class="story-float-chip chip-lilac">
+                            <i class="bi bi-stopwatch-fill" aria-hidden="true"></i> Faz 1 Analizi
+                        </div>
+                        <div class="story-float-chip chip-sage">
+                            <i class="bi bi-emoji-smile-fill" aria-hidden="true"></i> Cennem v0
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- YAYINLANAN ÖYKÜLER ALANI -->
+    <section class="stories-section" id="oykuler">
+        <div class="container">
+            <div class="stories-header">
+                <div>
+                    <span class="section-label">YAYINLANAN ESERLER</span>
+                    <h2>Hikâyeler</h2>
+                </div>
+
+                <span class="story-wip-pill">
+                    <i class="bi bi-pencil-square" aria-hidden="true"></i>
+                    <span data-cms-text="story_wip_notice">Diğer hikâyeler henüz tamamlanmadı · Yakında</span>
+                </span>
+            </div>
+
+            <div id="storiesCatalogContainer">
+                <div>
+                    <article class="featured-story-card card-3d">
+                        <div class="featured-story-media">
+                            <img src="css/images/card_ilahi_komedya.jpg" alt="İlahi Komedya: Optimizasyon" loading="lazy">
+                            <span class="story-index-badge">01 · YAYINDA</span>
+                            <span class="story-readtime-badge"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> 4 Sayfa (~7 dk)</span>
+                        </div>
+
+                        <div class="featured-story-body">
+                            <span class="story-cat-label">KARA MİZAH · SÜREÇ YÖNETİMİ</span>
+                            <h3>İlahi Komedya: Optimizasyon</h3>
+                            <p class="fw-semibold mb-2">Cennetten Cehenneme Bir Süreç Dönüşümü Hikâyesi</p>
+                            <p>Optima Verimlilik ve Etkinlik Danışmanlığı’nın üç ortağı Selim, Aylin ve Burak, kendi “yalınlaştırma” başarılarının ardından cennet kapısındaki kuyrukta gözlerini açar. Kronometreler, RACI matrisleri, karbon sayaçlı kazanlar ve “Birleşik Ahiret Operasyon Modeli: Cennem v0” sunumuyla evrenin en sıra dışı verimlilik denetimi başlar.</p>
+
+                            <blockquote class="featured-story-excerpt">“Şeytan kendi ofisinde bir aksiyon maddeleri listesine bakarak ilk defa yorgun hissetti. Ama bir takip toplantısının takip toplantısına üst üste üçüncü kez girince içinde bir şey kırıldı…”</blockquote>
+
+                            <div class="featured-story-actions">
+                                <button type="button" class="story-primary-btn story-open-btn" data-story-index="0" data-story-chapter="0">
+                                    <span>Tam Metni Oku (Sayfa 1’den)</span>
+                                    <i class="bi bi-book-half" aria-hidden="true"></i>
+                                </button>
+
+                                <div class="featured-chapter-jumps" role="group" aria-label="Sayfaya hızlı atla">
+                                    <button type="button" class="chapter-jump-btn" data-story-index="0" data-story-chapter="0">S.1</button>
+                                    <button type="button" class="chapter-jump-btn" data-story-index="0" data-story-chapter="1">S.2</button>
+                                    <button type="button" class="chapter-jump-btn" data-story-index="0" data-story-chapter="2">S.3</button>
+                                    <button type="button" class="chapter-jump-btn" data-story-index="0" data-story-chapter="3">S.4</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YAZIM İPUÇLARI — ETKİLEŞİMLİ 3B KART DESTESİ -->
+    <section class="writing-tips-section" id="yazim-ipuclari" aria-labelledby="writingTipsHeading">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <span class="section-label">YAZIM MUTFAĞINDAN NOTLAR</span>
+                    <h2 id="writingTipsHeading">Yazım İpuçları</h2>
+                    <p class="tips-intro-text">
+                        Tuhaf fikirlerden karakter ellerine, kara mizahtan son cümleyi aramaya kadar uzanan
+                        ilham verici kısa yazım ilkeleri. Önceki, sonraki ya da rastgele butonlarıyla veya
+                        kartın üzerine tıklayarak yeni bir ipucu açabilirsiniz.
+                    </p>
+
+                    <div class="tips-controls-row">
+                        <button type="button" class="tip-nav-btn tip-nav-labeled" id="tipPrevBtn" aria-label="Önceki ipucu">
+                            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                            <span>Geri</span>
+                        </button>
+                        <button type="button" class="tip-shuffle-btn" id="tipShuffleBtn">
+                            <i class="bi bi-shuffle" aria-hidden="true"></i>
+                            <span>Rastgele</span>
+                        </button>
+                        <button type="button" class="tip-nav-btn tip-nav-labeled" id="tipNextBtn" aria-label="Sonraki ipucu">
+                            <span>İleri</span>
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </button>
                     </div>
                 </div>
 
+                                <div class="col-lg-7">
+                    <div class="tips-deck-stage">
+                        <div class="tip-ghost-card ghost-back-two" aria-hidden="true"></div>
+                        <div class="tip-ghost-card ghost-back-one" aria-hidden="true"></div>
+
+                        <div class="tip-active-card" id="writingTipCard" data-tone="lilac" role="button" tabindex="0" aria-label="Sonraki yazım ipucu için tıklayın">
+                            <span class="tip-watermark" aria-hidden="true"><i class="bi bi-lightbulb-fill" id="tipCardWatermarkIcon"></i></span>
+                            <div class="tip-card-top">
+                                <span class="tip-icon-badge"><i class="bi bi-lightbulb-fill" id="tipCardIcon" aria-hidden="true"></i></span>
+                                <span class="tip-card-tag" id="tipCardTag">FİKİR &amp; KURGU</span>
+                            </div>
+
+                            <p class="tip-card-quote" id="tipCardText">
+                                Aklıma tuhaf bir fikir geldiğinde bir adım daha giderim. Bu gerçekten olsa ertesi sabah kim ne yapmak zorunda kalırdı?
+                            </p>
+
+                            <div class="tip-card-footer">
+                                <span class="tip-card-hint" id="tipCardHint">Diğer ipucu için karta tıkla ↻</span>
+                                <span class="tip-card-tap-icon" aria-hidden="true"><i class="bi bi-arrow-repeat"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ÖYKÜLER -->
-    <section class="stories-section" id="oykuler">
+    <!-- ALINTI VE KAPANIŞ -->
+    <section class="story-note-section">
         <div class="container">
-
-            <div class="section-heading">
-                <div>
-                    <span class="section-eyebrow">KÜÇÜK BİR GÜLÜMSEME MOLASI</span>
-                    <h2>Öykülerden seçtiklerimiz</h2>
-                </div>
-
-                <p>
-                    Günlük hayatın içinden çıkan,
-                    bazen düşündüren bazen güldüren küçük hikâyeler.
-                </p>
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-4">
-                    <article class="story-card">
-                        <div class="story-card-top">
-                            <span class="story-index">01</span>
-                            <span class="story-category">GÜNLÜK HAYAT</span>
-                        </div>
-
-                        <div class="story-illustration illustration-lavender">
-                            <img src="css/images/card_story_time.jpg" alt="Beş Dakikaya Hazırım öykü illüstrasyonu" class="story-illustration-img" loading="lazy">
-                            <span class="illustration-note">Bir dakika!</span>
-                        </div>
-
-                        <div class="story-card-content">
-                            <h3>Beş Dakikaya Hazırım</h3>
-                            <p>
-                                Herkesin hayatında vardır o meşhur beş dakika.
-                                Peki ya o beş dakika bir türlü bitmezse?
-                            </p>
-                            <a href="#devam" class="story-read">
-                                Öyküyü keşfet <i class="bi bi-arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <article class="story-card">
-                        <div class="story-card-top">
-                            <span class="story-index">02</span>
-                            <span class="story-category">YANLIŞ ANLAŞILMALAR</span>
-                        </div>
-
-                        <div class="story-illustration illustration-peach">
-                            <img src="css/images/card_story_msg.jpg" alt="Yanlış Kişiye Giden Mesaj öykü illüstrasyonu" class="story-illustration-img" loading="lazy">
-                            <span class="illustration-note">Eyvah!</span>
-                        </div>
-
-                        <div class="story-card-content">
-                            <h3>Yanlış Kişiye Giden Mesaj</h3>
-                            <p>
-                                Küçücük bir mesaj, kocaman bir açıklama
-                                çabasına dönüşürse ortaya neler çıkar?
-                            </p>
-                            <a href="#devam" class="story-read">
-                                Öyküyü keşfet <i class="bi bi-arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <article class="story-card">
-                        <div class="story-card-top">
-                            <span class="story-index">03</span>
-                            <span class="story-category">TATLI AKSİLİKLER</span>
-                        </div>
-
-                        <div class="story-illustration illustration-sage">
-                            <img src="css/images/card_story_coffee.svg" alt="Bugün de Böyle Geçti öykü illüstrasyonu" class="story-illustration-img" loading="lazy">
-                            <span class="illustration-note">Yine mi?</span>
-                        </div>
-
-                        <div class="story-card-content">
-                            <h3>Bugün de Böyle Geçti</h3>
-                            <p>
-                                Her şeyin yolunda gideceği düşünülen
-                                sıradan bir günün küçük sürprizleri...
-                            </p>
-                            <a href="#devam" class="story-read">
-                                Öyküyü keşfet <i class="bi bi-arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
+            <div class="story-quote-box">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>
+                    Bazen bir olayı eğlenceli kılan o an başımıza gelmesi, bazen de üzerinden birkaç dakikalık mola vermektir.
+                </blockquote>
+                <span class="quote-caption">İYİ HİKÂYELERİN HATIRINA · EDİTORYAL SEÇKİ</span>
             </div>
         </div>
     </section>
 
-    <!-- KAPANIŞ MESAJI -->
-    <section class="story-note-section" id="devam">
-        <div class="container">
-            <div class="story-note">
-                <span class="note-decoration">“</span>
-                <p>
-                    Bazen bir olayı komik yapan,
-                    başımıza gelmesidir. Bazen de üzerinden biraz zaman geçmesi...
-                </p>
-                <span class="note-signature">GÜZEL HİKÂYELERİN HATIRINA</span>
+    <!-- ETKİLEŞİMLİ ÖYKÜ OKUMA MODALI -->
+    <div class="story-reader-backdrop" id="storyReaderModal" hidden>
+        <div class="story-reader-dialog" role="dialog" aria-modal="true" aria-labelledby="storyReaderTitle">
+            <div class="story-reader-header">
+                <span class="story-reader-badge" id="storyReaderCat">BÖLÜM 01 · SAYFA 1</span>
+                <button type="button" class="story-reader-close" id="storyReaderClose" aria-label="Okuma penceresini kapat">
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <div class="story-reader-progress" aria-hidden="true">
+                <div class="story-reader-progress-bar" id="storyReaderProgressBar"></div>
+            </div>
+
+            <div class="story-reader-media">
+                <img src="css/images/card_ilahi_komedya.jpg" alt="" id="storyReaderImg">
+            </div>
+
+            <div class="story-reader-content">
+                <h2 id="storyReaderTitle">İlahi Komedya: Optimizasyon</h2>
+                <div class="story-reader-meta" id="storyReaderMeta">Sayfa 1 / 4</div>
+                <div class="story-reader-paragraphs" id="storyReaderBody"></div>
+            </div>
+
+            <div class="story-reader-footer">
+                <button type="button" class="story-nav-btn" id="storyPrevBtn">
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i> Önceki Sayfa
+                </button>
+                <div class="story-chapter-dots" id="storyChapterDots" aria-label="Sayfa seçimi"></div>
+                <button type="button" class="story-nav-btn" id="storyNextBtn">
+                    Sonraki Sayfa <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
             </div>
         </div>
-    </section>
+    </div>
 
+    <script type="application/json" id="cmsStoriesData">[{"id":"ilahi-komedya-optimizasyon","title_tr":"\u0130lahi Komedya: Optimizasyon","title_en":"Divine Comedy: Optimization","image":"css\/images\/card_ilahi_komedya.jpg","chapters":[{"tr":{"badge":"B\u00d6L\u00dcM 01 \u00b7 SAYFA 1","title":"\u0130lahi Komedya: Optimizasyon","meta":"Sayfa 1 \/ 4 \u00b7 Cennet Kap\u0131s\u0131 ve Faz 1 Analizi","paragraphs":["Optima Verimlilik ve Etkinlik Dan\u0131\u015fmanl\u0131\u011f\u0131\u0027n\u0131n \u00fc\u00e7 orta\u011f\u0131 ayn\u0131 anda \u00f6ld\u00fc. Ac\u0131 olan ise \u00f6l\u00fcm sebeplerinin kendi ba\u015far\u0131lar\u0131 olmas\u0131yd\u0131. Bir m\u00fc\u015fterinin \u00f6zel jet bak\u0131m takvimini \u0022yal\u0131nla\u015ft\u0131r\u0131p\u0022 gereksiz g\u00f6rd\u00fckleri bir kontrol\u00fc programdan \u00e7\u0131karm\u0131\u015flard\u0131. Motor, ger\u00e7ekle\u015ftirdikleri optimizasyonu ger\u00e7ekten takdir etti ve yolda durdu. Sonu ise malum.","Selim, Aylin ve Burak kendilerini uzay\u0131p giden bembeyaz bir kuyrukta buldular. \u00d6nce hafif bir tela\u015f olsa da deneyimli ve zeki m\u00fchendisler olarak konuyu hemen kavrad\u0131lar. \u00d6lm\u00fc\u015flerdi, neyse ki cennete giden kuyruktalard\u0131. Sakinle\u015fip panikleri ge\u00e7ti\u011finde hemen mesleki reflekslerle etraflar\u0131n\u0131 incelemeye ba\u015flad\u0131lar.","\u201c\u015euna baksana. Tek s\u0131ra. Tek g\u00f6revli. Kuyruk y\u00f6netimi s\u0131f\u0131r.\u201d dedi Selim arkada\u015flar\u0131na.","Aylin \u00e7oktan her zaman \u00e7antas\u0131nda ta\u015f\u0131d\u0131\u011f\u0131 kronometresini \u00e7\u0131karm\u0131\u015f \u00f6l\u00e7\u00fcm yap\u0131yordu. \u201cOrtalama bekleme s\u00fcresi \u00e7ok y\u00fcksek. \u00c7\u00fcnk\u00fc kuyrukta bekleyen ki\u015fi say\u0131s\u0131 \u00e7ok y\u00fcksek. Yani teorik olarak burada m\u00fcthi\u015f bir iyile\u015ftirme potansiyeli var.\u201d","Neden tek kuyruk var, cennette bir s\u00fcr\u00fc melek olmas\u0131 laz\u0131m. Marketlerdeki gibi kasa say\u0131s\u0131n\u0131 art\u0131rd\u0131\u011f\u0131m\u0131zda bu bekleme sorununu \u00e7\u00f6zebiliriz. Ka\u00e7 melek g\u00f6revlendirilmesi gerekti\u011fine sim\u00fclasyon ile karar veririz.","Burak ekledi: \u201cAyr\u0131ca cennete hak kazanan iyi insanlar\u0131n segmentasyonunu yapabilirsek, \u00f6ncelikli giri\u015f band\u0131 premium g\u00fcnahs\u0131zlar? Gibi mesela iyilik seviyelerine g\u00f6re bekleme s\u00fcreleri de optimize edilmi\u015f olur.\u201d","Sonunda kap\u0131ya vard\u0131klar\u0131nda kap\u0131daki melek, isimlerini deftere yazarken \u00fc\u00e7\u00fc birden e\u011filip bakt\u0131lar.","\u201cEl yaz\u0131s\u0131,\u201d dedi Selim, sevecen bir hayal k\u0131r\u0131kl\u0131\u011f\u0131yla. \u201cK\u00e2\u011f\u0131t. Tek n\u00fcsha. Yede\u011fi yok. Bu defter kaybolsa sistemin tamam\u0131 \u00e7\u00f6ker.\u201d","Melek ba\u015f\u0131n\u0131 kald\u0131rd\u0131. \u201cBu defter binlerce y\u0131ld\u0131r kaybolmad\u0131.\u201d","\u201cHen\u00fcz,\u201d dedi Aylin g\u00fcl\u00fcmseyerek. \u201cRisk y\u00f6netimi tam olarak bunun i\u00e7in var.\u201d","\u0130lk hafta bitmeden Optima ekibi cennette resm\u00ee olmayan bir ofis kurmu\u015ftu. Bir bulutun \u00fczerine beyaz tahta koydular ve tahtan\u0131n ba\u015f\u0131na \u201cFAZ 1: CENNET \u2014 MEVCUT DURUM ANAL\u0130Z\u0130\u201d yazd\u0131lar.","Aylin meleklerin \u00fczerinde zaman et\u00fcd\u00fc yapt\u0131. Kronometresiyle. Bir mele\u011fin arp \u00e7al\u0131\u015f\u0131n\u0131 y\u00fcz yirmi kez \u00f6l\u00e7t\u00fc, standart zaman\u0131 \u00e7\u0131kard\u0131, sonra \u0022gereksiz hareketleri\u0022 i\u015faretledi.","\u201cSol elini her nakaratta gere\u011finden fazla kald\u0131r\u0131yorsun,\u201d dedi tatl\u0131 bir ses tonuyla. \u201cBu, on d\u00f6rt milenyumda toplam d\u00f6rt y\u00fcz y\u0131ll\u0131k kay\u0131p demek. Hareket ekonomisine uymuyor.\u201d","Melek kekeleyerek. \u201cAma bu \u015fekilde daha g\u00fczel g\u00f6r\u00fcn\u00fcyor.\u201d","\u201cG\u00fczellik bir KPI, yani temel performans g\u00f6stergesi de\u011fil,\u201d dedi Aylin nazik\u00e7e. \u201c\u00d6l\u00e7emedi\u011fimiz \u015feyi y\u00f6netemeyiz.\u201d","Selim bulut bak\u0131m ekibinin kapasite kullan\u0131m oran\u0131n\u0131 \u00e7\u0131kard\u0131: y\u00fczde otuz bir. \u201cBu meleklerin y\u00fczde altm\u0131\u015f dokuzu \u00e2t\u0131l. Sonsuzlu\u011fu b\u00f6yle israf edemeyiz.\u201d Bir k\u00f6k neden analizi yapt\u0131, bal\u0131k k\u0131l\u00e7\u0131\u011f\u0131 diyagram\u0131 \u00e7izdi, darbo\u011faz\u0131n \u201cTanr\u0131\u0027n\u0131n onay s\u00fcre\u00e7leri\u201d oldu\u011funu tespit etti ama o bulguyu nazik\u00e7e rapora koymad\u0131. Ama as\u0131l b\u00fcy\u00fck kalemi \u00fc\u00e7\u00fcnc\u00fc hafta ke\u015ffetti: \u00f6d\u00fcller. Cennette sevap kar\u015f\u0131l\u0131\u011f\u0131 da\u011f\u0131t\u0131lan ne varsa (k\u00f6\u015fkler, alt\u0131ndan \u0131rmaklar, s\u00fct ve bal nehirleri) hepsi b\u00fct\u00e7esiz, tavans\u0131z, s\u0131n\u0131rs\u0131z da\u011f\u0131t\u0131l\u0131yordu. \u201cBu tam bir \u00f6d\u00fcl enflasyonu,\u201d dedi g\u00f6zleri kararak. \u201cBir ki\u015fi tek bir iyilik yap\u0131yor, kar\u015f\u0131l\u0131\u011f\u0131nda sonsuza dek..."]},"en":{"badge":"PART 01 \u00b7 PAGE 1","title":"Divine Comedy: Optimization","meta":"Page 1 \/ 4 \u00b7 Heaven\u2019s Gate \u0026 Phase 1 Analysis","paragraphs":["The three partners of Optima Efficiency \u0026 Effectiveness Consulting died at the exact same moment. The tragic irony was that their own triumph killed them: while \u0027leaning\u0027 a client\u0027s private jet maintenance schedule, they eliminated an inspection step they deemed redundant. The engine deeply appreciated their optimization and stopped mid-air.","Selim, Aylin, and Burak soon found themselves standing in an endless, dazzlingly white queue. After brief panic, true to their engineering instincts, they realized they had passed away\u2014but at least they were in the line to Heaven. Once calm returned, professional reflexes kicked in immediately.","\u201cLook at this. Single queue. One attendant. Queue management is zero,\u201d Selim remarked to his friends.","Aylin had already pulled out the stopwatch she always kept in her bag. \u201cAverage waiting time is sky-high because queue length is huge. Theoretically, there is massive process-improvement potential here.\u201d","\u201cWhy only one line? Heaven must have plenty of angels. If we scale checkout counters like a supermarket, we eliminate the bottleneck\u2014and we can determine optimal angel staffing via discrete-event simulation.\u201d","Burak chimed in: \u201cAnd if we segment deserving souls\u2014say, a fast-track priority lane for Premium Sinless\u2014waiting times can be optimized by merit tier.\u201d","When they finally reached the pearly gates, the angel wrote their names in a ledger while all three leaned over curiously.","\u201cHandwritten,\u201d Selim sighed with fond disappointment. \u201cPaper. Single copy. Zero backup. One lost ledger and the whole system crashes.\u201d","The angel looked up. \u201cThis ledger hasn\u0027t been lost in thousands of years.\u201d","\u201cNot yet,\u201d Aylin smiled warmly. \u201cThat\u2019s literally what risk management is for.\u201d","Before their first week was over, the Optima team set up an unofficial office on a cloud, propped up a whiteboard, and wrote across the top: \u201cPHASE 1: HEAVEN \u2014 AS-IS PROCESS ANALYSIS.\u201d","Aylin conducted time studies on the angels with her stopwatch, timing a harpist angel 120 cycles to establish standard time and flagging unnecessary hand motion.","\u201cYou raise your left wrist too high on every refrain,\u201d she advised sweetly. \u201cAcross fourteen millennia, that wastes four hundred years. It violates motion economy.\u201d","The angel stammered, \u201cBut it looks more graceful this way.\u201d","\u201cGrace isn\u2019t a KPI,\u201d Aylin replied gently. \u201cWe cannot manage what we do not measure.\u201d","Meanwhile, Selim calculated cloud-maintenance capacity utilization at 31%. \u201cSixty-nine percent angel idle time! We can\u2019t squander eternity like this.\u201d He ran a root-cause fishbone diagram identifying the bottleneck as \u2018Divine Approval Workflows\u2019\u2014though he tactfully omitted that slide from the deck. By week three he uncovered an even bigger cost sink: uncapped eternity perks\u2014mansions, golden rivers, milk and honey without budgets. \u201cThis is full-blown reward inflation,\u201d he whispered grimly. \u201cOne good deed earns infinite\u2026\u201d"]}},{"tr":{"badge":"B\u00d6L\u00dcM 02 \u00b7 SAYFA 2","title":"\u0130lahi Komedya: Optimizasyon","meta":"Sayfa 2 \/ 4 \u00b7 G\u00fcnl\u00fck Stand-Up ve Terfi","paragraphs":["...k\u00f6\u015fk al\u0131yor. Getiri-maliyet dengesi tamamen kopmu\u015f. B\u00f6yle giderse cennetin birim sevap ba\u015f\u0131na maliyeti s\u00fcrd\u00fcr\u00fclemez hale gelir.\u201d Bir sevap-\u00f6d\u00fcl oran\u0131 modeli kurdular. K\u00f6\u015fkleri optimize ettiler yani k\u00fc\u00e7\u00fcltt\u00fcler, sonra a\u00e7\u0131k ofis konseptiyle baz\u0131lar\u0131n\u0131 payla\u015f\u0131ml\u0131 hale getirdiler. S\u00fct ve bal nehirlerini \u201ctalebe g\u00f6re\u201d akacak \u015fekilde k\u0131st\u0131lar: nehir art\u0131k yaln\u0131zca biri yan\u0131na gelince ak\u0131yor, geri kalan zaman \u201cbekleme modunda\u201d duruyordu.","Burak ise sabah dokuzda \u201cayakta toplant\u0131\u201d ba\u015flatt\u0131. Burak Meleklerden s\u0131rayla \u201cd\u00fcn ne yapt\u0131n, bug\u00fcn ne yapacaks\u0131n, \u00f6n\u00fcnde engel var m\u0131\u201d sorular\u0131n\u0131 yan\u0131tlamas\u0131n\u0131 istedi. Bir ba\u015f melek \u00fc\u00e7 g\u00fcn \u00fcst \u00fcste \u201cd\u00fcn ilahi s\u00f6yledim, bug\u00fcn de s\u00f6yleyece\u011fim, bir engelim yok\u201d dedikten sonra Burak ona kibarca \u201cbiraz daha aksiyon odakl\u0131 d\u00fc\u015f\u00fcnelim, sadece ilahi s\u00f6yleyerek performans\u0131n\u0131 art\u0131ramazs\u0131n\u201d dedi.","\u0130ki ay sonra cennette kart okutmadan kap\u0131dan ge\u00e7emiyordun. Her ilahinin bir s\u00fcr\u00fcm numaras\u0131 vard\u0131. Cennet sakinlerinin memnuniyet seviyeleri d\u00fczenli olarak \u00f6l\u00e7\u00fcl\u00fcyordu, her mele\u011fin performans de\u011ferlendirmeleri yap\u0131lm\u0131\u015f, yetkinlik tablolar\u0131 olu\u015fturulmu\u015ftu. Y\u00fckselme kriterleri belirlenmi\u015fti, ba\u015f melekler bu durumdan rahats\u0131zd\u0131 ama gen\u00e7 melekler kariyer basamaklar\u0131n\u0131n netle\u015fmesinden memnun gibilerdi ama s\u00fcrekli performans de\u011ferlendirmesi canlar\u0131n\u0131 s\u0131km\u0131yor de\u011fildi. Sanatsal faaliyetlere zaman ay\u0131ram\u0131yorlard\u0131, s\u00fcrekli evrak i\u015fi vard\u0131. Binlerce y\u0131ld\u0131r yap\u0131lan bireysel g\u00fcnah\/sevap de\u011ferlendirme defterlerini kontrol etmi\u015f d\u00fczenlemi\u015flerdi. G\u00fcnah ve sevap trendlerini \u00e7\u0131kard\u0131lar. Ki\u015fi ba\u015f\u0131na sevap azal\u0131rken g\u00fcnahlarda bir art\u0131\u015f vard\u0131, bunun \u00fczerine toplant\u0131lar yap\u0131ld\u0131. \u00d6zg\u00fcr iradeye m\u00fcdahale edemeyiz diyen bir grup olsa da bir grup g\u00fcnah seviyesinin art\u0131\u015f\u0131n\u0131n k\u00f6k nedenlerinin ara\u015ft\u0131r\u0131lmas\u0131 gerekti\u011fini d\u00fc\u015f\u00fcn\u00fcyordu. Tabi bu toplant\u0131lar\u0131n hepsini Selim, Aylin ve Burak y\u00fcr\u00fct\u00fcyordu.","\u015eik\u00e2yet dilek\u00e7eleri beklenenden h\u0131zl\u0131 Tanr\u0131\u2019ya iletildi. Cennet sakinleri ba\u015fta melekler olmak \u00fczere peygamberler, ermi\u015fler, iyi y\u00fcrekli muhasebeciler bir araya gelip Tanr\u0131\u0027ya \u00e7\u0131kt\u0131lar.","\u201cBuras\u0131 huzur yeriydi,\u201d dedi ya\u015fl\u0131 bir ermi\u015f. \u201c\u015eimdi haftal\u0131k takip toplant\u0131m var. Bana s\u00fcrekli \u0027sinerji\u0027 diyorlar,\u201d dedi, g\u00f6zleri dolu dolu. \u201cNe demek oldu\u011funu h\u00e2l\u00e2 bilmiyorum ve sormaktan utan\u0131yorum.\u201d","Ba\u015fka bir ermi\u015f \u00f6ne \u00e7\u0131kt\u0131. \u201c\u00dc\u00e7 y\u00fcz y\u0131l boyunca k\u00f6\u015fk\u00fcmde huzur i\u00e7inde ya\u015fad\u0131m,\u201d dedi titreyen bir sesle. \u201cGe\u00e7en hafta gelip alan kullan\u0131m\u0131m\u0131n verimsiz oldu\u011funu s\u00f6ylediler. \u0130ki odam\u0131 kapatt\u0131lar. Bah\u00e7emdeki bal nehri art\u0131k sadece pazartesi g\u00fcnleri ak\u0131yor. D\u00fcnya hayat\u0131mda yoksullu\u011fa, burada kavu\u015faca\u011f\u0131m refah i\u00e7in katlanm\u0131\u015ft\u0131m. Ama art\u0131k emin de\u011filim. Bu gidi\u015fle k\u00f6\u015fk\u00fcm\u00fc elimden al\u0131p beni payla\u015f\u0131ml\u0131 konaklama modeline ge\u00e7irecekler diye korkuyorum.\u201d","Tanr\u0131 her \u015feyi zaten biliyordu, ama dinledi. Sonsuz sabr\u0131 vard\u0131; bu, sonsuzlu\u011fun tek dezavantaj\u0131yd\u0131, \u00e7\u00fcnk\u00fc o sabr\u0131 test etmeyi seven \u00fc\u00e7 ki\u015fi yeni gelmi\u015fti. En son \u015feytan bu kadar can\u0131n\u0131 s\u0131km\u0131\u015ft\u0131, olanlar malumdu. Ama bu \u00fc\u00e7l\u00fcye ne yapaca\u011f\u0131 konusunda karars\u0131zd\u0131, her s\u00f6ylemleri iyile\u015ftirme \u00fczerineydi.","Optima ekibi Tanr\u0131\u0027n\u0131n huzuruna \u00e7a\u011fr\u0131ld\u0131\u011f\u0131nda bunu k\u00f6t\u00fcye yormad\u0131lar. Aksine, Selim yolda kravat\u0131n\u0131 d\u00fczeltti.","\u201cBu bir \u00fcst d\u00fczey payda\u015f g\u00f6r\u00fc\u015fmesi,\u201d dedi. \u201cMuhtemelen s\u00f6zle\u015fme yenileme.\u201d","Tanr\u0131 onlara bakt\u0131. \u00dc\u00e7 parlak y\u00fcz, \u00fc\u00e7 dolu sunum dosyas\u0131, umut dolu g\u00f6zler.","\u201cSizi,\u201d dedi Tanr\u0131 yava\u015f\u00e7a, \u201cterfi ettirdim.\u201d","Burak i\u00e7inden k\u00fc\u00e7\u00fck bir \u201cevet\u201d \u00e7ekti.","\u201cSayenizde cennetin verimlili\u011fi \u00f6l\u00e7\u00fclemeyecek kadar artt\u0131. Sizi yeni bir g\u00f6reve at\u0131yorum. Daha zorlu. Daha \u00e7ok... iyile\u015ftirmeye a\u00e7\u0131k.\u201d","Selim \u00f6ne e\u011fildi. \u201cDinliyoruz.\u201d"]},"en":{"badge":"PART 02 \u00b7 PAGE 2","title":"Divine Comedy: Optimization","meta":"Page 2 \/ 4 \u00b7 Daily Stand-ups \u0026 Promotion","paragraphs":["\u201c...eternal villas! The cost-reward equilibrium is broken. Heaven\u2019s unit cost per good deed is unsustainable.\u201d They built a merit-to-perk pricing model, downsized villas into open-plan shared co-living spaces, and throttled the rivers of milk and honey to \u2018on-demand streaming\u2019\u2014flowing only when someone approached, otherwise idling in standby mode.","At 9 a.m. sharp, Burak launched daily Agile stand-ups, asking angels sequentially: \u2018What did you do yesterday, what will you do today, any blockers?\u2019 When an archangel answered three mornings in a row, \u2018Sang hymns yesterday, singing hymns today, no blockers,\u2019 Burak politely nudged: \u2018Let\u2019s think more action-oriented\u2014hymns alone won\u2019t move your performance rating.\u2019","Two months later, you couldn\u2019t pass a cloud gate without badge-tap access. Every hymn carried semantic versioning. Resident satisfaction surveys ran weekly, every angel had competency matrices, and promotion rubrics existed. Junior angels liked the clear career ladders, though endless paperwork squeezed artistic pursuits dry. After auditing millennia of moral ledgers, Optima spotted rising sin trends and convened root-cause steering committees\u2014naturally chaired by Selim, Aylin, and Burak.","Grievance petitions reached God faster than expected. Angels, saints, prophets, and well-meaning accountants assembled together in appeal.","\u201cThis used to be a sanctuary of peace,\u201d an elderly mystic whispered tearfully. \u201cNow I have weekly check-ins. They keep asking me for \u2018synergy.\u2019 I still don\u2019t know what it means, and I\u2019m too embarrassed to ask.\u201d","Another mystic stepped forward trembling: \u201cFor three centuries I lived serenely in my villa. Last week they audited my square-footage utilization, sealed two rooms, and restricted my garden\u2019s honey river to Mondays only. Soon they\u2019ll move me into shared co-housing!\u201d","God already knew everything, yet listened with infinite patience\u2014the one drawback of infinity, since three experts in testing patience had just arrived. Still, every slide they presented cited \u2018continuous improvement.\u2019","When summoned before God, the Optima team didn\u2019t worry at all\u2014Selim straightened his tie on the walk over. \u201cHigh-level stakeholder alignment,\u201d he assured them. \u201cProbably a contract renewal.\u201d","God looked at three beaming faces holding three thick presentation binders.","\u201cI have decided,\u201d God spoke calmly, \u201cto promote you.\u201d","Burak quietly pumped his fist. \u201cYes!\u201d","\u201cThanks to you, Heaven\u2019s efficiency has risen beyond measure. I am assigning you a new engagement. Far more complex. Far more\u2026 ripe for optimization.\u201d","Selim leaned forward eagerly. \u201cWe\u2019re listening.\u201d"]}},{"tr":{"badge":"B\u00d6L\u00dcM 03 \u00b7 SAYFA 3","title":"\u0130lahi Komedya: Optimizasyon","meta":"Sayfa 3 \/ 4 \u00b7 Cehennem ve RACI Matrisi","paragraphs":["\u201cCehennem,\u201d dedi Tanr\u0131. \u201cGidin, onu da d\u00fczeltin.\u201d","\u00dc\u00e7\u00fc birbirine bakt\u0131. Aylin\u0027in g\u00f6zleri parlad\u0131. Her dan\u0131\u015fman\u0131n hayalini kurdu\u011fu \u015fey tam kar\u015f\u0131lar\u0131ndayd\u0131: D\u00fcnyan\u0131n de\u011fil, evrenin en b\u00fcy\u00fck d\u00f6n\u00fc\u015f\u00fcm projesi. Binlerce y\u0131ld\u0131r neredeyse hi\u00e7 de\u011fi\u015fmeden \u00e7al\u0131\u015fan bir operasyon ve \u00fcstelik bizzat Tanr\u0131 taraf\u0131ndan kendilerine emanet edilmi\u015fti. Aylin \u00f6ylesine mutlu oldu ki g\u00f6zlerinden ya\u015flar s\u00fcz\u00fcld\u00fc.","Selim ise \u00e7oktan i\u015fe koyulmu\u015ftu. Kalemini \u00e7\u0131kar\u0131p, \u201cKapsam\u0131 netle\u015ftirelim,\u201d dedi. \u201cTam yetki mi, dan\u0131\u015fmanl\u0131k m\u0131? Sonu\u00e7ta \u015eeytan\u0027la \u00e7al\u0131\u015faca\u011f\u0131z. Kendisinin i\u015f birli\u011fi konusunda pek iyi deneyimleri yok.\u201d","Tanr\u0131 sadece g\u00fcl\u00fcmsedi. Bir s\u00fcre sessiz kald\u0131ktan sonra, \u201cTam yetki,\u201d dedi. \u00dc\u00e7\u00fc de bir an donup kald\u0131. Dan\u0131\u015fmanl\u0131\u011f\u0131n nirvanas\u0131na ula\u015fm\u0131\u015flard\u0131.","Cehennem, bekledikleri kadar organize de\u011fildi ki bu onlar\u0131 sevindirdi. Kaos, dan\u0131\u015fman\u0131n en sevdi\u011fi \u015feydir; \u00e7\u00fcnk\u00fc kaosun oldu\u011fu yerde d\u00fczeltilecek \u00e7ok fazla \u015fey vard\u0131r.","\u015eeytan onlar\u0131 kap\u0131da kar\u015f\u0131lad\u0131, ku\u015fkuyla. \u201cSiz kimsiniz?\u201d","\u201cOptima,\u201d dedi Selim, el s\u0131k\u0131\u015fmak i\u00e7in elini uzatarak. \u201cYukar\u0131dan geliyoruz. Bir d\u00f6n\u00fc\u015f\u00fcm program\u0131 ba\u015flataca\u011f\u0131z.\u201d","\u201cEvet ge\u00e7en hafta cennetten bir mesaj ald\u0131m ama burada zaten bir d\u00fczen var,\u201d dedi \u015eeytan, kollar\u0131n\u0131 kavu\u015fturarak. \u201cHer \u015feyi ben y\u00f6netiyorum.\u201d","\u201cTabii, tabii,\u201d dedi Aylin yat\u0131\u015ft\u0131r\u0131c\u0131 bir sesle. \u201cSadece \u015funu netle\u015ftirelim: Sizin yetki alan\u0131n\u0131z tam olarak nereden ba\u015fl\u0131yor, nerede bitiyor? Bir G\u00f6rev ve Sorumluluk Matrisi (RACI) \u00e7\u0131karal\u0131m. Kim sorumlu, kim onayl\u0131yor, kim dan\u0131\u015f\u0131lan, kim bilgilendirilen?\u201d","\u015eeytan, milyonlarca y\u0131ld\u0131r kimsenin sormad\u0131\u011f\u0131 bu soru kar\u015f\u0131s\u0131nda bir an duraksad\u0131. \u201cBen... her \u015feyden sorumluyum.\u201d","\u201cO zaman hi\u00e7bir \u015feyden sorumlu de\u011filsiniz,\u201d dedi Selim \u00fczg\u00fcn bir bilgelikle. \u201c\u00c7\u00fcnk\u00fc her \u015fey, hi\u00e7bir \u015feydir. Bunu bir \u00e7al\u0131\u015ftayda a\u00e7aca\u011f\u0131z.\u201d","\u00dc\u00e7 hafta sonra \u015eeytan kendini bir yetkilendirme matrisinde k\u00fc\u00e7\u00fcc\u00fck bir kutuya s\u0131k\u0131\u015fm\u0131\u015f halde buldu: Dan\u0131\u015f\u0131lan (operasyonel \u0131s\u0131l s\u00fcre\u00e7ler). Karar yetkisi ise art\u0131k bir D\u00f6n\u00fc\u015f\u00fcm Y\u00f6nlendirme Komitesi\u0027ndeydi. Komite \u00fc\u00e7 ki\u015fiden olu\u015fuyordu. \u00dc\u00e7\u00fcn\u00fcn de kim oldu\u011funu tahmin ediyorsunuz.","Fazlar h\u0131zl\u0131 ilerliyordu. Aylin\u0027in ilk projesi s\u00fcrd\u00fcr\u00fclebilirlikti. \u201cCehennem,\u201d dedi sunumda, \u201cy\u0131ll\u0131k karbon ayak izi a\u00e7\u0131s\u0131ndan tam bir felaket. Sonsuz alev, s\u0131f\u0131r \u00f6l\u00e7\u00fcm. Bunu raporlamadan nas\u0131l iyile\u015ftirece\u011fiz?\u201d","Ate\u015flere saya\u00e7 takt\u0131lar. G\u00fcnahk\u00e2r ba\u015f\u0131na yanma saatini, \u0131s\u0131l verimi, kazan ba\u015f\u0131na emisyonu \u00f6l\u00e7t\u00fcler. Cezalar s\u0131ras\u0131nda art\u0131k asgari karbonla maksimum azap hedefi vard\u0131. Bir g\u00fcnah mele\u011fi itiraz etti: \u201cAma azap, azapt\u0131r. Verimli olmas\u0131 gerekmez ki.\u201d Aylin ona favori c\u00fcmlesini s\u00f6yledi: \u201c\u00d6l\u00e7emedi\u011fimiz azab\u0131 y\u00f6netemeyiz.\u201d","Selim ise kazan kapasitesine odakland\u0131. \u201cMevcut durumda her kazanda ortalama d\u00f6rt g\u00fcnahk\u00e2r var. Oysa termal analiz g\u00f6steriyor ki ayn\u0131 hacme yedi g\u00fcnahk\u00e2r s\u0131\u011f\u0131yor. Doluluk oran\u0131m\u0131z utan\u00e7 verici.\u201d","\u0022S\u0131k\u0131\u015f\u0131k olmaz m\u0131?\u0022 diye sordu Burak, bir an insani bir refleksle. Selim ona bakt\u0131. Burak \u00f6z\u00fcr diledi.","Sonra b\u00fcy\u00fck proje geldi: m\u00fc\u015fteri segmentasyonu."]},"en":{"badge":"PART 03 \u00b7 PAGE 3","title":"Divine Comedy: Optimization","meta":"Page 3 \/ 4 \u00b7 Hell \u0026 the RACI Matrix","paragraphs":["\u201cHell,\u201d God said. \u201cGo fix that too.\u201d","The three exchanged looks. Aylin\u2019s eyes lit up\u2014before them stood every consultant\u2019s dream: not just a corporate turnaround, but the universe\u2019s largest transformation program, untouched for millennia and sponsored directly from the top. Tears of joy welled up in her eyes.","Selim was already jotting scope notes: \u201cLet\u2019s clarify governance. Full executive mandate, or advisory only? We\u2019ll be partnering with the Devil, whose track record in cross-team collaboration is spotty.\u201d","God smiled quietly. \u201cFull mandate.\u201d All three froze in nirvana.","Hell was far less structured than expected\u2014which thrilled them. Chaos is a consultant\u2019s favorite canvas.","Satan greeted them suspiciously at the gates. \u201cWho are you?\u201d","\u201cOptima,\u201d Selim beamed, extending a hand. \u201cSponsored from upstairs to lead a transformation roadmap.\u201d","\u201cI run things here,\u201d Satan replied crossing his arms.","\u201cOf course,\u201d Aylin soothed. \u201cLet\u2019s simply document boundaries with a RACI matrix\u2014who is Responsible, Accountable, Consulted, and Informed?\u201d","Caught off guard after eons unchallenged, Satan hesitated: \u201cI\u2019m responsible for\u2026 everything.\u201d","\u201cThen functionally you own nothing,\u201d Selim sighed wisely. \u201cWe\u2019ll unpack this in a workshop.\u201d","Three weeks later, Satan found himself boxed into a tiny governance cell: Consulted (Operational Thermal Processes). Decision authority rested solely with the Transformation Steering Committee\u2014composed of three people you can easily guess.","Phases rolled rapidly. Aylin launched ESG sustainability audits: \u201cHell\u2019s annual carbon footprint is catastrophic! Eternal flames, zero metering!\u201d They installed thermal meters per cauldron targeting maximum torment per gram of CO2. \u201cWe cannot manage torment we do not measure,\u201d she reminded a baffled demon.","Selim audited cauldron load factor: moving occupancy from 4 sinners per vat to 7. When Burak briefly wondered if it felt cramped, Selim shot him a glance and Burak apologized immediately. Next came the flagship initiative: Customer Segmentation."]}},{"tr":{"badge":"B\u00d6L\u00dcM 04 \u00b7 SAYFA 4","title":"\u0130lahi Komedya: Optimizasyon","meta":"Sayfa 4 \/ 4 \u00b7 Cennem v0 ve Final","paragraphs":["Cehennemin zaten bir segmentasyonu vard\u0131 \u2014 yedi kat, her biri farkl\u0131 bir g\u00fcnah a\u011f\u0131rl\u0131\u011f\u0131na g\u00f6re d\u00fczenlenmi\u015f, binlerce y\u0131ld\u0131r \u00e7al\u0131\u015fan bir sistem. Selim bunu \u00f6\u011frenince \u00f6nce sevindi, sonra dosyay\u0131 inceleyince y\u00fcz\u00fc d\u00fc\u015ft\u00fc.","\u201cEvet, katlar var,\u201d dedi beyaz tahtan\u0131n ba\u015f\u0131nda, k\u00f6t\u00fc haber veren bir doktorun sakinli\u011fiyle. \u201cAma kriterler mu\u011flak. Katlar aras\u0131 ge\u00e7i\u015f s\u00fcre\u00e7leri tan\u0131ml\u0131 de\u011fil. Hizmet seviyesi anla\u015fmas\u0131 yok, itiraz ve \u00f6zel durumlar i\u00e7in bir eskalasyon mekanizmas\u0131 yok. Kim hangi kata, hangi \u00f6l\u00e7\u00fcte g\u00f6re d\u00fc\u015f\u00fcyor? Bu model binlerce y\u0131ld\u0131r kullan\u0131l\u0131yor ve bir kez bile g\u00f6zden ge\u00e7irilmemi\u015f.\u201d","Eski sistemi raporda \u201cdevral\u0131nan teknik bor\u00e7\u201d olarak i\u015faretledi. \u201cS\u0131f\u0131rdan, veriye dayal\u0131 yeniden segmentasyon yapmal\u0131y\u0131z.\u201d","Yedi kat\u0131 \u00fc\u00e7 katmana indirdiler; \u00e7\u00fcnk\u00fc yedi, y\u00f6netim sunumunda fazla yer kapl\u0131yordu: Bronz g\u00fcnah (dedikodu, s\u0131raya kaynak yapmak), G\u00fcm\u00fc\u015f g\u00fcnah (vergi ka\u00e7\u0131rmak, toplant\u0131ya ge\u00e7 gelip uzatmak) ve Alt\u0131n g\u00fcnah (ger\u00e7ek k\u00f6t\u00fcl\u00fckler; \u00f6rne\u011fin e-postayla \u00e7\u00f6z\u00fclebilecek bir i\u015fi bir saatlik toplant\u0131ya \u00e7evirmek).","Her katmana farkl\u0131 bir azap hizmet seviyesi tan\u0131mland\u0131. Alt\u0131n segment, \u0022\u00f6ncelikli azap\u0022 kapsam\u0131nda daha h\u0131zl\u0131 ve ki\u015fiselle\u015ftirilmi\u015f cezalara eri\u015fiyordu. Bronz segment ise bir bekleme kuyru\u011funa al\u0131nd\u0131. Kuyru\u011fun kendisi de bir azapt\u0131, ama kimse bunu maliyetlendirmedi; \u00e7\u00fcnk\u00fc bedava ac\u0131, en verimli ac\u0131yd\u0131.","\u00c7eyrek sonunda cehennemde her \u015feyin bir g\u00f6sterge paneli vard\u0131. \u015eeytan\u0027\u0131n masas\u0131na bir dashboard kuruldu, k\u0131rm\u0131z\u0131-sar\u0131-ye\u015fil. \u00c7o\u011fu k\u0131rm\u0131z\u0131yd\u0131, \u00e7\u00fcnk\u00fc hedeflere ula\u015f\u0131lamam\u0131\u015ft\u0131. \u0130\u015fin tuhaf\u0131 \u015fuydu: cehennem art\u0131k daha verimliydi. Bu y\u00fczden de her zamankinden daha fazla cehennemi and\u0131r\u0131yordu.","G\u00fcnahk\u00e2rlar eski cehennemi \u00f6zl\u00fcyordu. Yanars\u0131n, ac\u0131 \u00e7ekersin, biter, ertesi g\u00fcn yine yanars\u0131n. Oysa \u015fimdi azaptan \u00f6nce bir \u0022hizalanma toplant\u0131s\u0131\u0022 vard\u0131. Azap planlan\u0131yor, azap retrospektifi (geriye d\u00f6n\u00fck de\u011ferlendirme toplant\u0131s\u0131) yap\u0131l\u0131yor, azap memnuniyeti anketleri dolduruluyordu (\u0022Bug\u00fcnk\u00fc cezan\u0131z\u0131 1-5 aras\u0131 nas\u0131l de\u011ferlendirirsiniz? Zebaninizin performans\u0131n\u0131 1-5 aras\u0131 nas\u0131l de\u011ferlendirirsiniz?\u0022).","\u015eeytan, kendi ofisinde, bir aksiyon maddeleri listesine bakarak, ilk defa yorgun hissetti. Milyonlarca y\u0131l k\u00f6t\u00fcl\u00fck yapm\u0131\u015f, hi\u00e7 yorulmam\u0131\u015ft\u0131. Ama bir takip toplant\u0131s\u0131n\u0131n takip toplant\u0131s\u0131na \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc kez girince i\u00e7inde bir \u015fey k\u0131r\u0131ld\u0131.","Tanr\u0131\u0027ya bir dilek\u00e7e yazd\u0131. Hayat\u0131nda ilk kez Tanr\u0131\u0027ya bir \u015fey i\u00e7in yaz\u0131yordu. Dilek\u00e7e k\u0131sayd\u0131: Bunlar\u0131 geri al\u0131r m\u0131s\u0131n? L\u00fctfen. Cehennem bildi\u011fimiz cehennem de\u011fil art\u0131k. Adem ile ilgili ya\u015fad\u0131\u011f\u0131m\u0131z olay konusunda tekrar g\u00f6r\u00fc\u015febilir miyiz, san\u0131r\u0131m benim de hatal\u0131 oldu\u011fum noktalar var. \u0130nsan potansiyelini g\u00f6rememi\u015fim, bu \u00fc\u00e7l\u00fc bana insan potansiyeli konusunda \u00e7ok \u015fey \u00f6\u011fretti.","Tanr\u0131 dilek\u00e7eyi sessizce okudu. \u015eeytan, bunca y\u0131ldan sonra ilk kez hatal\u0131 olabilece\u011fini kabul ediyordu. Her \u015feyi ba\u015flatan olay konusunda geri ad\u0131m at\u0131yordu. Adem bu duruma \u00e7ok sevinecekti. Ancak sonsuzlu\u011funda nadiren olan bir \u015fey daha hissetti: teredd\u00fct. \u00c7\u00fcnk\u00fc Optima ekibi de o s\u0131rada bir sunum haz\u0131rl\u0131yordu. Ba\u015fl\u0131\u011f\u0131 \u015fuydu:","Cennet \u0026 Cehennem: Birle\u015fik Ahiret Operasyon Modeli.","Proje K\u0131sa Ad\u0131: Cennem v0","Selim, son slayt\u0131 tahtaya yans\u0131tt\u0131. \u201cG\u00f6r\u00fcyoruz ki,\u201d dedi heyecanla, \u201ciki ayr\u0131 birim, iki ayr\u0131 b\u00fct\u00e7e, iki ayr\u0131 k\u00fclt\u00fcr var. Bu bir verimsizlik. Tam bir sinerji kayb\u0131. Cenneti ve cehennemi tek bir \u00e7at\u0131 alt\u0131nda, ortak hizmet birimleriyle birle\u015ftirirsek, \u00f6l\u00e7ek ekonomisi yakalar\u0131z. Bir de tabii,\u201d ekledi g\u00f6zlerini kald\u0131r\u0131p, dikkatle yukar\u0131y\u0131 s\u00fczerek, \u201cen \u00fcst kademede bir performans de\u011ferlendirmesi yapmam\u0131z gerekecek. \u00c7\u00fcnk\u00fc her organizasyon, en tepedeki onay darbo\u011faz\u0131ndan zarar g\u00f6r\u00fcr.\u201d","Tanr\u0131 s\u0131ran\u0131n kendisine geldi\u011fini anlam\u0131\u015ft\u0131. Ve ilk kez, ger\u00e7ekten endi\u015felendi."]},"en":{"badge":"PART 04 \u00b7 PAGE 4","title":"Divine Comedy: Optimization","meta":"Page 4 \/ 4 \u00b7 Project Heall v0 \u0026 Finale","paragraphs":["Hell already had seven circles\u2014yet Selim flagged the millennia-old tiering as \u2018inherited technical debt\u2019 with vague SLAs and missing escalation paths.","Optima consolidated seven circles into three slide-friendly tiers: Bronze Sin (gossip, queue-cutting), Silver Sin (tax evasion, arriving late to prolong meetings), and Gold Sin (true evil\u2014like turning an email into a one-hour meeting). Gold enjoyed express personalized torment while Bronze sat in an unbilled waiting queue\u2014because free suffering has infinite ROI.","By Q-end, Satan\u2019s desk featured a glowing red-amber-green KPI dashboard. Strangely, optimizing Hell made it feel more hellish than ever: sinners had to sit through pre-torment alignment syncs, post-torment sprint retrospectives, and 5-star demon satisfaction surveys.","Staring at his action-item backlog after his third consecutive follow-up-to-a-follow-up meeting, Satan felt truly exhausted for the first time in eternity and submitted a brief petition upstairs: \u0027Please take them back. You were right about humanity\u2014this trio just taught me everything about human potential.\u0027","God read the petition quietly, witnessing Satan apologize at last. Yet even eternity felt a rare flicker of hesitation\u2014because upstairs, Optima had just opened their latest slide deck:","Heaven \u0026 Hell: Unified Afterlife Operating Model.","Project Codename: Heall v0.","Selim clicked to the final slide: \u201cTwo silos, two budgets, two cultures\u2014a classic synergy loss! Merging Heaven and Hell under Shared Services captures massive economies of scale. And of course,\u201d he added glancing thoughtfully upward, \u201cwe\u2019ll need a top-floor executive performance review, since every organization suffers from approval bottlenecks at the very top.\u201d","God realized who was next on the calendar\u2014and for the very first time, felt genuinely nervous."]}}]}]</script>
+    <script type="application/json" id="cmsTipsData">[{"tone":"lilac","icon":"bi-lightbulb-fill","tr":{"tag":"F\u0130K\u0130R \u0026 KURGU","text":"Akl\u0131ma tuhaf bir fikir geldi\u011finde bir ad\u0131m daha giderim. Bu ger\u00e7ekten olsa ertesi sabah kim ne yapmak zorunda kal\u0131rd\u0131?"},"en":{"tag":"PREMISE \u0026 PLOT","text":"When a strange idea strikes, I take it one step further: if this really happened, who would have to deal with what the next morning?"}},{"tone":"sage","icon":"bi-compass-fill","tr":{"tag":"K\u00dc\u00c7\u00dcK DERT","text":"Hik\u00e2yenin \u00f6l\u00e7e\u011fi ne kadar b\u00fcy\u00fck olursa olsun, karakterime o g\u00fcn \u00e7\u00f6zmesi gereken k\u00fc\u00e7\u00fck bir dert veririm."},"en":{"tag":"HUMAN SCALE","text":"No matter how grand the story\u2019s canvas is, I give my character one small, immediate trouble they have to solve today."}},{"tone":"gold","icon":"bi-person-check-fill","tr":{"tag":"KARAKTER MANTI\u011eI","text":"Karakteri, benim verece\u011fim karardan farkl\u0131 ama kendi d\u00fcnyas\u0131nda makul bir karar verdi\u011finde daha iyi tan\u0131r\u0131m."},"en":{"tag":"CHARACTER VOICE","text":"I know a character best the moment they make a choice different from mine\u2014yet completely reasonable inside their own world."}},{"tone":"rose","icon":"bi-people-fill","tr":{"tag":"\u00c7\u0130FT PERSPEKT\u0130F","text":"Ayn\u0131 olay\u0131 iki ki\u015finin a\u011fz\u0131ndan anlatmay\u0131 denerim. Birinin iyilik diye hat\u0131rlad\u0131\u011f\u0131 \u015feyi \u00f6teki y\u0131llarca k\u0131rg\u0131nl\u0131kla ta\u015f\u0131yabilir."},"en":{"tag":"DUAL PERSPECTIVE","text":"Try telling the same event through two voices: what one recalls as kindness, the other might carry quietly as a bruise."}},{"tone":"lilac","icon":"bi-stopwatch-fill","tr":{"tag":"MESLEK\u0130 AYRINTI","text":"Bildi\u011fim bir mesle\u011fi yazarken o i\u015fi yapanlar\u0131n fark edece\u011fi bir ayr\u0131nt\u0131 se\u00e7erim. Bazen masadaki bir kronometre yeter."},"en":{"tag":"CRAFT DETAIL","text":"When writing a profession you know, pick one detail practitioners instantly recognize. Sometimes a stopwatch on a desk says it all."}},{"tone":"sage","icon":"bi-hand-index-thumb-fill","tr":{"tag":"BEDEN D\u0130L\u0130","text":"Bir duyguyu yazarken \u00f6nce karakterin ellerine bakar\u0131m. Neyi s\u0131k\u0131ca tuttu\u011fu, neyi b\u0131rakmaya k\u0131yamad\u0131\u011f\u0131 bana yol g\u00f6sterir."},"en":{"tag":"SHOWING EMOTION","text":"To write an emotion, look first at your character\u2019s hands. What they grip tightly or refuse to set down shows you the way."}},{"tone":"gold","icon":"bi-eyeglasses","tr":{"tag":"\u00d6L\u00c7\u00dc \u0026 BAKI\u015e","text":"Bir \u00e7ocu\u011fun g\u00f6z\u00fcnden yazarken d\u00fcnyay\u0131 onun \u00f6l\u00e7\u00fcs\u00fcyle kurar\u0131m. Benim \u00e7abucak ge\u00e7ece\u011fim bir an\u0131n i\u00e7inde o biraz daha kalabilir."},"en":{"tag":"PERSPECTIVE SCALE","text":"Writing from a child\u2019s view means calibrating time and scale to theirs\u2014lingering over a moment an adult would briskly walk past."}},{"tone":"lilac","icon":"bi-search","tr":{"tag":"G\u0130ZEM KURGUSU","text":"Gizem kurarken iki soru sorar\u0131m. Olanlar kimin i\u015fine yarad\u0131? Bu ki\u015fi olanlar\u0131 ne zaman \u00f6\u011frendi?"},"en":{"tag":"MYSTERY STRUCTURE","text":"When building mystery, I ask two questions: Who benefited from what happened? And when did that person first find out?"}},{"tone":"rose","icon":"bi-emoji-laughing-fill","tr":{"tag":"KARA M\u0130ZAH","text":"Kara mizah yazarken karakterlerimin derdini ciddiye al\u0131r\u0131m. Diyalog zaten g\u00fcld\u00fcr\u00fcyorsa arkas\u0131ndan gelen a\u00e7\u0131klamay\u0131 silerim."},"en":{"tag":"DARK HUMOR","text":"In dark humor, take your characters\u2019 struggles completely seriously\u2014and if the dialogue already lands the laugh, cut the explanation after it."}},{"tone":"sage","icon":"bi-sunrise-fill","tr":{"tag":"SONU ARAMAK","text":"Sonu ararken karakterle ge\u00e7irece\u011fim bir sabah\u0131 daha hayal ederim. O sabah verece\u011fi karar\u0131 h\u00e2l\u00e2 merak ediyorsam yazmaya devam ederim."},"en":{"tag":"FINDING THE ENDING","text":"To find the ending, picture one more morning with your character. If you still wonder what they\u2019ll decide then, keep writing."}}]</script>
 </main>
 
-<footer class="story-footer">
+<footer class="footer-section">
     <div class="container">
-        <p>© Aycan Pekpazar · Tüm hakları saklıdır.</p>
+        <div class="row gy-4 align-items-center">
+            <div class="col-lg-5">
+                <a href="index.html" class="footer-logo">Aycan Pekpazar</a>
+                <p>
+                    Dr. Öğr. Üyesi Aycan Pekpazar<br>
+                    Samsun Üniversitesi · Endüstri Mühendisliği
+                </p>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="footer-links">
+                    <a href="projeler.html">Projeler</a>
+                    <a href="makaleler.html">Makaleler</a>
+                    <a href="careermap.html">CareerMap AI</a>
+                    <a href="hakkimda.html">Hakkımda</a>
+                    <a href="iletisim.html">İletişim</a>
+                </div>
+            </div>
+
+            <div class="col-lg-3">
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/aycan-pekpazar-980b1431/" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profili" title="LinkedIn">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.instagram.com/aycanpekpazar/?hl=tr" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram profili" title="Instagram">
+                        <i class="bi bi-instagram" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://avesis.samsun.edu.tr/aycan.pekpazar" target="_blank" rel="noopener noreferrer" aria-label="Akademik Profil" title="Akademik Profil">
+                        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:aycan.pekpazar@samsun.edu.tr" aria-label="E-posta gönder" title="E-posta">
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="currentYear">2026</span> Aycan Pekpazar · <span>Tüm hakları saklıdır.</span></span>
+            <span>
+                <span>Bilim, araştırma ve yenilik</span> ·
+                <a href="http://127.0.0.1:8000/admin/login" data-admin-login-link target="_blank" rel="noopener noreferrer" style="opacity:.78; text-decoration:underline;">Yönetici Girişi</a>
+            </span>
+        </div>
     </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="css/js/api_config.js"></script>
 <script src="css/js/script.js"></script>
-<script src="css/js/hikaye.js"></script>
-
+<script src="css/js/cms_sync.js"></script>
+    <script src="css/js/hikaye.js"></script>
 </body>
 </html>
